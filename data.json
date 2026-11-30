@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 14:31:20",
+  "updated_at": "2026-11-30 15:01:21",
   "total_jobs": 5,
   "operations_list": [
     "0.0015709570957095711",
@@ -4831,7 +4831,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC USA",
-        "job_status": "FINAL",
+        "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "Audit Done"
@@ -5040,7 +5040,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC GER",
-        "job_status": "FINAL",
+        "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "Audit Done"
@@ -5192,7 +5192,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC MEX",
-        "job_status": "FINAL",
+        "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "Audit Done"
@@ -5306,7 +5306,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "AIR_PORT_17FT",
-        "job_status": "FINAL",
+        "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "MONDAY",
         "audit": "Audit Done"
@@ -5363,7 +5363,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "DAMCO_ 20ft",
-        "job_status": "FINAL",
+        "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "LST_WEEK",
         "audit": "Audit Done"
@@ -5420,7 +5420,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "AIR_PORT_17FT",
-        "job_status": "FINAL",
+        "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "MONDAY",
         "audit": "Audit Done"
@@ -5477,7 +5477,7 @@
         "pl_lock": "DRAFT",
         "person": "Khalil PL",
         "mode": "DAMCO_ 20ft",
-        "job_status": "ON_AUDIT",
+        "job_status": "AUDIT_CLEAR",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "30-Nov-26"
@@ -5591,7 +5591,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC GER",
-        "job_status": "FINAL",
+        "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "LST_WEEK",
         "audit": "Audit Done"
@@ -5686,7 +5686,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC MEX",
-        "job_status": "FINAL",
+        "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "Audit Done"
@@ -5876,7 +5876,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC GER",
-        "job_status": "AUDIT_CLEAR",
+        "job_status": "FINAL",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "Audit Done"
@@ -6011,7 +6011,7 @@
         "mode": "LP_Wait (LACL)",
         "job_status": "ON_AUDIT",
         "tr": 0.0,
-        "ship_seq": "MONDAY",
+        "ship_seq": "CR_WEEK",
         "audit": "30-Nov-26"
       },
       {
@@ -6028,7 +6028,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC CZ",
-        "job_status": "AUDIT_CLEAR",
+        "job_status": "FINAL",
         "tr": 43.0,
         "ship_seq": "LST_WEEK",
         "audit": "Audit Done"
@@ -7833,7 +7833,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC USA",
-        "job_status": "AUDIT_CLEAR",
+        "job_status": "FINAL",
         "tr": 3.0,
         "ship_seq": "CR_WEEK",
         "audit": "Audit Done"
