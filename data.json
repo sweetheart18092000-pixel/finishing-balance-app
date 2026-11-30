@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 15:01:21",
+  "updated_at": "2026-11-30 15:16:21",
   "total_jobs": 5,
   "operations_list": [
     "0.0015709570957095711",
@@ -5494,9 +5494,9 @@
         "pack": 144.0,
         "short": 98.0,
         "pl_lock": "DRAFT",
-        "person": "Waiting For End",
+        "person": "OK",
         "mode": "AIR_PORT_17FT",
-        "job_status": "IN FINISHING",
+        "job_status": "ON_AUDIT",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "30-Nov-26"
@@ -6066,7 +6066,7 @@
         "pl_lock": "DRAFT",
         "person": "Khalil PL",
         "mode": "SEA_40HC CZ",
-        "job_status": "IN FINISHING",
+        "job_status": "ON_AUDIT",
         "tr": 5.0,
         "ship_seq": "CR_WEEK",
         "audit": "26-Nov-26"
@@ -7106,10 +7106,10 @@
         "plan_ex": "11-Dec-26",
         "country": "CANADA",
         "order_qty": 3645.0,
-        "pack": 3280.0,
-        "short": 365.0,
+        "pack": 3666.0,
+        "short": -21.0,
         "pl_lock": "DRAFT",
-        "person": "Waiting For End",
+        "person": "Khalil PL",
         "mode": "SEA_40HC CAN",
         "job_status": "IN FINISHING",
         "tr": 0.0,
