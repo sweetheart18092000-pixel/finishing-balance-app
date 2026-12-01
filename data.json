@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 09:46:22",
+  "updated_at": "2026-12-01 10:31:20",
   "total_jobs": 5,
   "operations_list": [
     "0.0015709570957095711",
@@ -5629,7 +5629,7 @@
         "pl_lock": "DRAFT",
         "person": "Waiting For End",
         "mode": "SEA_40HC MEX",
-        "job_status": "ON_AUDIT",
+        "job_status": "AUDIT_CLEAR",
         "tr": 9.0,
         "ship_seq": "CR_WEEK",
         "audit": "20-Nov-26"
