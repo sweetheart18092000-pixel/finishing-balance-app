@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 14:46:20",
+  "updated_at": "2026-12-01 17:31:20",
   "total_jobs": 5,
   "operations_list": [
     "0.0015709570957095711",
@@ -4711,7 +4711,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 5.0,
         "ship_seq": "LST_WEEK",
-        "audit": "30-Nov-26"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67193",
@@ -4768,7 +4768,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
-        "audit": "28-Nov-26"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66475",
@@ -4939,7 +4939,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 21.0,
         "ship_seq": "CR_WEEK",
-        "audit": "28-Nov-26"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66830",
@@ -4958,7 +4958,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 21.0,
         "ship_seq": "CR_WEEK",
-        "audit": "28-Nov-26"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66993",
@@ -4977,7 +4977,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 3.0,
         "ship_seq": "CR_WEEK",
-        "audit": "30-Nov-26"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66417",
@@ -5110,7 +5110,7 @@
         "job_status": "TRANSMITTED",
         "tr": 2.0,
         "ship_seq": "TDY",
-        "audit": "27-Nov-26"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66928",
@@ -5471,7 +5471,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 6.0,
         "ship_seq": "TDY",
-        "audit": "27-Nov-26"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J65563",
@@ -5585,7 +5585,7 @@
         "job_status": "FINAL",
         "tr": 10.0,
         "ship_seq": "CR_WEEK",
-        "audit": "30-Nov-26"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J65916",
@@ -5623,7 +5623,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 5.0,
         "ship_seq": "CR_WEEK",
-        "audit": "28-Nov-26"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66961",
@@ -5851,7 +5851,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 3.0,
         "ship_seq": "CR_WEEK",
-        "audit": "21-Nov-26"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J65776",
@@ -5984,7 +5984,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
-        "audit": "21-Nov-26"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66388",
@@ -6098,7 +6098,7 @@
         "job_status": "FINAL",
         "tr": 7.0,
         "ship_seq": "TDY",
-        "audit": "30-Nov-26"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J65506",
@@ -6174,7 +6174,7 @@
         "job_status": "IN FINISHING",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
-        "audit": "04-Dec-26"
+        "audit": "07-Dec-26"
       },
       {
         "job_no": "J67057",
@@ -6193,7 +6193,7 @@
         "job_status": "IN FINISHING",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
-        "audit": "04-Dec-26"
+        "audit": "07-Dec-26"
       },
       {
         "job_no": "J67213",
@@ -6307,7 +6307,7 @@
         "job_status": "IN FINISHING",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
-        "audit": "30-Nov-26"
+        "audit": "04-Dec-26"
       },
       {
         "job_no": "J66126",
@@ -6326,7 +6326,7 @@
         "job_status": "IN FINISHING",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
-        "audit": "30-Nov-26"
+        "audit": "02-Dec-26"
       },
       {
         "job_no": "J67030",
@@ -6497,7 +6497,7 @@
         "job_status": "IN FINISHING",
         "tr": 0.0,
         "ship_seq": "LST_WEEK",
-        "audit": "30-Nov-26"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J65740",
@@ -6801,7 +6801,7 @@
         "job_status": "IN FINISHING",
         "tr": 0.0,
         "ship_seq": "LST_WEEK",
-        "audit": "03-Dec-26"
+        "audit": "05-Dec-26"
       },
       {
         "job_no": "J65814",
@@ -6820,7 +6820,7 @@
         "job_status": "IN FINISHING",
         "tr": 0.0,
         "ship_seq": "LST_WEEK",
-        "audit": "03-Dec-26"
+        "audit": "05-Dec-26"
       },
       {
         "job_no": "J65839",
@@ -6839,7 +6839,7 @@
         "job_status": "IN FINISHING",
         "tr": 0.0,
         "ship_seq": "LST_WEEK",
-        "audit": "03-Dec-26"
+        "audit": "05-Dec-26"
       },
       {
         "job_no": "J67024",
@@ -6988,7 +6988,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "AIR_PORT_17FT",
-        "job_status": "IN FINISHING",
+        "job_status": "ON_AUDIT",
         "tr": 0.0,
         "ship_seq": "LST_WEEK",
         "audit": "27-Nov-26"
@@ -7026,7 +7026,7 @@
         "pl_lock": "DRAFT",
         "person": "Khalil PL",
         "mode": "AIR_PORT_17FT",
-        "job_status": "IN FINISHING",
+        "job_status": "ON_AUDIT",
         "tr": 0.0,
         "ship_seq": "LST_WEEK",
         "audit": "26-Nov-26"
@@ -7178,7 +7178,7 @@
         "pl_lock": "DRAFT",
         "person": "Khalil PL",
         "mode": "SEA_40HC USA",
-        "job_status": "IN FINISHING",
+        "job_status": "ON_AUDIT",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "30-Nov-26"
@@ -7254,7 +7254,7 @@
         "pl_lock": "DRAFT",
         "person": "Khalil PL",
         "mode": "SEA_40HC USA",
-        "job_status": "IN FINISHING",
+        "job_status": "ON_AUDIT",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "21-Nov-26"
@@ -7865,7 +7865,7 @@
         "job_status": "ON_AUDIT",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
-        "audit": "27-Nov-26"
+        "audit": "01-Dec-26"
       },
       {
         "job_no": "J66938",
@@ -8891,7 +8891,7 @@
         "job_status": "RESCREEN",
         "tr": 7.0,
         "ship_seq": "LST_WEEK",
-        "audit": "21-Nov-26"
+        "audit": "00:00:00"
       },
       {
         "job_no": "J65707",
@@ -8926,7 +8926,7 @@
         "pl_lock": "DRAFT",
         "person": "Khalil PL",
         "mode": "SEA_20 AUS",
-        "job_status": "RESCREEN",
+        "job_status": "ON_AUDIT",
         "tr": 40.0,
         "ship_seq": "LST_WEEK",
         "audit": "26-Nov-26"
