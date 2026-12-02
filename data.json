@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 18:31:28",
+  "updated_at": "2026-12-02 19:31:23",
   "total_jobs": 5,
   "operations_list": [
     "0.0015709570957095711",
@@ -5126,7 +5126,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC USA",
-        "job_status": "FINAL",
+        "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "TDY",
         "audit": "Audit Done"
@@ -5333,7 +5333,7 @@
         "pack": 686.0,
         "short": 11.0,
         "pl_lock": "DRAFT",
-        "person": "Khalil PL",
+        "person": "OK",
         "mode": "SEA_40HC CZ",
         "job_status": "AUDIT_CLEAR",
         "tr": 20.0,
@@ -6283,9 +6283,9 @@
         "pack": 1660.0,
         "short": 5.0,
         "pl_lock": "DRAFT",
-        "person": "Khalil PL",
+        "person": "OK",
         "mode": "SEA_40HC USA",
-        "job_status": "AUDIT_CLEAR",
+        "job_status": "FINAL",
         "tr": 14.0,
         "ship_seq": "TDY",
         "audit": "Audit Done"
@@ -7045,7 +7045,7 @@
         "pl_lock": "DRAFT",
         "person": "Khalil PL",
         "mode": "SEA_40HC USA",
-        "job_status": "IN FINISHING",
+        "job_status": "ON_AUDIT",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "20-Nov-26"
@@ -7420,10 +7420,10 @@
         "plan_ex": "11-Dec-26",
         "country": "UNITED STATES",
         "order_qty": 7135.0,
-        "pack": 6764.0,
-        "short": 371.0,
+        "pack": 7130.0,
+        "short": 5.0,
         "pl_lock": "DRAFT",
-        "person": "Waiting For End",
+        "person": "Khalil PL",
         "mode": "SEA_40HC USA",
         "job_status": "IN FINISHING",
         "tr": 7.0,
@@ -7520,7 +7520,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC USA",
-        "job_status": "FINAL",
+        "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "TDY",
         "audit": "Audit Done"
@@ -7843,7 +7843,7 @@
         "pl_lock": "DRAFT",
         "person": "Khalil PL",
         "mode": "SEA_40HC USA",
-        "job_status": "IN FINISHING",
+        "job_status": "ON_AUDIT",
         "tr": 0.0,
         "ship_seq": "LST_WEEK",
         "audit": "28-Nov-26"
@@ -8071,7 +8071,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC USA",
-        "job_status": "FINAL",
+        "job_status": "READY FOR PICKUP",
         "tr": 4.0,
         "ship_seq": "TDY",
         "audit": "Audit Done"
