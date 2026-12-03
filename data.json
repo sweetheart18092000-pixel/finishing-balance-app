@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 01:01:20",
+  "updated_at": "2026-12-04 02:01:23",
   "total_jobs": 217,
   "operations_list": [
     "4 SIDE LABEL (MUBASHIR)",
@@ -25026,8 +25026,8 @@
         "short": -31.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "SEA_40HC USA",
-        "job_status": "READY FOR PICKUP",
+        "mode": "HLBU-107686-0",
+        "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "1",
         "audit": "27-Nov-26"
@@ -26393,9 +26393,9 @@
         "pack": 1404.0,
         "short": 96.0,
         "pl_lock": "DRAFT",
-        "person": "Khalil PL",
+        "person": "OK",
         "mode": "SEA_40HC CAN",
-        "job_status": "AUDIT_CLEAR",
+        "job_status": "FINAL",
         "tr": 31.0,
         "ship_seq": "1",
         "audit": "26-Nov-26"
@@ -26945,8 +26945,8 @@
         "short": -30.0,
         "pl_lock": "DRAFT",
         "person": "OK",
-        "mode": "SEA_40HC USA",
-        "job_status": "FINAL",
+        "mode": "HLBU-107686-0",
+        "job_status": "SHIPPED",
         "tr": 25.0,
         "ship_seq": "1",
         "audit": "26-Nov-26"
@@ -27021,8 +27021,8 @@
         "short": 131.0,
         "pl_lock": "DRAFT",
         "person": "OK",
-        "mode": "SEA_40HC USA",
-        "job_status": "FINAL",
+        "mode": "HLBU-107686-0",
+        "job_status": "SHIPPED",
         "tr": 44.0,
         "ship_seq": "1",
         "audit": "27-Nov-26"
@@ -27078,8 +27078,8 @@
         "short": -223.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "SEA_40HC USA",
-        "job_status": "READY FOR PICKUP",
+        "mode": "HLBU-107686-0",
+        "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "1",
         "audit": "Audit Done"
