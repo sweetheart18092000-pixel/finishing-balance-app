@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 00:16:25",
+  "updated_at": "2026-12-04 00:46:21",
   "total_jobs": 217,
   "operations_list": [
     "4 SIDE LABEL (MUBASHIR)",
@@ -26376,7 +26376,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC HEN",
-        "job_status": "FINAL",
+        "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "1",
         "audit": "25-Nov-26"
@@ -26756,7 +26756,7 @@
         "pl_lock": "DRAFT",
         "person": "Khalil PL",
         "mode": "AIR_PORT_17FT",
-        "job_status": "ON_AUDIT",
+        "job_status": "RESCREEN",
         "tr": 12.0,
         "ship_seq": "2",
         "audit": "Audit Done"
