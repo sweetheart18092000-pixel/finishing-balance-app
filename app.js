@@ -55,6 +55,7 @@ const detailExf = document.getElementById('detailExf');
 const detailMax = document.getElementById('detailMax');
 const detailCustomer = document.getElementById('detailCustomer');
 const detailColor = document.getElementById('detailColor');
+const detailLineBadge = document.getElementById('detailLineBadge');
 
 const badgeJobs = document.getElementById('badgeJobs');
 const allOpsCard = document.getElementById('allOpsCard');
@@ -898,6 +899,15 @@ function selectJob(jobCode, fromPopState = false) {
   detailMax.textContent = fmtNum(currentJob.max);
   detailCustomer.textContent = currentJob.customer || '-';
   detailColor.textContent = currentJob.color || '-';
+  if (detailLineBadge) {
+    const lineParts = [currentJob.line ? `Line ${currentJob.line}` : '', currentJob.line_person || ''].filter(Boolean);
+    if (lineParts.length > 0) {
+      detailLineBadge.textContent = lineParts.join(' • ');
+      detailLineBadge.classList.remove('hidden');
+    } else {
+      detailLineBadge.classList.add('hidden');
+    }
+  }
   jobDetailsCard.classList.remove('hidden');
 
   addRecentJob(jobCode);

@@ -220,9 +220,12 @@
         </div>
       </div>
 
-      <div class="px-2.5 py-1.5 flex items-baseline space-x-1.5 bg-white dark:bg-zinc-900">
-        <span class="text-slate-400 dark:text-zinc-500 text-[9px] uppercase font-bold shrink-0">COLOR:</span>
-        <span id="detailColor" class="font-semibold text-slate-800 dark:text-zinc-100 text-[11px] leading-snug break-words">-</span>
+      <div class="px-2.5 py-1.5 flex items-center justify-between gap-2 bg-white dark:bg-zinc-900">
+        <div class="flex items-baseline space-x-1.5 min-w-0">
+          <span class="text-slate-400 dark:text-zinc-500 text-[9px] uppercase font-bold shrink-0">COLOR:</span>
+          <span id="detailColor" class="font-semibold text-slate-800 dark:text-zinc-100 text-[11px] leading-snug break-words">-</span>
+        </div>
+        <div id="detailLineBadge" class="hidden text-[10px] font-bold px-2 py-0.5 rounded bg-slate-100 dark:bg-zinc-800 text-slate-600 dark:text-zinc-300 shrink-0"></div>
       </div>
     </section>
 
@@ -369,6 +372,6 @@
     </div>
   </div>
 
-  <script src="app.js?v=46"></script>
+  <script src="app.js?v=47"></script>
 </body>
 </html>
