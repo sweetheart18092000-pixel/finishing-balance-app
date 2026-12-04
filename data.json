@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 10:46:25",
+  "updated_at": "2026-12-04 11:16:18",
   "total_jobs": 217,
   "operations_list": [
     "4 SIDE LABEL (MUBASHIR)",
@@ -24666,7 +24666,7 @@
         "pl_lock": "DRAFT",
         "person": "Waiting For End",
         "mode": "SEA_40HC USA",
-        "job_status": "IN FINISHING",
+        "job_status": "ON_AUDIT",
         "tr": 16.0,
         "ship_seq": "FRIDAY",
         "audit": "03-Dec-26"
@@ -26887,7 +26887,7 @@
         "pack": 616.0,
         "short": 429.0,
         "pl_lock": "DRAFT",
-        "person": "Waiting For End",
+        "person": "OK",
         "mode": "Sun/MON",
         "job_status": "IN FINISHING",
         "tr": 0.0,
