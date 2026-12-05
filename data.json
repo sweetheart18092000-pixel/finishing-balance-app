@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 21:01:17",
+  "updated_at": "2026-12-05 21:31:17",
   "total_jobs": 217,
   "operations_list": [
     "4 SIDE LABEL (MUBASHIR)",
@@ -26300,7 +26300,7 @@
         "pl_lock": "DRAFT",
         "person": "OK",
         "mode": "HAMU-347745-5",
-        "job_status": "FINAL",
+        "job_status": "READY FOR PICKUP",
         "tr": 9.0,
         "ship_seq": "Cont#01",
         "audit": "05-Dec-26"
@@ -26452,7 +26452,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "HAMU-347745-5",
-        "job_status": "FINAL",
+        "job_status": "READY FOR PICKUP",
         "tr": 1.0,
         "ship_seq": "Cont#01",
         "audit": "Audit Done"
@@ -26813,7 +26813,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC USA",
-        "job_status": "FINAL",
+        "job_status": "READY FOR PICKUP",
         "tr": 2.0,
         "ship_seq": "Cont#02",
         "audit": "Audit Done"
@@ -27668,7 +27668,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC USA",
-        "job_status": "FINAL",
+        "job_status": "READY FOR PICKUP",
         "tr": 6.0,
         "ship_seq": "Cont#02",
         "audit": "05-Dec-26"
