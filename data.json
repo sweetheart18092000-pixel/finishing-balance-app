@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 09:16:21",
+  "updated_at": "2026-12-05 10:46:18",
   "total_jobs": 217,
   "operations_list": [
     "4 SIDE LABEL (MUBASHIR)",
@@ -24706,7 +24706,7 @@
         "mode": "AIR_PORT_17FT",
         "job_status": "AUDIT_CLEAR",
         "tr": 20.0,
-        "ship_seq": "FRIDAY",
+        "ship_seq": "AIR-TODAY",
         "audit": "26-Nov-26"
       },
       {
@@ -24725,7 +24725,7 @@
         "mode": "AIR_PORT_17FT",
         "job_status": "AUDIT_CLEAR",
         "tr": 19.0,
-        "ship_seq": "FRIDAY",
+        "ship_seq": "AIR-TODAY",
         "audit": "Audit Done"
       },
       {
@@ -24763,7 +24763,7 @@
         "mode": "AIR_PORT_17FT",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
-        "ship_seq": "FRIDAY",
+        "ship_seq": "AIR-TODAY",
         "audit": "Audit Done"
       },
       {
@@ -24820,7 +24820,7 @@
         "mode": "AIR_PORT_17FT",
         "job_status": "AUDIT_CLEAR",
         "tr": 16.0,
-        "ship_seq": "FRIDAY",
+        "ship_seq": "AIR-TODAY",
         "audit": "Audit Done"
       },
       {
@@ -24972,7 +24972,7 @@
         "mode": "DAMCO_ 20ft",
         "job_status": "FINAL",
         "tr": 0.0,
-        "ship_seq": "FRIDAY",
+        "ship_seq": "DAMCO-TODAY",
         "audit": "Audit Done"
       },
       {
@@ -24991,7 +24991,7 @@
         "mode": "DAMCO_ 20ft",
         "job_status": "FINAL",
         "tr": 0.0,
-        "ship_seq": "FRIDAY",
+        "ship_seq": "DAMCO-TODAY",
         "audit": "Audit Done"
       },
       {
@@ -25884,7 +25884,7 @@
         "mode": "SEA_40HC USA",
         "job_status": "FINAL",
         "tr": 0.0,
-        "ship_seq": "TODAY",
+        "ship_seq": "Cont#02",
         "audit": "20-Nov-26"
       },
       {
@@ -26036,7 +26036,7 @@
         "mode": "DAMCO_ 20ft",
         "job_status": "AUDIT_CLEAR",
         "tr": 3.0,
-        "ship_seq": "FRIDAY",
+        "ship_seq": "DAMCO-TODAY",
         "audit": "12-Dec-26"
       },
       {
@@ -26302,7 +26302,7 @@
         "mode": "SEA_40HC USA",
         "job_status": "IN FINISHING",
         "tr": 0.0,
-        "ship_seq": "TODAY",
+        "ship_seq": "Cont#01",
         "audit": "05-Dec-26"
       },
       {
@@ -26435,7 +26435,7 @@
         "mode": "SEA_40HC USA",
         "job_status": "IN FINISHING",
         "tr": 0.0,
-        "ship_seq": "TODAY",
+        "ship_seq": "Cont#02",
         "audit": "01-Dec-26"
       },
       {
@@ -26454,7 +26454,7 @@
         "mode": "SEA_40HC USA",
         "job_status": "AUDIT_CLEAR",
         "tr": 1.0,
-        "ship_seq": "TODAY",
+        "ship_seq": "Cont#01",
         "audit": "26-Nov-26"
       },
       {
@@ -26471,9 +26471,9 @@
         "pl_lock": "DRAFT",
         "person": "OK",
         "mode": "SEA_40HC USA",
-        "job_status": "IN FINISHING",
+        "job_status": "FINAL",
         "tr": 7.0,
-        "ship_seq": "TODAY",
+        "ship_seq": "Cont#01",
         "audit": "28-Nov-26"
       },
       {
@@ -26606,7 +26606,7 @@
         "mode": "SEA_40HC USA",
         "job_status": "IN FINISHING",
         "tr": 5.0,
-        "ship_seq": "TODAY",
+        "ship_seq": "Cont#02",
         "audit": "30-Nov-26"
       },
       {
@@ -26644,7 +26644,7 @@
         "mode": "SEA_40HC USA",
         "job_status": "AUDIT_CLEAR",
         "tr": 0.0,
-        "ship_seq": "TODAY",
+        "ship_seq": "Cont#01",
         "audit": "30-Nov-26"
       },
       {
@@ -26663,7 +26663,7 @@
         "mode": "SEA_40HC USA",
         "job_status": "IN FINISHING",
         "tr": 0.0,
-        "ship_seq": "TODAY",
+        "ship_seq": "Cont#02",
         "audit": "04-Dec-26"
       },
       {
@@ -26680,7 +26680,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC USA",
-        "job_status": "ON_AUDIT",
+        "job_status": "FINAL",
         "tr": 11.0,
         "ship_seq": "TODAY",
         "audit": "02-Dec-26"
@@ -26720,7 +26720,7 @@
         "mode": "SEA_40HC USA",
         "job_status": "IN FINISHING",
         "tr": 0.0,
-        "ship_seq": "TODAY",
+        "ship_seq": "Cont#02",
         "audit": "04-Dec-26"
       },
       {
@@ -26777,7 +26777,7 @@
         "mode": "SEA_40HC USA",
         "job_status": "IN FINISHING",
         "tr": 0.0,
-        "ship_seq": "TODAY",
+        "ship_seq": "Cont#02",
         "audit": "05-Dec-26"
       },
       {
@@ -26815,7 +26815,7 @@
         "mode": "SEA_40HC USA",
         "job_status": "IN FINISHING",
         "tr": 0.0,
-        "ship_seq": "TODAY",
+        "ship_seq": "Cont#02",
         "audit": "04-Dec-26"
       },
       {
@@ -26853,7 +26853,7 @@
         "mode": "SEA_40HC USA",
         "job_status": "IN FINISHING",
         "tr": 0.0,
-        "ship_seq": "TODAY",
+        "ship_seq": "Cont#01",
         "audit": "04-Dec-26"
       },
       {
@@ -26891,7 +26891,7 @@
         "mode": "SEA_40HC USA",
         "job_status": "FINAL",
         "tr": 1.0,
-        "ship_seq": "TODAY",
+        "ship_seq": "Cont#01",
         "audit": "04-Dec-26"
       },
       {
@@ -27233,7 +27233,7 @@
         "mode": "SEA_40HC USA",
         "job_status": "IN FINISHING",
         "tr": 0.0,
-        "ship_seq": "TODAY",
+        "ship_seq": "Cont#02",
         "audit": "28-Nov-26"
       },
       {
@@ -27592,9 +27592,9 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC USA",
-        "job_status": "ON_AUDIT",
+        "job_status": "FINAL",
         "tr": 8.0,
-        "ship_seq": "TODAY",
+        "ship_seq": "Cont#01",
         "audit": "28-Nov-26"
       },
       {
@@ -27613,7 +27613,7 @@
         "mode": "SEA_40HC USA",
         "job_status": "AUDIT_CLEAR",
         "tr": 10.0,
-        "ship_seq": "TODAY",
+        "ship_seq": "Cont#01",
         "audit": "02-Dec-26"
       },
       {
@@ -27632,7 +27632,7 @@
         "mode": "SEA_40HC USA",
         "job_status": "AUDIT_CLEAR",
         "tr": 38.0,
-        "ship_seq": "TODAY",
+        "ship_seq": "Cont#01",
         "audit": "02-Dec-26"
       },
       {
@@ -27670,7 +27670,7 @@
         "mode": "SEA_40HC USA",
         "job_status": "IN FINISHING",
         "tr": 0.0,
-        "ship_seq": "TODAY",
+        "ship_seq": "Cont#02",
         "audit": "21-Nov-26"
       },
       {
@@ -27706,9 +27706,9 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC USA",
-        "job_status": "ON_AUDIT",
+        "job_status": "FINAL",
         "tr": 5.0,
-        "ship_seq": "TODAY",
+        "ship_seq": "Cont#01",
         "audit": "02-Dec-26"
       },
       {
@@ -27746,7 +27746,7 @@
         "mode": "SEA_40HC USA",
         "job_status": "IN FINISHING",
         "tr": 0.0,
-        "ship_seq": "TODAY",
+        "ship_seq": "Cont#02",
         "audit": "01-Dec-26"
       },
       {
@@ -27784,7 +27784,7 @@
         "mode": "SEA_40HC USA",
         "job_status": "ON_AUDIT",
         "tr": 124.0,
-        "ship_seq": "TODAY",
+        "ship_seq": "Cont#01",
         "audit": "21-Nov-26"
       },
       {
@@ -27822,7 +27822,7 @@
         "mode": "SEA_40HC USA",
         "job_status": "AUDIT_CLEAR",
         "tr": 0.0,
-        "ship_seq": "TODAY",
+        "ship_seq": "Cont#01",
         "audit": "30-Nov-26"
       },
       {
