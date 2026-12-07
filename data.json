@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 09:46:29",
+  "updated_at": "2026-12-07 10:01:19",
   "total_jobs": 217,
   "operations_list": [
     "4 SIDE LABEL (MUBASHIR)",
@@ -26357,7 +26357,7 @@
         "pl_lock": "DRAFT",
         "person": "Khalil PL",
         "mode": "SEA_40HC GER",
-        "job_status": "ON_AUDIT",
+        "job_status": "AUDIT_CLEAR",
         "tr": 8.0,
         "ship_seq": "CR_WEEK",
         "audit": "05-Dec-26"
@@ -27516,7 +27516,7 @@
         "pl_lock": "DRAFT",
         "person": "Khalil PL",
         "mode": "SEA_20 AUS",
-        "job_status": "ON_AUDIT",
+        "job_status": "AUDIT_CLEAR",
         "tr": 11.0,
         "ship_seq": "CR_WEEK",
         "audit": "05-Dec-26"
