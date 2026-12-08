@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 16:31:27",
+  "updated_at": "2026-12-08 17:01:25",
   "total_jobs": 249,
   "operations_list": [
     "4 HOLE",
@@ -29280,7 +29280,7 @@
         "pl_lock": "DRAFT",
         "person": "Waiting For End",
         "mode": "SEA_20 CAN",
-        "job_status": "IN FINISHING",
+        "job_status": "ON_AUDIT",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "07-Dec-26"
