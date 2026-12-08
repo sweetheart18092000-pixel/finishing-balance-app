@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 10:31:29",
+  "updated_at": "2026-12-08 11:31:36",
   "total_jobs": 249,
   "operations_list": [
     "4 HOLE",
@@ -105,14 +105,14 @@
           "seq": 3
         },
         "CROPPING": {
-          "todate": 0.0,
-          "buffer": 1683.0,
-          "bal": 1954.0,
+          "todate": 1300.0,
+          "buffer": 383.0,
+          "bal": 654.0,
           "seq": 4
         },
         "RIVET": {
           "todate": 0.0,
-          "buffer": 0.0,
+          "buffer": 1300.0,
           "bal": 1954.0,
           "seq": 5
         },
@@ -190,94 +190,100 @@
           "seq": 0
         },
         "SHADING WASHING": {
-          "todate": 26680.0,
-          "buffer": 3052.0,
-          "bal": 3428.0,
+          "todate": 28716.0,
+          "buffer": 1016.0,
+          "bal": 1392.0,
           "seq": 1
         },
         "LEATHER PATCH": {
-          "todate": 26680.0,
-          "buffer": 0.0,
-          "bal": 3428.0,
+          "todate": 29530.0,
+          "buffer": -814.0,
+          "bal": 578.0,
           "seq": 2
         },
         "SIZING (2ND FLOOR)": {
-          "todate": 25490.0,
-          "buffer": 1190.0,
-          "bal": 4618.0,
+          "todate": 27740.0,
+          "buffer": 1790.0,
+          "bal": 2368.0,
           "seq": 3
         },
         "LABEL (2ND FLOOR)": {
-          "todate": 25349.0,
-          "buffer": 141.0,
-          "bal": 4759.0,
+          "todate": 27682.0,
+          "buffer": 58.0,
+          "bal": 2426.0,
           "seq": 4
         },
         "BACK PKT LABEL MUBASHIR": {
-          "todate": 23071.0,
-          "buffer": 2278.0,
-          "bal": 7037.0,
+          "todate": 26021.0,
+          "buffer": 1661.0,
+          "bal": 4087.0,
           "seq": 5
         },
         "CROPPING": {
-          "todate": 17640.0,
-          "buffer": 5431.0,
-          "bal": 12468.0,
+          "todate": 25580.0,
+          "buffer": 441.0,
+          "bal": 4528.0,
           "seq": 6
         },
         "RIVET": {
-          "todate": 12930.0,
-          "buffer": 4710.0,
-          "bal": 17178.0,
+          "todate": 18995.0,
+          "buffer": 6585.0,
+          "bal": 11113.0,
           "seq": 7
         },
         "ZIP BUTTON": {
-          "todate": 10917.0,
-          "buffer": 2013.0,
-          "bal": 19191.0,
+          "todate": 18994.0,
+          "buffer": 1.0,
+          "bal": 11114.0,
           "seq": 8
         },
         "PRESS_BULK": {
-          "todate": 10872.0,
-          "buffer": 45.0,
-          "bal": 19236.0,
+          "todate": 14632.0,
+          "buffer": 4362.0,
+          "bal": 15476.0,
           "seq": 9
         },
         "CHECKING": {
-          "todate": 5000.0,
-          "buffer": 5872.0,
-          "bal": 25108.0,
+          "todate": 9230.0,
+          "buffer": 5402.0,
+          "bal": 20878.0,
           "seq": 10
         },
-        "TOUCHING": {
-          "todate": 3800.0,
-          "buffer": 1200.0,
-          "bal": 26308.0,
+        "MEASUREMENT @ PRESS": {
+          "todate": 7328.0,
+          "buffer": 1902.0,
+          "bal": 22780.0,
           "seq": 11
         },
-        "SHADING": {
-          "todate": 2478.0,
-          "buffer": 1322.0,
-          "bal": 27630.0,
+        "TOUCHING": {
+          "todate": 4142.0,
+          "buffer": 5088.0,
+          "bal": 25966.0,
           "seq": 12
+        },
+        "SHADING": {
+          "todate": 3024.0,
+          "buffer": 1118.0,
+          "bal": 27084.0,
+          "seq": 13
         },
         "SIZE FOR PACK": {
           "todate": 1436.0,
-          "buffer": 1042.0,
+          "buffer": 1588.0,
           "bal": 28672.0,
-          "seq": 13
+          "seq": 14
         },
         "PACKING A": {
-          "todate": 0.0,
-          "buffer": 1436.0,
-          "bal": 30108.0,
-          "seq": 14
+          "todate": 1242.0,
+          "buffer": 194.0,
+          "bal": 28866.0,
+          "seq": 15
         },
         "WAREHOUSE": {
           "todate": 0.0,
-          "buffer": 0.0,
+          "buffer": 1242.0,
           "bal": 30108.0,
-          "seq": 15
+          "seq": 16
         }
       }
     },
@@ -462,20 +468,20 @@
           "seq": 8
         },
         "CHECKING": {
-          "todate": 2006.0,
-          "buffer": 194.0,
-          "bal": 372.0,
+          "todate": 2022.0,
+          "buffer": 178.0,
+          "bal": 356.0,
           "seq": 9
         },
         "TOUCHING": {
-          "todate": 1781.0,
-          "buffer": 225.0,
-          "bal": 597.0,
+          "todate": 1810.0,
+          "buffer": 212.0,
+          "bal": 568.0,
           "seq": 10
         },
         "SHADING": {
           "todate": 1712.0,
-          "buffer": 69.0,
+          "buffer": 98.0,
           "bal": 666.0,
           "seq": 11
         },
@@ -486,14 +492,14 @@
           "seq": 12
         },
         "PACKING A": {
-          "todate": 1410.0,
-          "buffer": 71.0,
-          "bal": 968.0,
+          "todate": 1441.0,
+          "buffer": 40.0,
+          "bal": 937.0,
           "seq": 13
         },
         "WAREHOUSE": {
           "todate": 1441.0,
-          "buffer": -31.0,
+          "buffer": 0.0,
           "bal": 937.0,
           "seq": 14
         }
@@ -614,7 +620,7 @@
       "shade": "MEDIUM",
       "line_person": "",
       "line": "",
-      "first_exf": "17-Dec-26",
+      "first_exf": "10-Dec-26",
       "max": 3181.0,
       "customer": "LEVIS",
       "color": "BELIEVE IN ME",
@@ -692,39 +698,39 @@
           "seq": 11
         },
         "CHECKING": {
-          "todate": 2995.0,
-          "buffer": 4.0,
-          "bal": 186.0,
+          "todate": 3099.0,
+          "buffer": -100.0,
+          "bal": 82.0,
           "seq": 12
         },
         "TOUCHING": {
-          "todate": 2897.0,
-          "buffer": 98.0,
-          "bal": 284.0,
+          "todate": 2979.0,
+          "buffer": 102.0,
+          "bal": 184.0,
           "seq": 13
         },
         "SHADING": {
-          "todate": 2839.0,
-          "buffer": 58.0,
-          "bal": 342.0,
+          "todate": 2890.0,
+          "buffer": 89.0,
+          "bal": 273.0,
           "seq": 14
         },
         "SIZE FOR PACK": {
           "todate": 1800.0,
-          "buffer": 1039.0,
-          "bal": 1381.0,
+          "buffer": 1090.0,
+          "bal": 1363.0,
           "seq": 15
         },
         "PACKING A": {
-          "todate": 0.0,
-          "buffer": 1800.0,
-          "bal": 3181.0,
+          "todate": 1450.0,
+          "buffer": 350.0,
+          "bal": 1713.0,
           "seq": 16
         },
         "WAREHOUSE": {
           "todate": 3.0,
-          "buffer": -3.0,
-          "bal": 3178.0,
+          "buffer": 1447.0,
+          "bal": 3160.0,
           "seq": 17
         }
       }
@@ -856,93 +862,93 @@
           "seq": 0
         },
         "SHADING WASHING": {
-          "todate": 15821.0,
-          "buffer": 341.0,
-          "bal": 323.0,
+          "todate": 15934.0,
+          "buffer": 228.0,
+          "bal": 210.0,
           "seq": 1
         },
         "LEATHER PATCH": {
-          "todate": 15814.0,
-          "buffer": 7.0,
-          "bal": 330.0,
+          "todate": 15994.0,
+          "buffer": -60.0,
+          "bal": 150.0,
           "seq": 2
         },
         "SIZING (2ND FLOOR)": {
-          "todate": 15804.0,
-          "buffer": 10.0,
-          "bal": 340.0,
+          "todate": 15877.0,
+          "buffer": 117.0,
+          "bal": 267.0,
           "seq": 3
         },
         "LABEL (2ND FLOOR)": {
-          "todate": 15403.0,
-          "buffer": 401.0,
-          "bal": 741.0,
+          "todate": 15877.0,
+          "buffer": 0.0,
+          "bal": 267.0,
           "seq": 4
         },
         "CROPPING": {
-          "todate": 14030.0,
-          "buffer": 1373.0,
-          "bal": 2114.0,
+          "todate": 15430.0,
+          "buffer": 447.0,
+          "bal": 714.0,
           "seq": 5
         },
         "RIVET": {
-          "todate": 11501.0,
-          "buffer": 2529.0,
-          "bal": 4643.0,
+          "todate": 15056.0,
+          "buffer": 374.0,
+          "bal": 1088.0,
           "seq": 6
         },
         "ZIP BUTTON": {
-          "todate": 11499.0,
-          "buffer": 2.0,
-          "bal": 4645.0,
+          "todate": 13911.0,
+          "buffer": 1145.0,
+          "bal": 2233.0,
           "seq": 7
         },
         "PRESS_BULK": {
-          "todate": 11338.0,
-          "buffer": 161.0,
-          "bal": 4806.0,
+          "todate": 15428.0,
+          "buffer": -1517.0,
+          "bal": 716.0,
           "seq": 8
         },
         "MEASUREMENT @ PRESS": {
-          "todate": 9520.0,
-          "buffer": 1818.0,
-          "bal": 6624.0,
+          "todate": 12841.0,
+          "buffer": 2587.0,
+          "bal": 3303.0,
           "seq": 9
         },
         "CHECKING": {
-          "todate": 3800.0,
-          "buffer": 5720.0,
-          "bal": 12344.0,
+          "todate": 6900.0,
+          "buffer": 5941.0,
+          "bal": 9244.0,
           "seq": 10
         },
         "TOUCHING": {
           "todate": 0.0,
-          "buffer": 3800.0,
-          "bal": 16144.0,
+          "buffer": 6900.0,
+          "bal": 16141.0,
           "seq": 11
         },
         "SHADING": {
           "todate": 0.0,
           "buffer": 0.0,
-          "bal": 16144.0,
+          "bal": 16141.0,
           "seq": 12
         },
         "SIZE FOR PACK": {
           "todate": 0.0,
           "buffer": 0.0,
-          "bal": 16144.0,
+          "bal": 16141.0,
           "seq": 13
         },
         "PACKING A": {
           "todate": 0.0,
           "buffer": 0.0,
-          "bal": 16144.0,
+          "bal": 16141.0,
           "seq": 14
         },
         "WAREHOUSE": {
           "todate": 0.0,
           "buffer": 0.0,
-          "bal": 16144.0,
+          "bal": 16141.0,
           "seq": 15
         }
       }
@@ -1081,7 +1087,7 @@
       "operations": {
         "SIZING (BASEMENT)": {
           "todate": 1530.0,
-          "buffer": 1431.0,
+          "buffer": 0.0,
           "bal": 0.0,
           "seq": 0
         },
@@ -1116,20 +1122,20 @@
           "seq": 5
         },
         "LEATHER PATCH (MUBASHIR)": {
-          "todate": 800.0,
-          "buffer": 730.0,
-          "bal": 730.0,
+          "todate": 1500.0,
+          "buffer": 30.0,
+          "bal": 30.0,
           "seq": 6
         },
         "PRESS_BULK": {
-          "todate": 0.0,
-          "buffer": 800.0,
-          "bal": 1530.0,
+          "todate": 1370.0,
+          "buffer": 130.0,
+          "bal": 160.0,
           "seq": 7
         },
         "MEASUREMENT @ PRESS": {
           "todate": 0.0,
-          "buffer": 0.0,
+          "buffer": 1370.0,
           "bal": 1530.0,
           "seq": 8
         },
@@ -1347,38 +1353,38 @@
         },
         "TOUCHING": {
           "todate": 23360.0,
-          "buffer": 0.0,
-          "bal": 0.0,
+          "buffer": 36.0,
+          "bal": 36.0,
           "seq": 12
         },
         "SHADING": {
           "todate": 23360.0,
           "buffer": 0.0,
-          "bal": 0.0,
+          "bal": 36.0,
           "seq": 13
         },
         "ADDRESS LABEL": {
           "todate": 22800.0,
           "buffer": 560.0,
-          "bal": 560.0,
+          "bal": 596.0,
           "seq": 14
         },
         "SIZE FOR PACK": {
           "todate": 7597.0,
           "buffer": 15203.0,
-          "bal": 15763.0,
+          "bal": 15799.0,
           "seq": 15
         },
         "PACKING A": {
           "todate": 7060.0,
           "buffer": 537.0,
-          "bal": 16300.0,
+          "bal": 16336.0,
           "seq": 16
         },
         "WAREHOUSE": {
           "todate": 7060.0,
           "buffer": 0.0,
-          "bal": 16300.0,
+          "bal": 16336.0,
           "seq": 17
         }
       }
@@ -1570,33 +1576,33 @@
           "seq": 10
         },
         "TOUCHING": {
-          "todate": 1172.0,
-          "buffer": 52.0,
-          "bal": 52.0,
+          "todate": 1173.0,
+          "buffer": 51.0,
+          "bal": 48.0,
           "seq": 11
         },
         "SHADING": {
           "todate": 1126.0,
-          "buffer": 46.0,
-          "bal": 98.0,
+          "buffer": 47.0,
+          "bal": 95.0,
           "seq": 12
         },
         "SIZE FOR PACK": {
-          "todate": 650.0,
-          "buffer": 476.0,
-          "bal": 574.0,
+          "todate": 1170.0,
+          "buffer": -44.0,
+          "bal": 51.0,
           "seq": 13
         },
         "PACKING A": {
-          "todate": 574.0,
-          "buffer": 76.0,
-          "bal": 650.0,
+          "todate": 1170.0,
+          "buffer": 0.0,
+          "bal": 51.0,
           "seq": 14
         },
         "WAREHOUSE": {
           "todate": 574.0,
-          "buffer": 0.0,
-          "bal": 650.0,
+          "buffer": 596.0,
+          "bal": 647.0,
           "seq": 15
         }
       }
@@ -1675,31 +1681,31 @@
         "TOUCHING": {
           "todate": 1154.0,
           "buffer": 0.0,
-          "bal": -0.38,
+          "bal": -6.38,
           "seq": 10
         },
         "SHADING": {
           "todate": 1135.0,
           "buffer": 19.0,
-          "bal": 18.62,
+          "bal": 12.62,
           "seq": 11
         },
         "SIZE FOR PACK": {
           "todate": 1154.0,
           "buffer": -19.0,
-          "bal": -0.38,
+          "bal": -6.38,
           "seq": 12
         },
         "PACKING A": {
           "todate": 1154.0,
           "buffer": 0.0,
-          "bal": -0.38,
+          "bal": -6.38,
           "seq": 13
         },
         "WAREHOUSE": {
           "todate": 1082.0,
           "buffer": 72.0,
-          "bal": 71.62,
+          "bal": 65.62,
           "seq": 14
         }
       }
@@ -1892,32 +1898,32 @@
         },
         "TOUCHING": {
           "todate": 16716.0,
-          "buffer": 0.0,
-          "bal": 0.0,
+          "buffer": -108.0,
+          "bal": -108.0,
           "seq": 11
         },
         "SHADING": {
           "todate": 16767.0,
           "buffer": -51.0,
-          "bal": -51.0,
+          "bal": -159.0,
           "seq": 12
         },
         "SIZE FOR PACK": {
           "todate": 16716.0,
           "buffer": 51.0,
-          "bal": 0.0,
+          "bal": -108.0,
           "seq": 13
         },
         "PACKING A": {
           "todate": 16716.0,
           "buffer": 0.0,
-          "bal": 0.0,
+          "bal": -108.0,
           "seq": 14
         },
         "WAREHOUSE": {
           "todate": 16779.0,
           "buffer": -63.0,
-          "bal": -63.0,
+          "bal": -171.0,
           "seq": 15
         }
       }
@@ -1982,50 +1988,50 @@
           "seq": 7
         },
         "ZIP BUTTON": {
-          "todate": 11295.0,
-          "buffer": 0.0,
-          "bal": 73.0,
+          "todate": 11368.0,
+          "buffer": -73.0,
+          "bal": 0.0,
           "seq": 8
         },
         "PRESS_BULK": {
-          "todate": 11275.0,
-          "buffer": 20.0,
-          "bal": 93.0,
+          "todate": 11330.0,
+          "buffer": 38.0,
+          "bal": 38.0,
           "seq": 9
         },
         "CHECKING": {
-          "todate": 10415.0,
-          "buffer": 860.0,
-          "bal": 953.0,
+          "todate": 10865.0,
+          "buffer": 465.0,
+          "bal": 503.0,
           "seq": 10
         },
         "TOUCHING": {
-          "todate": 8956.0,
-          "buffer": 1459.0,
-          "bal": 2412.0,
+          "todate": 10647.0,
+          "buffer": 218.0,
+          "bal": 721.0,
           "seq": 11
         },
         "SHADING": {
-          "todate": 8342.0,
-          "buffer": 614.0,
-          "bal": 3026.0,
+          "todate": 10052.0,
+          "buffer": 595.0,
+          "bal": 1316.0,
           "seq": 12
         },
         "SIZE FOR PACK": {
-          "todate": 5400.0,
-          "buffer": 2942.0,
-          "bal": 5968.0,
+          "todate": 8678.0,
+          "buffer": 1374.0,
+          "bal": 2690.0,
           "seq": 13
         },
         "PACKING A": {
-          "todate": 2624.0,
-          "buffer": 2776.0,
-          "bal": 8744.0,
+          "todate": 7755.0,
+          "buffer": 923.0,
+          "bal": 3613.0,
           "seq": 14
         },
         "WAREHOUSE": {
           "todate": 2543.0,
-          "buffer": 81.0,
+          "buffer": 5212.0,
           "bal": 8825.0,
           "seq": 15
         }
@@ -2049,44 +2055,44 @@
           "seq": 0
         },
         "SHADING WASHING": {
-          "todate": 3354.0,
-          "buffer": 566.0,
-          "bal": 559.0,
+          "todate": 3579.0,
+          "buffer": 341.0,
+          "bal": 334.0,
           "seq": 1
         },
         "LEATHER PATCH": {
-          "todate": 3350.0,
-          "buffer": 4.0,
-          "bal": 563.0,
+          "todate": 3680.0,
+          "buffer": -101.0,
+          "bal": 233.0,
           "seq": 2
         },
         "SIZING (2ND FLOOR)": {
-          "todate": 3039.0,
-          "buffer": 311.0,
-          "bal": 874.0,
+          "todate": 3589.0,
+          "buffer": 91.0,
+          "bal": 324.0,
           "seq": 3
         },
         "LABEL (2ND FLOOR)": {
-          "todate": 1951.0,
-          "buffer": 1088.0,
-          "bal": 1962.0,
+          "todate": 3281.0,
+          "buffer": 308.0,
+          "bal": 632.0,
           "seq": 4
         },
         "CROPPING": {
-          "todate": 0.0,
-          "buffer": 1951.0,
-          "bal": 3913.0,
+          "todate": 2300.0,
+          "buffer": 981.0,
+          "bal": 1613.0,
           "seq": 5
         },
         "RIVET": {
-          "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 3913.0,
+          "todate": 1265.0,
+          "buffer": 1035.0,
+          "bal": 2648.0,
           "seq": 6
         },
         "ZIP BUTTON": {
           "todate": 0.0,
-          "buffer": 0.0,
+          "buffer": 1265.0,
           "bal": 3913.0,
           "seq": 7
         },
@@ -2110,32 +2116,32 @@
         },
         "TOUCHING": {
           "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 3913.0,
+          "buffer": -3.0,
+          "bal": 3910.0,
           "seq": 11
         },
         "SHADING": {
           "todate": 0.0,
           "buffer": 0.0,
-          "bal": 3913.0,
+          "bal": 3910.0,
           "seq": 12
         },
         "SIZE FOR PACK": {
           "todate": 0.0,
           "buffer": 0.0,
-          "bal": 3913.0,
+          "bal": 3910.0,
           "seq": 13
         },
         "PACKING A": {
           "todate": 0.0,
           "buffer": 0.0,
-          "bal": 3913.0,
+          "bal": 3910.0,
           "seq": 14
         },
         "WAREHOUSE": {
           "todate": 0.0,
           "buffer": 0.0,
-          "bal": 3913.0,
+          "bal": 3910.0,
           "seq": 15
         }
       }
@@ -2200,45 +2206,45 @@
           "seq": 7
         },
         "CHECKING": {
-          "todate": 3783.0,
-          "buffer": -6.0,
-          "bal": 180.0,
+          "todate": 3963.0,
+          "buffer": -186.0,
+          "bal": 0.0,
           "seq": 8
         },
         "TOUCHING": {
-          "todate": 3369.0,
-          "buffer": 414.0,
-          "bal": 594.0,
+          "todate": 3901.0,
+          "buffer": 62.0,
+          "bal": 40.0,
           "seq": 9
         },
         "SHADING": {
           "todate": 2827.0,
-          "buffer": 542.0,
-          "bal": 1136.0,
+          "buffer": 1074.0,
+          "bal": 1114.0,
           "seq": 10
         },
         "SIDE SEAM PRESS": {
-          "todate": 1700.0,
-          "buffer": 1127.0,
-          "bal": 2263.0,
+          "todate": 2400.0,
+          "buffer": 427.0,
+          "bal": 1541.0,
           "seq": 11
         },
         "SIZE FOR PACK": {
-          "todate": 1498.0,
-          "buffer": 202.0,
-          "bal": 2465.0,
+          "todate": 2398.0,
+          "buffer": 2.0,
+          "bal": 1543.0,
           "seq": 12
         },
         "PACKING A": {
           "todate": 1498.0,
-          "buffer": 0.0,
-          "bal": 2465.0,
+          "buffer": 900.0,
+          "bal": 2443.0,
           "seq": 13
         },
         "WAREHOUSE": {
           "todate": 1316.0,
           "buffer": 182.0,
-          "bal": 2647.0,
+          "bal": 2625.0,
           "seq": 14
         }
       }
@@ -2412,39 +2418,39 @@
           "seq": 8
         },
         "CHECKING": {
-          "todate": 3765.0,
-          "buffer": 30.0,
-          "bal": 30.0,
+          "todate": 3795.0,
+          "buffer": 0.0,
+          "bal": 0.0,
           "seq": 9
         },
         "TOUCHING": {
           "todate": 3731.0,
-          "buffer": 34.0,
-          "bal": 64.0,
+          "buffer": 62.0,
+          "bal": 62.0,
           "seq": 10
         },
         "SHADING": {
           "todate": 3737.0,
           "buffer": -6.0,
-          "bal": 58.0,
+          "bal": 56.0,
           "seq": 11
         },
         "SIZE FOR PACK": {
           "todate": 3768.0,
           "buffer": -31.0,
-          "bal": 27.0,
+          "bal": 25.0,
           "seq": 12
         },
         "PACKING A": {
           "todate": 3768.0,
           "buffer": 0.0,
-          "bal": 27.0,
+          "bal": 25.0,
           "seq": 13
         },
         "WAREHOUSE": {
           "todate": 3509.0,
           "buffer": 259.0,
-          "bal": 286.0,
+          "bal": 284.0,
           "seq": 14
         }
       }
@@ -2523,31 +2529,31 @@
         "TOUCHING": {
           "todate": 1202.0,
           "buffer": 527.0,
-          "bal": 527.0,
+          "bal": 526.0,
           "seq": 10
         },
         "SHADING": {
           "todate": 1004.0,
           "buffer": 198.0,
-          "bal": 725.0,
+          "bal": 724.0,
           "seq": 11
         },
         "SIZE FOR PACK": {
           "todate": 780.0,
           "buffer": 224.0,
-          "bal": 949.0,
+          "bal": 948.0,
           "seq": 12
         },
         "PACKING A": {
           "todate": 615.0,
           "buffer": 165.0,
-          "bal": 1114.0,
+          "bal": 1113.0,
           "seq": 13
         },
         "WAREHOUSE": {
           "todate": 615.0,
           "buffer": 0.0,
-          "bal": 1114.0,
+          "bal": 1113.0,
           "seq": 14
         }
       }
@@ -2626,31 +2632,31 @@
         "TOUCHING": {
           "todate": 1579.0,
           "buffer": 0.0,
-          "bal": 0.0,
+          "bal": -41.0,
           "seq": 10
         },
         "SHADING": {
           "todate": 1142.0,
           "buffer": 437.0,
-          "bal": 437.0,
+          "bal": 396.0,
           "seq": 11
         },
         "SIZE FOR PACK": {
           "todate": 940.0,
           "buffer": 202.0,
-          "bal": 639.0,
+          "bal": 598.0,
           "seq": 12
         },
         "PACKING A": {
           "todate": 935.0,
           "buffer": 5.0,
-          "bal": 644.0,
+          "bal": 603.0,
           "seq": 13
         },
         "WAREHOUSE": {
           "todate": 874.0,
           "buffer": 61.0,
-          "bal": 705.0,
+          "bal": 664.0,
           "seq": 14
         }
       }
@@ -2661,7 +2667,7 @@
       "shade": "LIGHT",
       "line_person": "",
       "line": "",
-      "first_exf": "07-Dec-26",
+      "first_exf": "-",
       "max": 1530.0,
       "customer": "GOLD",
       "color": "CINQUE AZURE",
@@ -2728,32 +2734,32 @@
         },
         "TOUCHING": {
           "todate": 1530.0,
-          "buffer": 0.0,
-          "bal": 0.0,
+          "buffer": -14.0,
+          "bal": -14.0,
           "seq": 10
         },
         "SHADING": {
           "todate": 1530.0,
           "buffer": 0.0,
-          "bal": 0.0,
+          "bal": -14.0,
           "seq": 11
         },
         "SIZE FOR PACK": {
           "todate": 1530.0,
           "buffer": 0.0,
-          "bal": 0.0,
+          "bal": -14.0,
           "seq": 12
         },
         "PACKING A": {
           "todate": 1530.0,
           "buffer": 0.0,
-          "bal": 0.0,
+          "bal": -14.0,
           "seq": 13
         },
         "WAREHOUSE": {
           "todate": 1119.0,
           "buffer": 411.0,
-          "bal": 411.0,
+          "bal": 397.0,
           "seq": 14
         }
       }
@@ -2830,33 +2836,33 @@
           "seq": 9
         },
         "TOUCHING": {
-          "todate": 3707.0,
-          "buffer": 899.0,
-          "bal": 899.0,
+          "todate": 4285.0,
+          "buffer": 317.0,
+          "bal": 317.0,
           "seq": 10
         },
         "SHADING": {
-          "todate": 2683.0,
-          "buffer": 1024.0,
-          "bal": 1923.0,
+          "todate": 4055.0,
+          "buffer": 230.0,
+          "bal": 547.0,
           "seq": 11
         },
         "SIZE FOR PACK": {
           "todate": 2000.0,
-          "buffer": 683.0,
-          "bal": 2606.0,
+          "buffer": 2055.0,
+          "bal": 2602.0,
           "seq": 12
         },
         "PACKING A": {
           "todate": 1000.0,
           "buffer": 1000.0,
-          "bal": 3606.0,
+          "bal": 3602.0,
           "seq": 13
         },
         "WAREHOUSE": {
           "todate": 1212.0,
           "buffer": -212.0,
-          "bal": 3394.0,
+          "bal": 3390.0,
           "seq": 14
         }
       }
@@ -2951,33 +2957,33 @@
           "seq": 12
         },
         "TOUCHING": {
-          "todate": 6844.0,
-          "buffer": 0.0,
+          "todate": 6713.0,
+          "buffer": 131.0,
           "bal": 0.0,
           "seq": 13
         },
         "SHADING": {
-          "todate": 6457.0,
-          "buffer": 387.0,
-          "bal": 387.0,
+          "todate": 6640.0,
+          "buffer": 73.0,
+          "bal": 73.0,
           "seq": 14
         },
         "SIZE FOR PACK": {
           "todate": 5884.0,
-          "buffer": 573.0,
-          "bal": 960.0,
+          "buffer": 756.0,
+          "bal": 829.0,
           "seq": 15
         },
         "PACKING A": {
           "todate": 5819.0,
           "buffer": 65.0,
-          "bal": 1025.0,
+          "bal": 894.0,
           "seq": 16
         },
         "WAREHOUSE": {
           "todate": 5820.0,
           "buffer": -1.0,
-          "bal": 1024.0,
+          "bal": 893.0,
           "seq": 17
         }
       }
@@ -3175,33 +3181,33 @@
           "seq": 10
         },
         "TOUCHING": {
-          "todate": 2351.0,
-          "buffer": -78.0,
-          "bal": -78.44,
+          "todate": 2271.0,
+          "buffer": 2.0,
+          "bal": -0.44,
           "seq": 11
         },
         "SHADING": {
           "todate": 2273.0,
-          "buffer": 78.0,
-          "bal": -0.44,
+          "buffer": -2.0,
+          "bal": -2.44,
           "seq": 12
         },
         "SIZE FOR PACK": {
           "todate": 2200.0,
           "buffer": 73.0,
-          "bal": 72.56,
+          "bal": 70.56,
           "seq": 13
         },
         "PACKING A": {
           "todate": 2200.0,
           "buffer": 0.0,
-          "bal": 72.56,
+          "bal": 70.56,
           "seq": 14
         },
         "WAREHOUSE": {
           "todate": 2146.0,
           "buffer": 54.0,
-          "bal": 126.56,
+          "bal": 124.56,
           "seq": 15
         }
       }
@@ -3285,32 +3291,32 @@
         },
         "TOUCHING": {
           "todate": 2776.0,
-          "buffer": 0.0,
-          "bal": 0.0,
+          "buffer": -14.0,
+          "bal": -14.0,
           "seq": 11
         },
         "SHADING": {
           "todate": 2776.0,
           "buffer": 0.0,
-          "bal": 0.0,
+          "bal": -14.0,
           "seq": 12
         },
         "SIZE FOR PACK": {
           "todate": 2776.0,
           "buffer": 0.0,
-          "bal": 0.0,
+          "bal": -14.0,
           "seq": 13
         },
         "PACKING A": {
           "todate": 2776.0,
           "buffer": 0.0,
-          "bal": 0.0,
+          "bal": -14.0,
           "seq": 14
         },
         "WAREHOUSE": {
           "todate": 2404.0,
           "buffer": 372.0,
-          "bal": 372.0,
+          "bal": 358.0,
           "seq": 15
         }
       }
@@ -3375,45 +3381,45 @@
           "seq": 7
         },
         "PRESS_BULK": {
-          "todate": 2950.0,
-          "buffer": 363.0,
-          "bal": 363.0,
+          "todate": 3085.0,
+          "buffer": 228.0,
+          "bal": 228.0,
           "seq": 8
         },
         "CHECKING": {
-          "todate": 2556.0,
-          "buffer": 394.0,
-          "bal": 757.0,
+          "todate": 2804.0,
+          "buffer": 281.0,
+          "bal": 509.0,
           "seq": 9
         },
         "TOUCHING": {
           "todate": 2524.0,
-          "buffer": 32.0,
-          "bal": 789.0,
+          "buffer": 277.0,
+          "bal": 786.0,
           "seq": 10
         },
         "SHADING": {
           "todate": 2440.0,
           "buffer": 84.0,
-          "bal": 873.0,
+          "bal": 870.0,
           "seq": 11
         },
         "SIZE FOR PACK": {
-          "todate": 900.0,
-          "buffer": 1540.0,
-          "bal": 2413.0,
+          "todate": 1400.0,
+          "buffer": 1040.0,
+          "bal": 1910.0,
           "seq": 12
         },
         "PACKING A": {
           "todate": 630.0,
-          "buffer": 270.0,
-          "bal": 2683.0,
+          "buffer": 770.0,
+          "bal": 2680.0,
           "seq": 13
         },
         "WAREHOUSE": {
           "todate": 488.0,
           "buffer": 142.0,
-          "bal": 2825.0,
+          "bal": 2822.0,
           "seq": 14
         }
       }
@@ -3490,32 +3496,32 @@
           "seq": 9
         },
         "CHECKING": {
-          "todate": 2324.0,
-          "buffer": 264.0,
-          "bal": 264.0,
+          "todate": 2588.0,
+          "buffer": 0.0,
+          "bal": 0.0,
           "seq": 10
         },
         "MEASUREMENT @ PRESS": {
-          "todate": 1216.0,
-          "buffer": 1108.0,
-          "bal": 1372.0,
+          "todate": 2016.0,
+          "buffer": 572.0,
+          "bal": 572.0,
           "seq": 11
         },
         "TOUCHING": {
-          "todate": 1130.0,
-          "buffer": 86.0,
-          "bal": 1458.0,
+          "todate": 1918.0,
+          "buffer": 98.0,
+          "bal": 670.0,
           "seq": 12
         },
         "SHADING": {
-          "todate": 1130.0,
-          "buffer": 0.0,
-          "bal": 1458.0,
+          "todate": 1700.0,
+          "buffer": 218.0,
+          "bal": 888.0,
           "seq": 13
         },
         "SIZE FOR PACK": {
           "todate": 982.0,
-          "buffer": 148.0,
+          "buffer": 718.0,
           "bal": 1606.0,
           "seq": 14
         },
@@ -3612,32 +3618,32 @@
         },
         "TOUCHING": {
           "todate": 10881.0,
-          "buffer": 0.0,
-          "bal": 0.0,
+          "buffer": -74.0,
+          "bal": -74.0,
           "seq": 11
         },
         "SHADING": {
           "todate": 10881.0,
           "buffer": 0.0,
-          "bal": 0.0,
+          "bal": -74.0,
           "seq": 12
         },
         "SIZE FOR PACK": {
           "todate": 10100.0,
           "buffer": 781.0,
-          "bal": 781.0,
+          "bal": 707.0,
           "seq": 13
         },
         "PACKING A": {
           "todate": 9816.0,
           "buffer": 284.0,
-          "bal": 1065.0,
+          "bal": 991.0,
           "seq": 14
         },
         "WAREHOUSE": {
           "todate": 9639.0,
           "buffer": 177.0,
-          "bal": 1242.0,
+          "bal": 1168.0,
           "seq": 15
         }
       }
@@ -3660,56 +3666,56 @@
           "seq": 0
         },
         "SHADING WASHING": {
-          "todate": 7497.0,
-          "buffer": 0.0,
-          "bal": 4631.0,
+          "todate": 8885.0,
+          "buffer": -1388.0,
+          "bal": 3243.0,
           "seq": 1
         },
         "LEATHER PATCH": {
-          "todate": 5850.0,
-          "buffer": 1647.0,
-          "bal": 6278.0,
+          "todate": 7050.0,
+          "buffer": 1835.0,
+          "bal": 5078.0,
           "seq": 2
         },
         "SIZING (BASEMENT)": {
-          "todate": 2173.0,
-          "buffer": 3677.0,
-          "bal": 9955.0,
+          "todate": 6048.0,
+          "buffer": 1002.0,
+          "bal": 6080.0,
           "seq": 3
         },
         "LABEL (BASEMENT)": {
-          "todate": 1559.0,
-          "buffer": 614.0,
-          "bal": 10569.0,
+          "todate": 4559.0,
+          "buffer": 1489.0,
+          "bal": 7569.0,
           "seq": 4
         },
         "CROPPING": {
-          "todate": 500.0,
-          "buffer": 1059.0,
-          "bal": 11628.0,
+          "todate": 1820.0,
+          "buffer": 2739.0,
+          "bal": 10308.0,
           "seq": 5
         },
         "RIVET": {
-          "todate": 0.0,
-          "buffer": 500.0,
-          "bal": 12128.0,
+          "todate": 1270.0,
+          "buffer": 550.0,
+          "bal": 10858.0,
           "seq": 6
         },
         "ZIP BUTTON": {
-          "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 12128.0,
+          "todate": 1340.0,
+          "buffer": -70.0,
+          "bal": 10788.0,
           "seq": 7
         },
         "PRESS_BULK": {
-          "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 12128.0,
+          "todate": 1460.0,
+          "buffer": -120.0,
+          "bal": 10668.0,
           "seq": 8
         },
         "CHECKING": {
           "todate": 0.0,
-          "buffer": 0.0,
+          "buffer": 1460.0,
           "bal": 12128.0,
           "seq": 9
         },
@@ -3824,32 +3830,32 @@
         },
         "TOUCHING": {
           "todate": 10457.0,
-          "buffer": 21.0,
-          "bal": 21.0,
+          "buffer": 18.0,
+          "bal": 18.0,
           "seq": 10
         },
         "SHADING": {
           "todate": 10413.0,
           "buffer": 44.0,
-          "bal": 65.0,
+          "bal": 62.0,
           "seq": 11
         },
         "SIZE FOR PACK": {
-          "todate": 10409.0,
-          "buffer": 4.0,
-          "bal": 69.0,
+          "todate": 10449.0,
+          "buffer": -36.0,
+          "bal": 26.0,
           "seq": 12
         },
         "PACKING A": {
-          "todate": 10209.0,
-          "buffer": 200.0,
-          "bal": 269.0,
+          "todate": 10449.0,
+          "buffer": 0.0,
+          "bal": 26.0,
           "seq": 13
         },
         "WAREHOUSE": {
           "todate": 10131.0,
-          "buffer": 78.0,
-          "bal": 347.0,
+          "buffer": 318.0,
+          "bal": 344.0,
           "seq": 14
         }
       }
@@ -3927,32 +3933,32 @@
         },
         "TOUCHING": {
           "todate": 5670.0,
-          "buffer": 0.0,
-          "bal": 0.0,
+          "buffer": -28.0,
+          "bal": -28.0,
           "seq": 10
         },
         "SHADING": {
           "todate": 5670.0,
           "buffer": 0.0,
-          "bal": 0.0,
+          "bal": -28.0,
           "seq": 11
         },
         "SIZE FOR PACK": {
           "todate": 5670.0,
           "buffer": 0.0,
-          "bal": 0.0,
+          "bal": -28.0,
           "seq": 12
         },
         "PACKING A": {
           "todate": 5670.0,
           "buffer": 0.0,
-          "bal": 0.0,
+          "bal": -28.0,
           "seq": 13
         },
         "WAREHOUSE": {
           "todate": 5612.0,
           "buffer": 58.0,
-          "bal": 58.0,
+          "bal": 30.0,
           "seq": 14
         }
       }
@@ -4017,20 +4023,20 @@
           "seq": 7
         },
         "PRESS_BULK": {
-          "todate": 7256.0,
-          "buffer": 263.0,
-          "bal": 263.0,
+          "todate": 7356.0,
+          "buffer": 163.0,
+          "bal": 163.0,
           "seq": 8
         },
         "CHECKING": {
-          "todate": 6380.0,
-          "buffer": 876.0,
-          "bal": 1139.0,
+          "todate": 7210.0,
+          "buffer": 146.0,
+          "bal": 309.0,
           "seq": 9
         },
         "TOUCHING": {
           "todate": 6181.0,
-          "buffer": 199.0,
+          "buffer": 1029.0,
           "bal": 1338.0,
           "seq": 10
         },
@@ -4308,20 +4314,20 @@
           "seq": 2
         },
         "SIZING (BASEMENT)": {
-          "todate": 5276.0,
-          "buffer": 3180.0,
-          "bal": 3180.0,
+          "todate": 8456.0,
+          "buffer": 0.0,
+          "bal": 0.0,
           "seq": 3
         },
         "LABEL (BASEMENT)": {
-          "todate": 0.0,
-          "buffer": 5276.0,
-          "bal": 8456.0,
+          "todate": 5508.0,
+          "buffer": 2948.0,
+          "bal": 2948.0,
           "seq": 4
         },
         "CROPPING": {
           "todate": 0.0,
-          "buffer": 0.0,
+          "buffer": 5508.0,
           "bal": 8456.0,
           "seq": 5
         },
@@ -4357,32 +4363,32 @@
         },
         "TOUCHING": {
           "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 8456.0,
+          "buffer": -6.0,
+          "bal": 8450.0,
           "seq": 11
         },
         "SHADING": {
           "todate": 0.0,
           "buffer": 0.0,
-          "bal": 8456.0,
+          "bal": 8450.0,
           "seq": 12
         },
         "SIZE FOR PACK": {
           "todate": 0.0,
           "buffer": 0.0,
-          "bal": 8456.0,
+          "bal": 8450.0,
           "seq": 13
         },
         "PACKING A": {
           "todate": 0.0,
           "buffer": 0.0,
-          "bal": 8456.0,
+          "bal": 8450.0,
           "seq": 14
         },
         "WAREHOUSE": {
           "todate": 0.0,
           "buffer": 0.0,
-          "bal": 8456.0,
+          "bal": 8450.0,
           "seq": 15
         }
       }
@@ -4429,44 +4435,44 @@
           "seq": 4
         },
         "BACK PKT LABEL MUBASHIR": {
-          "todate": 4830.0,
-          "buffer": 449.0,
-          "bal": 449.0,
+          "todate": 5210.0,
+          "buffer": 69.0,
+          "bal": 69.0,
           "seq": 5
         },
         "CROPPING": {
-          "todate": 2840.0,
-          "buffer": 1990.0,
-          "bal": 2439.0,
+          "todate": 4660.0,
+          "buffer": 550.0,
+          "bal": 619.0,
           "seq": 6
         },
         "RIVET": {
-          "todate": 800.0,
-          "buffer": 2040.0,
-          "bal": 4479.0,
+          "todate": 3700.0,
+          "buffer": 960.0,
+          "bal": 1579.0,
           "seq": 7
         },
         "ZIP BUTTON": {
-          "todate": 795.0,
-          "buffer": 5.0,
-          "bal": 4484.0,
+          "todate": 3636.0,
+          "buffer": 64.0,
+          "bal": 1643.0,
           "seq": 8
         },
         "PRESS_BULK": {
-          "todate": 785.0,
-          "buffer": 10.0,
-          "bal": 4494.0,
+          "todate": 3580.0,
+          "buffer": 56.0,
+          "bal": 1699.0,
           "seq": 9
         },
         "HEM FRAY": {
-          "todate": 0.0,
-          "buffer": 785.0,
-          "bal": 5279.0,
+          "todate": 500.0,
+          "buffer": 3080.0,
+          "bal": 4779.0,
           "seq": 10
         },
         "MEASUREMENT @ PRESS": {
           "todate": 0.0,
-          "buffer": 0.0,
+          "buffer": 500.0,
           "bal": 5279.0,
           "seq": 11
         },
@@ -4526,20 +4532,20 @@
           "seq": 0
         },
         "SHADING WASHING": {
-          "todate": 180.0,
-          "buffer": 1510.0,
-          "bal": 3427.74,
+          "todate": 1116.0,
+          "buffer": 574.0,
+          "bal": 2491.74,
           "seq": 1
         },
         "LEATHER PATCH": {
-          "todate": 100.0,
-          "buffer": 80.0,
-          "bal": 3507.74,
+          "todate": 620.0,
+          "buffer": 496.0,
+          "bal": 2987.74,
           "seq": 2
         },
         "SIZING (BASEMENT)": {
           "todate": 0.0,
-          "buffer": 100.0,
+          "buffer": 620.0,
           "bal": 3607.74,
           "seq": 3
         },
@@ -4665,26 +4671,26 @@
           "seq": 4
         },
         "RIVET": {
-          "todate": 2261.0,
-          "buffer": 1929.0,
-          "bal": 1952.0,
+          "todate": 4161.0,
+          "buffer": 29.0,
+          "bal": 52.0,
           "seq": 5
         },
         "ZIP BUTTON": {
-          "todate": 820.0,
-          "buffer": 1441.0,
-          "bal": 3393.0,
+          "todate": 4356.0,
+          "buffer": -195.0,
+          "bal": -143.0,
           "seq": 6
         },
         "PRESS_BULK": {
-          "todate": 570.0,
-          "buffer": 250.0,
-          "bal": 3643.0,
+          "todate": 4164.0,
+          "buffer": 192.0,
+          "bal": 49.0,
           "seq": 7
         },
         "MEASUREMENT @ PRESS": {
           "todate": 0.0,
-          "buffer": 570.0,
+          "buffer": 4164.0,
           "bal": 4213.0,
           "seq": 8
         },
@@ -4931,33 +4937,33 @@
           "seq": 11
         },
         "TOUCHING": {
-          "todate": 1556.0,
-          "buffer": 166.0,
-          "bal": 166.0,
+          "todate": 1612.0,
+          "buffer": 110.0,
+          "bal": 105.0,
           "seq": 12
         },
         "SHADING": {
           "todate": 1555.0,
-          "buffer": 1.0,
-          "bal": 167.0,
+          "buffer": 57.0,
+          "bal": 162.0,
           "seq": 13
         },
         "SIZE FOR PACK": {
-          "todate": 1400.0,
-          "buffer": 155.0,
-          "bal": 322.0,
+          "todate": 1441.0,
+          "buffer": 114.0,
+          "bal": 276.0,
           "seq": 14
         },
         "PACKING A": {
-          "todate": 0.0,
-          "buffer": 1400.0,
-          "bal": 1722.0,
+          "todate": 1441.0,
+          "buffer": 0.0,
+          "bal": 276.0,
           "seq": 15
         },
         "WAREHOUSE": {
           "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 1722.0,
+          "buffer": 1441.0,
+          "bal": 1717.0,
           "seq": 16
         }
       }
@@ -4986,14 +4992,14 @@
           "seq": 1
         },
         "LEATHER PATCH": {
-          "todate": 3151.0,
-          "buffer": 9.0,
-          "bal": 9.0,
+          "todate": 3160.0,
+          "buffer": 0.0,
+          "bal": 0.0,
           "seq": 2
         },
         "SIZING (2ND FLOOR)": {
           "todate": 3160.0,
-          "buffer": -9.0,
+          "buffer": 0.0,
           "bal": 0.0,
           "seq": 3
         },
@@ -5016,51 +5022,51 @@
           "seq": 6
         },
         "ZIP BUTTON": {
-          "todate": 3021.0,
-          "buffer": 0.0,
-          "bal": 139.0,
+          "todate": 3109.0,
+          "buffer": -88.0,
+          "bal": 51.0,
           "seq": 7
         },
         "PRESS_BULK": {
-          "todate": 2755.0,
-          "buffer": 266.0,
-          "bal": 405.0,
+          "todate": 2925.0,
+          "buffer": 184.0,
+          "bal": 235.0,
           "seq": 8
         },
         "CHECKING": {
-          "todate": 2230.0,
-          "buffer": 525.0,
-          "bal": 930.0,
+          "todate": 2916.0,
+          "buffer": 9.0,
+          "bal": 244.0,
           "seq": 9
         },
         "TOUCHING": {
-          "todate": 2008.0,
-          "buffer": 222.0,
-          "bal": 1152.0,
+          "todate": 2302.0,
+          "buffer": 614.0,
+          "bal": 857.0,
           "seq": 10
         },
         "SHADING": {
-          "todate": 1715.0,
-          "buffer": 293.0,
-          "bal": 1445.0,
+          "todate": 2301.0,
+          "buffer": 1.0,
+          "bal": 858.0,
           "seq": 11
         },
         "SIZE FOR PACK": {
-          "todate": 0.0,
-          "buffer": 1715.0,
-          "bal": 3160.0,
+          "todate": 1400.0,
+          "buffer": 901.0,
+          "bal": 1759.0,
           "seq": 12
         },
         "PACKING A": {
           "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 3160.0,
+          "buffer": 1400.0,
+          "bal": 3159.0,
           "seq": 13
         },
         "WAREHOUSE": {
           "todate": 0.0,
           "buffer": 0.0,
-          "bal": 3160.0,
+          "bal": 3159.0,
           "seq": 14
         }
       }
@@ -5144,32 +5150,32 @@
         },
         "TOUCHING": {
           "todate": 15117.0,
-          "buffer": 0.0,
-          "bal": 0.0,
+          "buffer": 17.0,
+          "bal": 17.0,
           "seq": 11
         },
         "SHADING": {
           "todate": 15117.0,
           "buffer": 0.0,
-          "bal": 0.0,
+          "bal": 17.0,
           "seq": 12
         },
         "SIZE FOR PACK": {
           "todate": 15117.0,
           "buffer": 0.0,
-          "bal": 0.0,
+          "bal": 17.0,
           "seq": 13
         },
         "PACKING A": {
           "todate": 15117.0,
           "buffer": 0.0,
-          "bal": 0.0,
+          "bal": 17.0,
           "seq": 14
         },
         "WAREHOUSE": {
           "todate": 14847.0,
           "buffer": 270.0,
-          "bal": 270.0,
+          "bal": 287.0,
           "seq": 15
         }
       }
@@ -5246,33 +5252,33 @@
           "seq": 9
         },
         "TOUCHING": {
-          "todate": 6107.0,
-          "buffer": 503.0,
-          "bal": 503.0,
+          "todate": 6138.0,
+          "buffer": 472.0,
+          "bal": 457.0,
           "seq": 10
         },
         "SHADING": {
-          "todate": 5359.0,
-          "buffer": 748.0,
-          "bal": 1251.0,
+          "todate": 5940.0,
+          "buffer": 198.0,
+          "bal": 655.0,
           "seq": 11
         },
         "SIZE FOR PACK": {
-          "todate": 5142.0,
-          "buffer": 217.0,
-          "bal": 1468.0,
+          "todate": 5360.0,
+          "buffer": 580.0,
+          "bal": 1235.0,
           "seq": 12
         },
         "PACKING A": {
-          "todate": 4942.0,
-          "buffer": 200.0,
-          "bal": 1668.0,
+          "todate": 5360.0,
+          "buffer": 0.0,
+          "bal": 1235.0,
           "seq": 13
         },
         "WAREHOUSE": {
           "todate": 4257.0,
-          "buffer": 685.0,
-          "bal": 2353.0,
+          "buffer": 1103.0,
+          "bal": 2338.0,
           "seq": 14
         }
       }
@@ -5350,32 +5356,32 @@
         },
         "TOUCHING": {
           "todate": 12752.0,
-          "buffer": 0.0,
-          "bal": 0.0,
+          "buffer": -10.0,
+          "bal": -10.0,
           "seq": 10
         },
         "SHADING": {
           "todate": 12752.0,
           "buffer": 0.0,
-          "bal": 0.0,
+          "bal": -10.0,
           "seq": 11
         },
         "SIZE FOR PACK": {
           "todate": 12752.0,
           "buffer": 0.0,
-          "bal": 0.0,
+          "bal": -10.0,
           "seq": 12
         },
         "PACKING A": {
           "todate": 12752.0,
           "buffer": 0.0,
-          "bal": 0.0,
+          "bal": -10.0,
           "seq": 13
         },
         "WAREHOUSE": {
           "todate": 12535.0,
           "buffer": 217.0,
-          "bal": 217.0,
+          "bal": 207.0,
           "seq": 14
         }
       }
@@ -5398,32 +5404,32 @@
           "seq": 0
         },
         "SHADING WASHING": {
-          "todate": 275.0,
-          "buffer": 0.0,
-          "bal": 8880.0,
+          "todate": 4760.0,
+          "buffer": -4485.0,
+          "bal": 4395.0,
           "seq": 1
         },
         "LEATHER PATCH": {
-          "todate": 0.0,
-          "buffer": 275.0,
-          "bal": 9155.0,
+          "todate": 1600.0,
+          "buffer": 3160.0,
+          "bal": 7555.0,
           "seq": 2
         },
         "SIZING (2ND FLOOR)": {
-          "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 9155.0,
+          "todate": 229.0,
+          "buffer": 1371.0,
+          "bal": 8926.0,
           "seq": 3
         },
         "LABEL (2ND FLOOR)": {
-          "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 9155.0,
+          "todate": 102.0,
+          "buffer": 127.0,
+          "bal": 9053.0,
           "seq": 4
         },
         "CROPPING": {
           "todate": 0.0,
-          "buffer": 0.0,
+          "buffer": 102.0,
           "bal": 9155.0,
           "seq": 5
         },
@@ -5493,8 +5499,8 @@
       "main_job": "M07868",
       "pc9": "A3410-0076",
       "shade": "LIGHT",
-      "line_person": "",
-      "line": "",
+      "line_person": "IBRAHIM",
+      "line": "A",
       "first_exf": "01-Jan-27",
       "max": 2455.14,
       "customer": "LEVIS",
@@ -5677,32 +5683,32 @@
         },
         "TOUCHING": {
           "todate": 3898.0,
-          "buffer": 0.0,
-          "bal": 0.0,
+          "buffer": -38.0,
+          "bal": -38.0,
           "seq": 11
         },
         "SHADING": {
           "todate": 3894.0,
           "buffer": 4.0,
-          "bal": 4.0,
+          "bal": -34.0,
           "seq": 12
         },
         "SIZE FOR PACK": {
           "todate": 3898.0,
           "buffer": -4.0,
-          "bal": 0.0,
+          "bal": -38.0,
           "seq": 13
         },
         "PACKING A": {
           "todate": 3898.0,
           "buffer": 0.0,
-          "bal": 0.0,
+          "bal": -38.0,
           "seq": 14
         },
         "WAREHOUSE": {
           "todate": 3737.0,
           "buffer": 161.0,
-          "bal": 161.0,
+          "bal": 123.0,
           "seq": 15
         }
       }
@@ -5779,45 +5785,45 @@
           "seq": 9
         },
         "MEASUREMENT @ PRESS": {
-          "todate": 7802.0,
-          "buffer": 269.0,
-          "bal": 269.0,
+          "todate": 7930.0,
+          "buffer": 141.0,
+          "bal": 141.0,
           "seq": 10
         },
         "CHECKING": {
-          "todate": 7561.0,
-          "buffer": 241.0,
-          "bal": 510.0,
+          "todate": 7911.0,
+          "buffer": 19.0,
+          "bal": 160.0,
           "seq": 11
         },
         "TOUCHING": {
-          "todate": 7415.0,
-          "buffer": 146.0,
-          "bal": 656.0,
+          "todate": 7787.0,
+          "buffer": 124.0,
+          "bal": 279.0,
           "seq": 12
         },
         "SHADING": {
-          "todate": 7039.0,
-          "buffer": 376.0,
-          "bal": 1032.0,
+          "todate": 7463.0,
+          "buffer": 324.0,
+          "bal": 603.0,
           "seq": 13
         },
         "SIZE FOR PACK": {
           "todate": 6400.0,
-          "buffer": 639.0,
-          "bal": 1671.0,
+          "buffer": 1063.0,
+          "bal": 1666.0,
           "seq": 14
         },
         "PACKING A": {
-          "todate": 5558.0,
-          "buffer": 842.0,
-          "bal": 2513.0,
+          "todate": 6311.0,
+          "buffer": 89.0,
+          "bal": 1755.0,
           "seq": 15
         },
         "WAREHOUSE": {
           "todate": 5165.0,
-          "buffer": 393.0,
-          "bal": 2906.0,
+          "buffer": 1146.0,
+          "bal": 2901.0,
           "seq": 16
         }
       }
@@ -5907,32 +5913,32 @@
         },
         "TOUCHING": {
           "todate": 12082.0,
-          "buffer": -4.0,
-          "bal": 0.0,
+          "buffer": -26.0,
+          "bal": -22.0,
           "seq": 12
         },
         "SHADING": {
           "todate": 12082.0,
           "buffer": 0.0,
-          "bal": 0.0,
+          "bal": -22.0,
           "seq": 13
         },
         "SIZE FOR PACK": {
           "todate": 12082.0,
           "buffer": 0.0,
-          "bal": 0.0,
+          "bal": -22.0,
           "seq": 14
         },
         "PACKING A": {
           "todate": 12082.0,
           "buffer": 0.0,
-          "bal": 0.0,
+          "bal": -22.0,
           "seq": 15
         },
         "WAREHOUSE": {
           "todate": 11962.0,
           "buffer": 120.0,
-          "bal": 120.0,
+          "bal": 98.0,
           "seq": 16
         }
       }
@@ -5955,56 +5961,56 @@
           "seq": 0
         },
         "SHADING WASHING": {
-          "todate": 2489.0,
-          "buffer": 86.0,
-          "bal": 625.0,
+          "todate": 2758.0,
+          "buffer": -183.0,
+          "bal": 356.0,
           "seq": 1
         },
         "LEATHER PATCH": {
-          "todate": 2300.0,
-          "buffer": 189.0,
-          "bal": 814.0,
+          "todate": 2490.0,
+          "buffer": 268.0,
+          "bal": 624.0,
           "seq": 2
         },
         "SIZING (BASEMENT)": {
-          "todate": 1053.0,
-          "buffer": 1247.0,
-          "bal": 2061.0,
+          "todate": 1338.0,
+          "buffer": 1152.0,
+          "bal": 1776.0,
           "seq": 3
         },
         "LABEL (BASEMENT)": {
           "todate": 1060.0,
-          "buffer": -7.0,
+          "buffer": 278.0,
           "bal": 2054.0,
           "seq": 4
         },
         "CROPPING": {
-          "todate": 0.0,
-          "buffer": 1060.0,
-          "bal": 3114.0,
+          "todate": 820.0,
+          "buffer": 240.0,
+          "bal": 2294.0,
           "seq": 5
         },
         "RIVET": {
-          "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 3114.0,
+          "todate": 785.0,
+          "buffer": 35.0,
+          "bal": 2329.0,
           "seq": 6
         },
         "ZIP BUTTON": {
-          "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 3114.0,
+          "todate": 650.0,
+          "buffer": 135.0,
+          "bal": 2464.0,
           "seq": 7
         },
         "PRESS_BULK": {
-          "todate": 0.0,
+          "todate": 650.0,
           "buffer": 0.0,
-          "bal": 3114.0,
+          "bal": 2464.0,
           "seq": 8
         },
         "CHECKING": {
           "todate": 0.0,
-          "buffer": 0.0,
+          "buffer": 650.0,
           "bal": 3114.0,
           "seq": 9
         },
@@ -6120,31 +6126,31 @@
         "TOUCHING": {
           "todate": 13519.0,
           "buffer": 9.0,
-          "bal": 0.0,
+          "bal": -20.0,
           "seq": 10
         },
         "SHADING": {
           "todate": 13519.0,
           "buffer": 0.0,
-          "bal": 0.0,
+          "bal": -20.0,
           "seq": 11
         },
         "SIZE FOR PACK": {
-          "todate": 13415.0,
-          "buffer": 104.0,
-          "bal": 104.0,
+          "todate": 13519.0,
+          "buffer": 0.0,
+          "bal": -20.0,
           "seq": 12
         },
         "PACKING A": {
-          "todate": 13350.0,
-          "buffer": 65.0,
-          "bal": 169.0,
+          "todate": 13519.0,
+          "buffer": 0.0,
+          "bal": -20.0,
           "seq": 13
         },
         "WAREHOUSE": {
           "todate": 13348.0,
-          "buffer": 2.0,
-          "bal": 171.0,
+          "buffer": 171.0,
+          "bal": 151.0,
           "seq": 14
         }
       }
@@ -6167,20 +6173,20 @@
           "seq": 0
         },
         "SHADING WASHING": {
-          "todate": 829.0,
-          "buffer": 962.0,
-          "bal": 952.0,
+          "todate": 1373.0,
+          "buffer": 418.0,
+          "bal": 408.0,
           "seq": 1
         },
         "LEATHER PATCH": {
-          "todate": 700.0,
-          "buffer": 129.0,
-          "bal": 1081.0,
+          "todate": 1240.0,
+          "buffer": 133.0,
+          "bal": 541.0,
           "seq": 2
         },
         "SIZING (BASEMENT)": {
           "todate": 604.0,
-          "buffer": 96.0,
+          "buffer": 636.0,
           "bal": 1177.0,
           "seq": 3
         },
@@ -6282,14 +6288,14 @@
           "seq": 1
         },
         "LEATHER PATCH": {
-          "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 1591.0,
+          "todate": 250.0,
+          "buffer": -250.0,
+          "bal": 1341.0,
           "seq": 2
         },
         "SIZING (2ND FLOOR)": {
           "todate": 0.0,
-          "buffer": 0.0,
+          "buffer": 250.0,
           "bal": 1591.0,
           "seq": 3
         },
@@ -6433,39 +6439,39 @@
           "seq": 8
         },
         "CHECKING": {
-          "todate": 3319.0,
-          "buffer": -77.0,
-          "bal": 71.0,
+          "todate": 3369.0,
+          "buffer": -127.0,
+          "bal": 21.0,
           "seq": 9
         },
         "TOUCHING": {
           "todate": 3286.0,
-          "buffer": 33.0,
-          "bal": 104.0,
+          "buffer": 83.0,
+          "bal": 93.0,
           "seq": 10
         },
         "SHADING": {
-          "todate": 3235.0,
-          "buffer": 51.0,
-          "bal": 155.0,
+          "todate": 3260.0,
+          "buffer": 26.0,
+          "bal": 119.0,
           "seq": 11
         },
         "SIZE FOR PACK": {
           "todate": 2700.0,
-          "buffer": 535.0,
-          "bal": 690.0,
+          "buffer": 560.0,
+          "bal": 679.0,
           "seq": 12
         },
         "PACKING A": {
           "todate": 2143.0,
           "buffer": 557.0,
-          "bal": 1247.0,
+          "bal": 1236.0,
           "seq": 13
         },
         "WAREHOUSE": {
           "todate": 2048.0,
           "buffer": 95.0,
-          "bal": 1342.0,
+          "bal": 1331.0,
           "seq": 14
         }
       }
@@ -6627,38 +6633,38 @@
           "seq": 4
         },
         "CROPPING": {
-          "todate": 9000.0,
-          "buffer": 849.0,
-          "bal": 849.0,
+          "todate": 9849.0,
+          "buffer": 0.0,
+          "bal": 0.0,
           "seq": 5
         },
         "RIVET": {
-          "todate": 7525.0,
-          "buffer": 1475.0,
-          "bal": 2324.0,
+          "todate": 9325.0,
+          "buffer": 524.0,
+          "bal": 524.0,
           "seq": 6
         },
         "ZIP BUTTON": {
-          "todate": 6530.0,
-          "buffer": 995.0,
-          "bal": 3319.0,
+          "todate": 8896.0,
+          "buffer": 429.0,
+          "bal": 953.0,
           "seq": 7
         },
         "PRESS_BULK": {
-          "todate": 4845.0,
-          "buffer": 1685.0,
-          "bal": 5004.0,
+          "todate": 8380.0,
+          "buffer": 516.0,
+          "bal": 1469.0,
           "seq": 8
         },
         "MEASUREMENT @ PRESS": {
-          "todate": 0.0,
-          "buffer": 4845.0,
-          "bal": 9849.0,
+          "todate": 1046.0,
+          "buffer": 7334.0,
+          "bal": 8803.0,
           "seq": 9
         },
         "CHECKING": {
           "todate": 0.0,
-          "buffer": 0.0,
+          "buffer": 1046.0,
           "bal": 9849.0,
           "seq": 10
         },
@@ -6730,20 +6736,20 @@
           "seq": 3
         },
         "LABEL (BASEMENT)": {
-          "todate": 3983.0,
-          "buffer": 977.0,
-          "bal": 977.0,
+          "todate": 4869.0,
+          "buffer": 91.0,
+          "bal": 91.0,
           "seq": 4
         },
         "CROPPING": {
-          "todate": 0.0,
-          "buffer": 3983.0,
-          "bal": 4960.0,
+          "todate": 731.0,
+          "buffer": 4138.0,
+          "bal": 4229.0,
           "seq": 5
         },
         "RIVET": {
           "todate": 0.0,
-          "buffer": 0.0,
+          "buffer": 731.0,
           "bal": 4960.0,
           "seq": 6
         },
@@ -6877,31 +6883,31 @@
         "TOUCHING": {
           "todate": 18481.0,
           "buffer": 9.0,
-          "bal": 9.0,
+          "bal": 4.0,
           "seq": 10
         },
         "SHADING": {
           "todate": 18490.0,
           "buffer": -9.0,
-          "bal": 0.0,
+          "bal": -5.0,
           "seq": 11
         },
         "SIZE FOR PACK": {
           "todate": 18490.0,
           "buffer": 0.0,
-          "bal": 0.0,
+          "bal": -5.0,
           "seq": 12
         },
         "PACKING A": {
-          "todate": 14631.0,
-          "buffer": 3859.0,
-          "bal": 3859.0,
+          "todate": 18190.0,
+          "buffer": 300.0,
+          "bal": 295.0,
           "seq": 13
         },
         "WAREHOUSE": {
           "todate": 12629.0,
-          "buffer": 2002.0,
-          "bal": 5861.0,
+          "buffer": 5561.0,
+          "bal": 5856.0,
           "seq": 14
         }
       }
@@ -6930,74 +6936,74 @@
           "seq": 1
         },
         "LEATHER PATCH": {
-          "todate": 17031.0,
-          "buffer": 651.0,
-          "bal": 957.0,
+          "todate": 17131.0,
+          "buffer": 551.0,
+          "bal": 857.0,
           "seq": 2
         },
         "SIZING (BASEMENT)": {
-          "todate": 16939.0,
-          "buffer": 92.0,
-          "bal": 1049.0,
+          "todate": 18414.0,
+          "buffer": -1283.0,
+          "bal": -426.0,
           "seq": 3
         },
         "LABEL (BASEMENT)": {
-          "todate": 16936.0,
-          "buffer": 3.0,
-          "bal": 1052.0,
+          "todate": 18249.0,
+          "buffer": 165.0,
+          "bal": -261.0,
           "seq": 4
         },
         "CROPPING": {
-          "todate": 16910.0,
-          "buffer": 26.0,
-          "bal": 1078.0,
+          "todate": 17650.0,
+          "buffer": 599.0,
+          "bal": 338.0,
           "seq": 5
         },
         "RIVET": {
-          "todate": 15645.0,
-          "buffer": 1265.0,
-          "bal": 2343.0,
+          "todate": 17775.0,
+          "buffer": -125.0,
+          "bal": 213.0,
           "seq": 6
         },
         "ZIP BUTTON": {
-          "todate": 15643.0,
-          "buffer": 2.0,
-          "bal": 2345.0,
+          "todate": 16886.0,
+          "buffer": 889.0,
+          "bal": 1102.0,
           "seq": 7
         },
         "PRESS_BULK": {
-          "todate": 11774.0,
-          "buffer": 3869.0,
-          "bal": 6214.0,
+          "todate": 13874.0,
+          "buffer": 3012.0,
+          "bal": 4114.0,
           "seq": 8
         },
         "CHECKING": {
-          "todate": 7359.0,
-          "buffer": 4415.0,
-          "bal": 10629.0,
+          "todate": 9415.0,
+          "buffer": 4459.0,
+          "bal": 8573.0,
           "seq": 9
         },
         "TOUCHING": {
-          "todate": 2978.0,
-          "buffer": 4381.0,
-          "bal": 15010.0,
+          "todate": 6380.0,
+          "buffer": 3035.0,
+          "bal": 11608.0,
           "seq": 10
         },
         "SHADING": {
-          "todate": 2978.0,
-          "buffer": 0.0,
-          "bal": 15010.0,
+          "todate": 6492.0,
+          "buffer": -112.0,
+          "bal": 11496.0,
           "seq": 11
         },
         "SIZE FOR PACK": {
-          "todate": 0.0,
-          "buffer": 2978.0,
-          "bal": 17988.0,
+          "todate": 2010.0,
+          "buffer": 4482.0,
+          "bal": 15978.0,
           "seq": 12
         },
         "PACKING A": {
           "todate": 0.0,
-          "buffer": 0.0,
+          "buffer": 2010.0,
           "bal": 17988.0,
           "seq": 13
         },
@@ -7027,56 +7033,56 @@
           "seq": 0
         },
         "SHADING WASHING": {
-          "todate": 12050.0,
-          "buffer": 957.0,
-          "bal": 946.0,
+          "todate": 12530.0,
+          "buffer": 477.0,
+          "bal": 466.0,
           "seq": 1
         },
         "LEATHER PATCH": {
           "todate": 12050.0,
-          "buffer": 0.0,
+          "buffer": 480.0,
           "bal": 946.0,
           "seq": 2
         },
         "SIZING (2ND FLOOR)": {
-          "todate": 11879.0,
-          "buffer": 171.0,
-          "bal": 1117.0,
+          "todate": 12996.0,
+          "buffer": -946.0,
+          "bal": 0.0,
           "seq": 3
         },
         "LABEL (2ND FLOOR)": {
-          "todate": 11879.0,
+          "todate": 12996.0,
           "buffer": 0.0,
-          "bal": 1117.0,
+          "bal": 0.0,
           "seq": 4
         },
         "CROPPING": {
-          "todate": 8060.0,
-          "buffer": 3819.0,
-          "bal": 4936.0,
+          "todate": 10740.0,
+          "buffer": 2256.0,
+          "bal": 2256.0,
           "seq": 5
         },
         "RIVET": {
-          "todate": 6211.0,
-          "buffer": 1849.0,
-          "bal": 6785.0,
+          "todate": 8586.0,
+          "buffer": 2154.0,
+          "bal": 4410.0,
           "seq": 6
         },
         "ZIP BUTTON": {
-          "todate": 5928.0,
-          "buffer": 283.0,
-          "bal": 7068.0,
+          "todate": 8220.0,
+          "buffer": 366.0,
+          "bal": 4776.0,
           "seq": 7
         },
         "PRESS_BULK": {
-          "todate": 600.0,
-          "buffer": 5328.0,
-          "bal": 12396.0,
+          "todate": 4368.0,
+          "buffer": 3852.0,
+          "bal": 8628.0,
           "seq": 8
         },
         "CHECKING": {
           "todate": 0.0,
-          "buffer": 600.0,
+          "buffer": 4368.0,
           "bal": 12996.0,
           "seq": 9
         },
@@ -7136,32 +7142,32 @@
           "seq": 0
         },
         "SHADING WASHING": {
-          "todate": 1369.0,
-          "buffer": 203.0,
-          "bal": 203.0,
+          "todate": 1572.0,
+          "buffer": 0.0,
+          "bal": 0.0,
           "seq": 1
         },
         "LEATHER PATCH": {
-          "todate": 700.0,
-          "buffer": 669.0,
-          "bal": 872.0,
+          "todate": 1200.0,
+          "buffer": 372.0,
+          "bal": 372.0,
           "seq": 2
         },
         "SIZING (2ND FLOOR)": {
-          "todate": 619.0,
-          "buffer": 81.0,
-          "bal": 953.0,
+          "todate": 843.0,
+          "buffer": 357.0,
+          "bal": 729.0,
           "seq": 3
         },
         "LABEL (2ND FLOOR)": {
-          "todate": 0.0,
-          "buffer": 619.0,
-          "bal": 1572.0,
+          "todate": 843.0,
+          "buffer": 0.0,
+          "bal": 729.0,
           "seq": 4
         },
         "CROPPING": {
           "todate": 0.0,
-          "buffer": 0.0,
+          "buffer": 843.0,
           "bal": 1572.0,
           "seq": 5
         },
@@ -7307,37 +7313,37 @@
         "TOUCHING": {
           "todate": 1527.0,
           "buffer": 3.0,
-          "bal": 1.0,
+          "bal": -10.0,
           "seq": 11
         },
         "SHADING": {
           "todate": 1526.0,
           "buffer": 1.0,
-          "bal": 0.0,
+          "bal": -9.0,
           "seq": 12
         },
         "BUBBLE & QUALITY PRESS": {
           "todate": 1524.0,
           "buffer": 2.0,
-          "bal": 0.0,
+          "bal": -7.0,
           "seq": 13
         },
         "SIZE FOR PACK": {
           "todate": 1524.0,
           "buffer": 0.0,
-          "bal": 0.0,
+          "bal": -7.0,
           "seq": 14
         },
         "PACKING A": {
           "todate": 1524.0,
           "buffer": 0.0,
-          "bal": 0.0,
+          "bal": -7.0,
           "seq": 15
         },
         "WAREHOUSE": {
           "todate": 1436.0,
           "buffer": 88.0,
-          "bal": 88.0,
+          "bal": 81.0,
           "seq": 16
         }
       }
@@ -7408,51 +7414,51 @@
           "seq": 8
         },
         "CHECKING": {
-          "todate": 16391.0,
-          "buffer": 450.0,
-          "bal": 450.0,
+          "todate": 16841.0,
+          "buffer": 0.0,
+          "bal": 0.0,
           "seq": 9
         },
         "MEASUREMENT @ PRESS": {
-          "todate": 14189.0,
-          "buffer": 2202.0,
-          "bal": 2652.0,
+          "todate": 16389.0,
+          "buffer": 452.0,
+          "bal": 452.0,
           "seq": 10
         },
         "TOUCHING": {
-          "todate": 13725.0,
-          "buffer": 464.0,
-          "bal": 3116.0,
+          "todate": 14032.0,
+          "buffer": 2357.0,
+          "bal": 2802.0,
           "seq": 11
         },
         "SHADING": {
-          "todate": 13467.0,
-          "buffer": 258.0,
-          "bal": 3372.0,
+          "todate": 14221.0,
+          "buffer": -189.0,
+          "bal": 2613.0,
           "seq": 12
         },
         "SIDE SEAM PRESS": {
           "todate": 13400.0,
-          "buffer": 67.0,
-          "bal": 3439.0,
+          "buffer": 821.0,
+          "bal": 3434.0,
           "seq": 13
         },
         "SIZE FOR PACK": {
           "todate": 12970.0,
           "buffer": 430.0,
-          "bal": 3869.0,
+          "bal": 3864.0,
           "seq": 14
         },
         "PACKING A": {
           "todate": 12970.0,
           "buffer": 0.0,
-          "bal": 3869.0,
+          "bal": 3864.0,
           "seq": 15
         },
         "WAREHOUSE": {
           "todate": 11711.0,
           "buffer": 1259.0,
-          "bal": 5128.0,
+          "bal": 5123.0,
           "seq": 16
         }
       }
@@ -7505,26 +7511,26 @@
           "seq": 5
         },
         "RIVET": {
-          "todate": 645.0,
-          "buffer": 35.0,
-          "bal": 6523.0,
+          "todate": 664.0,
+          "buffer": 16.0,
+          "bal": 6504.0,
           "seq": 6
         },
         "ZIP BUTTON": {
-          "todate": 555.0,
-          "buffer": 90.0,
-          "bal": 6613.0,
+          "todate": 966.0,
+          "buffer": -302.0,
+          "bal": 6202.0,
           "seq": 7
         },
         "PRESS_BULK": {
-          "todate": 272.0,
-          "buffer": 283.0,
-          "bal": 6896.0,
+          "todate": 472.0,
+          "buffer": 494.0,
+          "bal": 6696.0,
           "seq": 8
         },
         "CHECKING": {
           "todate": 0.0,
-          "buffer": 272.0,
+          "buffer": 472.0,
           "bal": 7168.0,
           "seq": 9
         },
@@ -7620,57 +7626,57 @@
           "seq": 6
         },
         "ZIP BUTTON": {
-          "todate": 5161.0,
-          "buffer": 146.0,
-          "bal": 146.0,
+          "todate": 5307.0,
+          "buffer": 0.0,
+          "bal": 0.0,
           "seq": 7
         },
         "PRESS_BULK": {
-          "todate": 3080.0,
-          "buffer": 2081.0,
-          "bal": 2227.0,
+          "todate": 4480.0,
+          "buffer": 827.0,
+          "bal": 827.0,
           "seq": 8
         },
         "MEASUREMENT @ PRESS": {
-          "todate": 1871.0,
-          "buffer": 1209.0,
-          "bal": 3436.0,
+          "todate": 2494.0,
+          "buffer": 1986.0,
+          "bal": 2813.0,
           "seq": 9
         },
         "CHECKING": {
-          "todate": 1677.0,
-          "buffer": 194.0,
-          "bal": 3630.0,
+          "todate": 2180.0,
+          "buffer": 314.0,
+          "bal": 3127.0,
           "seq": 10
         },
         "TOUCHING": {
-          "todate": 1004.0,
-          "buffer": 673.0,
-          "bal": 4303.0,
+          "todate": 1510.0,
+          "buffer": 670.0,
+          "bal": 3784.0,
           "seq": 11
         },
         "SHADING": {
-          "todate": 740.0,
-          "buffer": 264.0,
-          "bal": 4567.0,
+          "todate": 1035.0,
+          "buffer": 475.0,
+          "bal": 4259.0,
           "seq": 12
         },
         "SIZE FOR PACK": {
           "todate": 0.0,
-          "buffer": 740.0,
-          "bal": 5307.0,
+          "buffer": 1035.0,
+          "bal": 5294.0,
           "seq": 13
         },
         "PACKING A": {
           "todate": 0.0,
           "buffer": 0.0,
-          "bal": 5307.0,
+          "bal": 5294.0,
           "seq": 14
         },
         "WAREHOUSE": {
           "todate": 0.0,
           "buffer": 0.0,
-          "bal": 5307.0,
+          "bal": 5294.0,
           "seq": 15
         }
       }
@@ -7693,20 +7699,20 @@
           "seq": 0
         },
         "SHADING WASHING": {
-          "todate": 0.0,
-          "buffer": 2348.0,
-          "bal": 6295.0,
+          "todate": 2608.0,
+          "buffer": -260.0,
+          "bal": 3687.0,
           "seq": 1
         },
         "LEATHER PATCH": {
-          "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 6295.0,
+          "todate": 1200.0,
+          "buffer": 1408.0,
+          "bal": 5095.0,
           "seq": 2
         },
         "SIZING (2ND FLOOR)": {
           "todate": 0.0,
-          "buffer": 0.0,
+          "buffer": 1200.0,
           "bal": 6295.0,
           "seq": 3
         },
@@ -7723,20 +7729,20 @@
           "seq": 5
         },
         "RIVET": {
-          "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 6295.0,
+          "todate": 200.0,
+          "buffer": -200.0,
+          "bal": 6095.0,
           "seq": 6
         },
         "ZIP BUTTON": {
           "todate": 0.0,
-          "buffer": 0.0,
+          "buffer": 200.0,
           "bal": 6295.0,
           "seq": 7
         },
         "PRESS_BULK": {
           "todate": 0.0,
-          "buffer": 0.0,
+          "buffer": 200.0,
           "bal": 6295.0,
           "seq": 8
         },
@@ -7802,26 +7808,26 @@
           "seq": 0
         },
         "SHADING WASHING": {
-          "todate": 752.0,
-          "buffer": 2010.0,
-          "bal": 4373.0,
+          "todate": 2471.0,
+          "buffer": 291.0,
+          "bal": 2654.0,
           "seq": 1
         },
         "LEATHER PATCH": {
-          "todate": 140.0,
-          "buffer": 612.0,
-          "bal": 4985.0,
+          "todate": 770.0,
+          "buffer": 1701.0,
+          "bal": 4355.0,
           "seq": 2
         },
         "SIZING (BASEMENT)": {
-          "todate": 0.0,
-          "buffer": 140.0,
-          "bal": 5125.0,
+          "todate": 2110.0,
+          "buffer": -1340.0,
+          "bal": 3015.0,
           "seq": 3
         },
         "LABEL (BASEMENT)": {
           "todate": 0.0,
-          "buffer": 0.0,
+          "buffer": 2110.0,
           "bal": 5125.0,
           "seq": 4
         },
@@ -7967,37 +7973,37 @@
         "TOUCHING": {
           "todate": 17252.0,
           "buffer": 27.0,
-          "bal": 0.0,
+          "bal": -4.0,
           "seq": 10
         },
         "SHADING": {
-          "todate": 17225.0,
-          "buffer": 27.0,
-          "bal": 0.0,
+          "todate": 17269.0,
+          "buffer": -17.0,
+          "bal": -21.0,
           "seq": 11
         },
         "SIDE SEAM PRESS": {
           "todate": 16750.0,
-          "buffer": 475.0,
-          "bal": 448.0,
+          "buffer": 519.0,
+          "bal": 498.0,
           "seq": 12
         },
         "SIZE FOR PACK": {
           "todate": 14168.0,
           "buffer": 2582.0,
-          "bal": 3030.0,
+          "bal": 3080.0,
           "seq": 13
         },
         "PACKING A": {
           "todate": 14168.0,
           "buffer": 0.0,
-          "bal": 3003.0,
+          "bal": 3080.0,
           "seq": 14
         },
         "WAREHOUSE": {
           "todate": 14168.0,
           "buffer": 0.0,
-          "bal": 3003.0,
+          "bal": 3080.0,
           "seq": 15
         }
       }
@@ -8020,68 +8026,68 @@
           "seq": 0
         },
         "SHADING WASHING": {
-          "todate": 17044.0,
-          "buffer": 1752.0,
-          "bal": 2535.0,
+          "todate": 18253.0,
+          "buffer": 543.0,
+          "bal": 1326.0,
           "seq": 1
         },
         "LEATHER PATCH": {
-          "todate": 16952.0,
-          "buffer": 92.0,
-          "bal": 2627.0,
+          "todate": 17702.0,
+          "buffer": 551.0,
+          "bal": 1877.0,
           "seq": 2
         },
         "SIZING (BASEMENT)": {
-          "todate": 16876.0,
-          "buffer": 76.0,
-          "bal": 2703.0,
+          "todate": 17595.0,
+          "buffer": 107.0,
+          "bal": 1984.0,
           "seq": 3
         },
         "LABEL (BASEMENT)": {
-          "todate": 16814.0,
-          "buffer": 62.0,
-          "bal": 2765.0,
+          "todate": 17553.0,
+          "buffer": 42.0,
+          "bal": 2026.0,
           "seq": 4
         },
         "CROPPING": {
-          "todate": 14280.0,
-          "buffer": 2534.0,
-          "bal": 5299.0,
+          "todate": 17040.0,
+          "buffer": 513.0,
+          "bal": 2539.0,
           "seq": 5
         },
         "RIVET": {
-          "todate": 13065.0,
-          "buffer": 1215.0,
-          "bal": 6514.0,
+          "todate": 14415.0,
+          "buffer": 2625.0,
+          "bal": 5164.0,
           "seq": 6
         },
         "ZIP BUTTON": {
-          "todate": 12534.0,
-          "buffer": 531.0,
-          "bal": 7045.0,
+          "todate": 15714.0,
+          "buffer": -1299.0,
+          "bal": 3865.0,
           "seq": 7
         },
         "PRESS_BULK": {
-          "todate": 9034.0,
-          "buffer": 3500.0,
-          "bal": 10545.0,
+          "todate": 13067.0,
+          "buffer": 2647.0,
+          "bal": 6512.0,
           "seq": 8
         },
         "MEASUREMENT @ PRESS": {
-          "todate": 2550.0,
-          "buffer": 6484.0,
-          "bal": 17029.0,
+          "todate": 8779.0,
+          "buffer": 4288.0,
+          "bal": 10800.0,
           "seq": 9
         },
         "CHECKING": {
-          "todate": 0.0,
-          "buffer": 2550.0,
-          "bal": 19579.0,
+          "todate": 2457.0,
+          "buffer": 6322.0,
+          "bal": 17122.0,
           "seq": 10
         },
         "TOUCHING": {
           "todate": 0.0,
-          "buffer": 0.0,
+          "buffer": 2457.0,
           "bal": 19579.0,
           "seq": 11
         },
@@ -8153,69 +8159,69 @@
           "seq": 4
         },
         "CROPPING": {
-          "todate": 1701.0,
-          "buffer": 1623.0,
-          "bal": 1623.0,
+          "todate": 2361.0,
+          "buffer": 963.0,
+          "bal": 963.0,
           "seq": 5
         },
         "RIVET": {
-          "todate": 531.0,
-          "buffer": 1170.0,
-          "bal": 2793.0,
+          "todate": 2681.0,
+          "buffer": -320.0,
+          "bal": 643.0,
           "seq": 6
         },
         "ZIP BUTTON": {
-          "todate": 0.0,
-          "buffer": 531.0,
-          "bal": 3324.0,
+          "todate": 2080.0,
+          "buffer": 601.0,
+          "bal": 1244.0,
           "seq": 7
         },
         "PRESS_BULK": {
-          "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 3324.0,
+          "todate": 60.0,
+          "buffer": 2020.0,
+          "bal": 3264.0,
           "seq": 8
         },
         "MEASUREMENT @ PRESS": {
-          "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 3324.0,
+          "todate": 2962.0,
+          "buffer": -2902.0,
+          "bal": 362.0,
           "seq": 9
         },
         "CHECKING": {
-          "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 3324.0,
+          "todate": 2467.0,
+          "buffer": 495.0,
+          "bal": 857.0,
           "seq": 10
         },
         "TOUCHING": {
-          "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 3324.0,
+          "todate": 2840.0,
+          "buffer": -374.0,
+          "bal": 483.0,
           "seq": 11
         },
         "SHADING": {
           "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 3324.0,
+          "buffer": 2840.0,
+          "bal": 3323.0,
           "seq": 12
         },
         "SIZE FOR PACK": {
           "todate": 0.0,
           "buffer": 0.0,
-          "bal": 3324.0,
+          "bal": 3323.0,
           "seq": 13
         },
         "PACKING A": {
           "todate": 0.0,
           "buffer": 0.0,
-          "bal": 3324.0,
+          "bal": 3323.0,
           "seq": 14
         },
         "WAREHOUSE": {
           "todate": 0.0,
           "buffer": 0.0,
-          "bal": 3324.0,
+          "bal": 3323.0,
           "seq": 15
         }
       }
@@ -8244,20 +8250,20 @@
           "seq": 1
         },
         "LEATHER PATCH": {
-          "todate": 8869.0,
-          "buffer": 0.0,
-          "bal": 0.0,
+          "todate": 8997.0,
+          "buffer": -128.0,
+          "bal": -128.0,
           "seq": 2
         },
         "SIZING (BASEMENT)": {
-          "todate": 8869.0,
-          "buffer": 0.0,
-          "bal": 0.0,
+          "todate": 9024.0,
+          "buffer": -27.0,
+          "bal": -155.0,
           "seq": 3
         },
         "LABEL (BASEMENT)": {
           "todate": 8869.0,
-          "buffer": 0.0,
+          "buffer": 155.0,
           "bal": 0.0,
           "seq": 4
         },
@@ -8280,14 +8286,14 @@
           "seq": 7
         },
         "PRESS_BULK": {
-          "todate": 5684.0,
-          "buffer": 3161.0,
-          "bal": 3185.0,
+          "todate": 8869.0,
+          "buffer": -24.0,
+          "bal": 0.0,
           "seq": 8
         },
         "CHECKING": {
           "todate": 4157.0,
-          "buffer": 1527.0,
+          "buffer": 4712.0,
           "bal": 4712.0,
           "seq": 9
         },
@@ -8298,14 +8304,14 @@
           "seq": 10
         },
         "SHADING": {
-          "todate": 1015.0,
-          "buffer": 902.0,
-          "bal": 7854.0,
+          "todate": 2918.0,
+          "buffer": -1001.0,
+          "bal": 5951.0,
           "seq": 11
         },
         "SIZE FOR PACK": {
           "todate": 0.0,
-          "buffer": 1015.0,
+          "buffer": 2918.0,
           "bal": 8869.0,
           "seq": 12
         },
@@ -8474,14 +8480,14 @@
           "seq": 4
         },
         "RIVET": {
-          "todate": 1752.0,
-          "buffer": 68.0,
-          "bal": 139.0,
+          "todate": 1810.0,
+          "buffer": 10.0,
+          "bal": 81.0,
           "seq": 5
         },
         "ZIP BUTTON": {
           "todate": 1744.0,
-          "buffer": 8.0,
+          "buffer": 66.0,
           "bal": 147.0,
           "seq": 6
         },
@@ -8492,45 +8498,45 @@
           "seq": 7
         },
         "MEASUREMENT @ PRESS": {
-          "todate": 0.0,
-          "buffer": 1330.0,
-          "bal": 1891.0,
+          "todate": 604.0,
+          "buffer": 726.0,
+          "bal": 1287.0,
           "seq": 8
         },
         "CHECKING": {
           "todate": 0.0,
-          "buffer": 0.0,
+          "buffer": 604.0,
           "bal": 1891.0,
           "seq": 9
         },
         "TOUCHING": {
           "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 1891.0,
+          "buffer": -3.0,
+          "bal": 1888.0,
           "seq": 10
         },
         "SHADING": {
           "todate": 0.0,
           "buffer": 0.0,
-          "bal": 1891.0,
+          "bal": 1888.0,
           "seq": 11
         },
         "SIZE FOR PACK": {
           "todate": 0.0,
           "buffer": 0.0,
-          "bal": 1891.0,
+          "bal": 1888.0,
           "seq": 12
         },
         "PACKING A": {
           "todate": 0.0,
           "buffer": 0.0,
-          "bal": 1891.0,
+          "bal": 1888.0,
           "seq": 13
         },
         "WAREHOUSE": {
           "todate": 0.0,
           "buffer": 0.0,
-          "bal": 1891.0,
+          "bal": 1888.0,
           "seq": 14
         }
       }
@@ -8608,32 +8614,32 @@
         },
         "TOUCHING": {
           "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 2491.0,
+          "buffer": -4.0,
+          "bal": 2487.0,
           "seq": 10
         },
         "SHADING": {
           "todate": 0.0,
           "buffer": 0.0,
-          "bal": 2491.0,
+          "bal": 2487.0,
           "seq": 11
         },
         "SIZE FOR PACK": {
           "todate": 0.0,
           "buffer": 0.0,
-          "bal": 2491.0,
+          "bal": 2487.0,
           "seq": 12
         },
         "PACKING A": {
           "todate": 0.0,
           "buffer": 0.0,
-          "bal": 2491.0,
+          "bal": 2487.0,
           "seq": 13
         },
         "WAREHOUSE": {
           "todate": 0.0,
           "buffer": 0.0,
-          "bal": 2491.0,
+          "bal": 2487.0,
           "seq": 14
         }
       }
@@ -8680,38 +8686,38 @@
           "seq": 4
         },
         "BACK PKT LABEL MUBASHIR": {
-          "todate": 2510.0,
-          "buffer": 715.0,
-          "bal": 780.52,
+          "todate": 3160.0,
+          "buffer": 65.0,
+          "bal": 130.52,
           "seq": 5
         },
         "CROPPING": {
           "todate": 2500.0,
-          "buffer": 10.0,
+          "buffer": 660.0,
           "bal": 790.52,
           "seq": 6
         },
         "RIVET": {
-          "todate": 0.0,
-          "buffer": 2500.0,
-          "bal": 3290.52,
+          "todate": 2465.0,
+          "buffer": 35.0,
+          "bal": 825.52,
           "seq": 7
         },
         "ZIP BUTTON": {
-          "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 3290.52,
+          "todate": 2580.0,
+          "buffer": -115.0,
+          "bal": 710.52,
           "seq": 8
         },
         "PRESS_BULK": {
-          "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 3290.52,
+          "todate": 2585.0,
+          "buffer": -5.0,
+          "bal": 705.52,
           "seq": 9
         },
         "MEASUREMENT @ PRESS": {
           "todate": 0.0,
-          "buffer": 0.0,
+          "buffer": 2585.0,
           "bal": 3290.52,
           "seq": 10
         },
@@ -8831,33 +8837,33 @@
           "seq": 10
         },
         "TOUCHING": {
-          "todate": 2132.0,
-          "buffer": 3.0,
-          "bal": 214.0,
+          "todate": 2197.0,
+          "buffer": -66.0,
+          "bal": 145.0,
           "seq": 11
         },
         "SHADING": {
-          "todate": 1115.0,
-          "buffer": 1017.0,
-          "bal": 1231.0,
+          "todate": 1885.0,
+          "buffer": 312.0,
+          "bal": 457.0,
           "seq": 12
         },
         "SIZE FOR PACK": {
-          "todate": 0.0,
-          "buffer": 1115.0,
-          "bal": 2346.0,
+          "todate": 1600.0,
+          "buffer": 285.0,
+          "bal": 742.0,
           "seq": 13
         },
         "PACKING A": {
           "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 2346.0,
+          "buffer": 1600.0,
+          "bal": 2342.0,
           "seq": 14
         },
         "WAREHOUSE": {
           "todate": 0.0,
           "buffer": 0.0,
-          "bal": 2346.0,
+          "bal": 2342.0,
           "seq": 15
         }
       }
@@ -8880,26 +8886,26 @@
           "seq": 0
         },
         "SHADING WASHING": {
-          "todate": 610.0,
-          "buffer": 310.0,
-          "bal": 1171.94,
+          "todate": 840.0,
+          "buffer": 80.0,
+          "bal": 941.94,
           "seq": 1
         },
         "LEATHER PATCH": {
-          "todate": 600.0,
-          "buffer": 10.0,
-          "bal": 1181.94,
+          "todate": 1060.0,
+          "buffer": -220.0,
+          "bal": 721.94,
           "seq": 2
         },
         "LABEL (BASEMENT)": {
-          "todate": 0.0,
-          "buffer": 600.0,
-          "bal": 1781.94,
+          "todate": 200.0,
+          "buffer": 860.0,
+          "bal": 1581.94,
           "seq": 3
         },
         "CROPPING": {
           "todate": 0.0,
-          "buffer": 0.0,
+          "buffer": 200.0,
           "bal": 1781.94,
           "seq": 4
         },
@@ -9037,45 +9043,45 @@
           "seq": 9
         },
         "CHECKING": {
-          "todate": 16141.0,
-          "buffer": 498.0,
-          "bal": 498.0,
+          "todate": 16166.0,
+          "buffer": 473.0,
+          "bal": 473.0,
           "seq": 10
         },
         "TOUCHING": {
-          "todate": 15682.0,
-          "buffer": 459.0,
-          "bal": 956.0,
+          "todate": 16263.0,
+          "buffer": -97.0,
+          "bal": 368.0,
           "seq": 11
         },
         "SHADING": {
-          "todate": 15685.0,
-          "buffer": -3.0,
-          "bal": 953.0,
+          "todate": 15688.0,
+          "buffer": 575.0,
+          "bal": 943.0,
           "seq": 12
         },
         "SIDE SEAM PRESS": {
-          "todate": 13790.0,
-          "buffer": 1895.0,
-          "bal": 2848.0,
+          "todate": 15190.0,
+          "buffer": 498.0,
+          "bal": 1441.0,
           "seq": 13
         },
         "SIZE FOR PACK": {
-          "todate": 13343.0,
-          "buffer": 447.0,
-          "bal": 3295.0,
+          "todate": 13618.0,
+          "buffer": 1572.0,
+          "bal": 3013.0,
           "seq": 14
         },
         "PACKING A": {
-          "todate": 12743.0,
-          "buffer": 600.0,
-          "bal": 3895.0,
+          "todate": 13618.0,
+          "buffer": 0.0,
+          "bal": 3013.0,
           "seq": 15
         },
         "WAREHOUSE": {
           "todate": 12411.0,
-          "buffer": 332.0,
-          "bal": 4227.0,
+          "buffer": 1207.0,
+          "bal": 4220.0,
           "seq": 16
         }
       }
@@ -9098,38 +9104,38 @@
           "seq": 0
         },
         "SHADING WASHING": {
-          "todate": 9460.0,
-          "buffer": 1038.0,
-          "bal": 4106.0,
+          "todate": 10783.0,
+          "buffer": -285.0,
+          "bal": 2783.0,
           "seq": 1
         },
         "LEATHER PATCH": {
-          "todate": 9450.0,
-          "buffer": 10.0,
-          "bal": 4116.0,
+          "todate": 10800.0,
+          "buffer": -17.0,
+          "bal": 2766.0,
           "seq": 2
         },
         "SIZING (2ND FLOOR)": {
-          "todate": 1470.0,
-          "buffer": 7980.0,
-          "bal": 12096.0,
+          "todate": 7904.0,
+          "buffer": 2896.0,
+          "bal": 5662.0,
           "seq": 3
         },
         "LABEL (2ND FLOOR)": {
-          "todate": 294.0,
-          "buffer": 1176.0,
-          "bal": 13272.0,
+          "todate": 4894.0,
+          "buffer": 3010.0,
+          "bal": 8672.0,
           "seq": 4
         },
         "CROPPING": {
-          "todate": 0.0,
-          "buffer": 294.0,
-          "bal": 13566.0,
+          "todate": 960.0,
+          "buffer": 3934.0,
+          "bal": 12606.0,
           "seq": 5
         },
         "RIVET": {
           "todate": 0.0,
-          "buffer": 0.0,
+          "buffer": 960.0,
           "bal": 13566.0,
           "seq": 6
         },
@@ -9207,20 +9213,20 @@
           "seq": 0
         },
         "SHADING WASHING": {
-          "todate": 206.0,
-          "buffer": 205.0,
-          "bal": 202.0,
+          "todate": 411.0,
+          "buffer": 0.0,
+          "bal": -3.0,
           "seq": 1
         },
         "LEATHER PATCH": {
-          "todate": 0.0,
-          "buffer": 206.0,
-          "bal": 408.0,
+          "todate": 408.0,
+          "buffer": 3.0,
+          "bal": 0.0,
           "seq": 2
         },
         "SIZING (2ND FLOOR)": {
           "todate": 0.0,
-          "buffer": 0.0,
+          "buffer": 408.0,
           "bal": 408.0,
           "seq": 3
         },
@@ -9413,7 +9419,7 @@
       "shade": "DARK",
       "line_person": "",
       "line": "",
-      "first_exf": "07-Dec-26",
+      "first_exf": "-",
       "max": 2607.0,
       "customer": "GOLD",
       "color": "HURRICANE LSS",
@@ -9467,45 +9473,45 @@
           "seq": 7
         },
         "MEASUREMENT @ PRESS": {
-          "todate": 2080.0,
-          "buffer": 527.0,
-          "bal": 527.0,
+          "todate": 2465.0,
+          "buffer": 142.0,
+          "bal": 142.0,
           "seq": 8
         },
         "CHECKING": {
-          "todate": 1200.0,
-          "buffer": 880.0,
-          "bal": 1407.0,
+          "todate": 2271.0,
+          "buffer": 194.0,
+          "bal": 336.0,
           "seq": 9
         },
         "TOUCHING": {
-          "todate": 200.0,
-          "buffer": 1000.0,
-          "bal": 2407.0,
+          "todate": 2022.0,
+          "buffer": 249.0,
+          "bal": 579.0,
           "seq": 10
         },
         "SHADING": {
-          "todate": 0.0,
-          "buffer": 200.0,
-          "bal": 2607.0,
+          "todate": 1416.0,
+          "buffer": 606.0,
+          "bal": 1185.0,
           "seq": 11
         },
         "SIZE FOR PACK": {
           "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 2607.0,
+          "buffer": 1416.0,
+          "bal": 2601.0,
           "seq": 12
         },
         "PACKING A": {
           "todate": 0.0,
           "buffer": 0.0,
-          "bal": 2607.0,
+          "bal": 2601.0,
           "seq": 13
         },
         "WAREHOUSE": {
           "todate": 0.0,
           "buffer": 0.0,
-          "bal": 2607.0,
+          "bal": 2601.0,
           "seq": 14
         }
       }
@@ -9528,26 +9534,26 @@
           "seq": 0
         },
         "SHADING WASHING": {
-          "todate": 1485.0,
-          "buffer": 754.0,
-          "bal": 1299.6,
+          "todate": 1935.0,
+          "buffer": 304.0,
+          "bal": 849.6,
           "seq": 1
         },
         "LEATHER PATCH": {
-          "todate": 1100.0,
-          "buffer": 385.0,
-          "bal": 1684.6,
+          "todate": 1370.0,
+          "buffer": 565.0,
+          "bal": 1414.6,
           "seq": 2
         },
         "LABEL (BASEMENT)": {
-          "todate": 0.0,
-          "buffer": 1100.0,
-          "bal": 2784.6,
+          "todate": 500.0,
+          "buffer": 870.0,
+          "bal": 2284.6,
           "seq": 3
         },
         "CROPPING": {
           "todate": 0.0,
-          "buffer": 0.0,
+          "buffer": 500.0,
           "bal": 2784.6,
           "seq": 4
         },
@@ -9867,38 +9873,38 @@
         },
         "TOUCHING": {
           "todate": 1498.0,
-          "buffer": 0.0,
-          "bal": 0.0,
+          "buffer": 5.0,
+          "bal": 5.0,
           "seq": 17
         },
         "SHADING": {
           "todate": 1508.0,
           "buffer": -10.0,
-          "bal": -10.0,
+          "bal": -5.0,
           "seq": 18
         },
         "HALF PANNEL PRESS": {
           "todate": 1462.0,
           "buffer": 46.0,
-          "bal": 36.0,
+          "bal": 41.0,
           "seq": 19
         },
         "SIZE FOR PACK": {
           "todate": 1312.0,
           "buffer": 150.0,
-          "bal": 186.0,
+          "bal": 191.0,
           "seq": 20
         },
         "PACKING A": {
           "todate": 1312.0,
           "buffer": 0.0,
-          "bal": 186.0,
+          "bal": 191.0,
           "seq": 21
         },
         "WAREHOUSE": {
           "todate": 1158.0,
           "buffer": 154.0,
-          "bal": 340.0,
+          "bal": 345.0,
           "seq": 22
         }
       }
@@ -9921,14 +9927,14 @@
           "seq": 0
         },
         "SHADING WASHING": {
-          "todate": 140.0,
-          "buffer": 22.0,
-          "bal": 3430.0,
+          "todate": 369.0,
+          "buffer": -207.0,
+          "bal": 3201.0,
           "seq": 1
         },
         "AIR": {
           "todate": 0.0,
-          "buffer": 140.0,
+          "buffer": 369.0,
           "bal": 3570.0,
           "seq": 2
         },
@@ -10291,31 +10297,31 @@
         "TOUCHING": {
           "todate": 1534.0,
           "buffer": 0.0,
-          "bal": 0.0,
+          "bal": -11.0,
           "seq": 15
         },
         "SHADING": {
           "todate": 1534.0,
           "buffer": 0.0,
-          "bal": 0.0,
+          "bal": -11.0,
           "seq": 16
         },
         "SIZE FOR PACK": {
           "todate": 1534.0,
           "buffer": 0.0,
-          "bal": 0.0,
+          "bal": -11.0,
           "seq": 17
         },
         "PACKING A": {
           "todate": 1534.0,
           "buffer": 0.0,
-          "bal": 0.0,
+          "bal": -11.0,
           "seq": 18
         },
         "WAREHOUSE": {
           "todate": 1464.0,
           "buffer": 70.0,
-          "bal": 70.0,
+          "bal": 59.0,
           "seq": 19
         }
       }
@@ -10392,51 +10398,51 @@
           "seq": 9
         },
         "SHADING": {
-          "todate": 2769.0,
-          "buffer": 0.0,
-          "bal": 0.3,
+          "todate": 2874.0,
+          "buffer": -105.0,
+          "bal": -104.7,
           "seq": 10
         },
         "STONE @ SLIT": {
           "todate": 2659.0,
-          "buffer": 110.0,
+          "buffer": 215.0,
           "bal": 110.3,
           "seq": 11
         },
         "MEASUREMENT @ PRESS": {
-          "todate": 2438.0,
-          "buffer": 221.0,
-          "bal": 331.3,
+          "todate": 2511.0,
+          "buffer": 148.0,
+          "bal": 258.3,
           "seq": 12
         },
         "CHECKING": {
-          "todate": 2265.0,
-          "buffer": 173.0,
-          "bal": 504.3,
+          "todate": 2593.0,
+          "buffer": -82.0,
+          "bal": 176.3,
           "seq": 13
         },
         "TOUCHING": {
-          "todate": 1522.0,
-          "buffer": 743.0,
-          "bal": 1247.3,
+          "todate": 2433.0,
+          "buffer": 160.0,
+          "bal": 334.3,
           "seq": 14
         },
         "SIZE FOR PACK": {
           "todate": 0.0,
-          "buffer": 1522.0,
-          "bal": 2769.3,
+          "buffer": 2433.0,
+          "bal": 2767.3,
           "seq": 15
         },
         "PACKING A": {
           "todate": 0.0,
           "buffer": 0.0,
-          "bal": 2769.3,
+          "bal": 2767.3,
           "seq": 16
         },
         "WAREHOUSE": {
           "todate": 0.0,
           "buffer": 0.0,
-          "bal": 2769.3,
+          "bal": 2767.3,
           "seq": 17
         }
       }
@@ -10566,8 +10572,8 @@
       "main_job": "M07722",
       "pc9": "39252-0073",
       "shade": "LIGHT",
-      "line_person": "",
-      "line": "",
+      "line_person": "ASIF",
+      "line": "B",
       "first_exf": "25-Dec-26",
       "max": 2646.9,
       "customer": "LEVIS",
@@ -10828,75 +10834,75 @@
           "seq": 4
         },
         "BACK PKT LABEL U-5": {
-          "todate": 7522.0,
-          "buffer": 226.0,
-          "bal": 226.0,
+          "todate": 7722.0,
+          "buffer": 26.0,
+          "bal": 26.0,
           "seq": 5
         },
         "CROPPING": {
-          "todate": 7200.0,
-          "buffer": 322.0,
-          "bal": 548.0,
+          "todate": 7420.0,
+          "buffer": 302.0,
+          "bal": 328.0,
           "seq": 6
         },
         "RIVET": {
-          "todate": 6559.0,
-          "buffer": 641.0,
-          "bal": 1189.0,
+          "todate": 7719.0,
+          "buffer": -299.0,
+          "bal": 29.0,
           "seq": 7
         },
         "ZIP BUTTON": {
-          "todate": 6466.0,
-          "buffer": 93.0,
-          "bal": 1282.0,
+          "todate": 7986.0,
+          "buffer": -267.0,
+          "bal": -238.0,
           "seq": 8
         },
         "PRESS_BULK": {
-          "todate": 6421.0,
-          "buffer": 45.0,
-          "bal": 1327.0,
+          "todate": 7651.0,
+          "buffer": 335.0,
+          "bal": 97.0,
           "seq": 9
         },
         "MEASUREMENT @ PRESS": {
-          "todate": 4334.0,
-          "buffer": 2087.0,
-          "bal": 3414.0,
+          "todate": 4941.0,
+          "buffer": 2710.0,
+          "bal": 2807.0,
           "seq": 10
         },
         "CHECKING": {
-          "todate": 4267.0,
-          "buffer": 67.0,
-          "bal": 3481.0,
+          "todate": 5489.0,
+          "buffer": -548.0,
+          "bal": 2259.0,
           "seq": 11
         },
         "TOUCHING": {
-          "todate": 4007.0,
-          "buffer": 260.0,
-          "bal": 3741.0,
+          "todate": 4859.0,
+          "buffer": 618.0,
+          "bal": 2877.0,
           "seq": 12
         },
         "SHADING": {
-          "todate": 2636.0,
-          "buffer": 1371.0,
-          "bal": 5112.0,
+          "todate": 3208.0,
+          "buffer": 1651.0,
+          "bal": 4528.0,
           "seq": 13
         },
         "SIZE FOR PACK": {
-          "todate": 0.0,
-          "buffer": 2636.0,
-          "bal": 7748.0,
+          "todate": 2600.0,
+          "buffer": 608.0,
+          "bal": 5136.0,
           "seq": 14
         },
         "PACKING A": {
           "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 7748.0,
+          "buffer": 2600.0,
+          "bal": 7736.0,
           "seq": 15
         },
         "WAREHOUSE": {
           "todate": 0.0,
           "buffer": 0.0,
-          "bal": 7748.0,
+          "bal": 7736.0,
           "seq": 16
         }
       }
@@ -10919,38 +10925,38 @@
           "seq": 0
         },
         "SHADING WASHING": {
-          "todate": 4673.0,
-          "buffer": 0.0,
-          "bal": 149.0,
+          "todate": 4822.0,
+          "buffer": -149.0,
+          "bal": 0.0,
           "seq": 1
         },
         "LEATHER PATCH": {
-          "todate": 4620.0,
-          "buffer": 53.0,
-          "bal": 202.0,
+          "todate": 5240.0,
+          "buffer": -418.0,
+          "bal": -418.0,
           "seq": 2
         },
         "SIZING (BASEMENT)": {
           "todate": 2500.0,
-          "buffer": 2120.0,
+          "buffer": 2740.0,
           "bal": 2322.0,
           "seq": 3
         },
         "LABEL (BASEMENT)": {
-          "todate": 2500.0,
-          "buffer": 0.0,
-          "bal": 2322.0,
+          "todate": 3320.0,
+          "buffer": -820.0,
+          "bal": 1502.0,
           "seq": 4
         },
         "CROPPING": {
-          "todate": 1080.0,
-          "buffer": 1420.0,
-          "bal": 3742.0,
+          "todate": 2880.0,
+          "buffer": 440.0,
+          "bal": 1942.0,
           "seq": 5
         },
         "RIVET": {
           "todate": 0.0,
-          "buffer": 1080.0,
+          "buffer": 2880.0,
           "bal": 4822.0,
           "seq": 6
         },
@@ -11052,38 +11058,38 @@
           "seq": 4
         },
         "ZIP BUTTON": {
-          "todate": 1065.0,
-          "buffer": 0.0,
-          "bal": 776.1,
+          "todate": 1841.0,
+          "buffer": -776.0,
+          "bal": 0.1,
           "seq": 5
         },
         "PRESS_BULK": {
-          "todate": 1035.0,
-          "buffer": 30.0,
-          "bal": 806.1,
+          "todate": 1435.0,
+          "buffer": 406.0,
+          "bal": 406.1,
           "seq": 6
         },
         "CHECKING": {
-          "todate": 600.0,
-          "buffer": 435.0,
-          "bal": 1241.1,
+          "todate": 1107.0,
+          "buffer": 328.0,
+          "bal": 734.1,
           "seq": 7
         },
         "TOUCHING": {
-          "todate": 600.0,
-          "buffer": 0.0,
-          "bal": 1241.1,
+          "todate": 1057.0,
+          "buffer": 50.0,
+          "bal": 784.1,
           "seq": 8
         },
         "SHADING": {
-          "todate": 443.0,
-          "buffer": 157.0,
-          "bal": 1398.1,
+          "todate": 776.0,
+          "buffer": 281.0,
+          "bal": 1065.1,
           "seq": 9
         },
         "SIZE FOR PACK": {
           "todate": 0.0,
-          "buffer": 443.0,
+          "buffer": 776.0,
           "bal": 1841.1,
           "seq": 10
         },
@@ -11119,32 +11125,32 @@
           "seq": 0
         },
         "SHADING WASHING": {
-          "todate": 263.0,
-          "buffer": 526.0,
-          "bal": 3958.78,
+          "todate": 1214.0,
+          "buffer": -425.0,
+          "bal": 3007.78,
           "seq": 1
         },
         "LEATHER PATCH": {
-          "todate": 250.0,
-          "buffer": 13.0,
-          "bal": 3971.78,
+          "todate": 1300.0,
+          "buffer": -86.0,
+          "bal": 2921.78,
           "seq": 2
         },
         "SIZING (BASEMENT)": {
           "todate": 0.0,
-          "buffer": 250.0,
+          "buffer": 1300.0,
           "bal": 4221.78,
           "seq": 3
         },
         "LABEL (BASEMENT)": {
-          "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 4221.78,
+          "todate": 214.0,
+          "buffer": -214.0,
+          "bal": 4007.78,
           "seq": 4
         },
         "CROPPING": {
           "todate": 0.0,
-          "buffer": 0.0,
+          "buffer": 214.0,
           "bal": 4221.78,
           "seq": 5
         },
@@ -11282,14 +11288,14 @@
           "seq": 9
         },
         "CHECKING": {
-          "todate": 0.0,
-          "buffer": 169.0,
-          "bal": 171.36,
+          "todate": 137.0,
+          "buffer": 32.0,
+          "bal": 34.36,
           "seq": 10
         },
         "TOUCHING": {
           "todate": 0.0,
-          "buffer": 0.0,
+          "buffer": 137.0,
           "bal": 171.36,
           "seq": 11
         },
@@ -11508,37 +11514,37 @@
         "TOUCHING": {
           "todate": 6854.0,
           "buffer": 19.0,
-          "bal": 307.0,
+          "bal": 304.0,
           "seq": 11
         },
         "SHADING": {
-          "todate": 6062.0,
-          "buffer": 792.0,
-          "bal": 1099.0,
+          "todate": 6173.0,
+          "buffer": 681.0,
+          "bal": 985.0,
           "seq": 12
         },
         "SIDE SEAM PRESS": {
-          "todate": 5487.0,
-          "buffer": 575.0,
-          "bal": 1674.0,
+          "todate": 5987.0,
+          "buffer": 186.0,
+          "bal": 1171.0,
           "seq": 13
         },
         "SIZE FOR PACK": {
           "todate": 4700.0,
-          "buffer": 787.0,
-          "bal": 2461.0,
+          "buffer": 1287.0,
+          "bal": 2458.0,
           "seq": 14
         },
         "PACKING A": {
-          "todate": 4423.0,
-          "buffer": 277.0,
-          "bal": 2738.0,
+          "todate": 4496.0,
+          "buffer": 204.0,
+          "bal": 2662.0,
           "seq": 15
         },
         "WAREHOUSE": {
           "todate": 4095.0,
-          "buffer": 328.0,
-          "bal": 3066.0,
+          "buffer": 401.0,
+          "bal": 3063.0,
           "seq": 16
         }
       }
@@ -11561,32 +11567,32 @@
           "seq": 0
         },
         "SHADING WASHING": {
-          "todate": 1382.0,
-          "buffer": 1472.0,
-          "bal": 1629.0,
+          "todate": 2785.0,
+          "buffer": 69.0,
+          "bal": 226.0,
           "seq": 1
         },
         "LEATHER PATCH": {
-          "todate": 1250.0,
-          "buffer": 132.0,
-          "bal": 1761.0,
+          "todate": 2940.0,
+          "buffer": -155.0,
+          "bal": 71.0,
           "seq": 2
         },
         "LABEL (BASEMENT)": {
-          "todate": 600.0,
-          "buffer": 650.0,
-          "bal": 2411.0,
+          "todate": 1525.0,
+          "buffer": 1415.0,
+          "bal": 1486.0,
           "seq": 3
         },
         "BACK PKT LABEL MUBASHIR": {
-          "todate": 0.0,
-          "buffer": 600.0,
-          "bal": 3011.0,
+          "todate": 800.0,
+          "buffer": 725.0,
+          "bal": 2211.0,
           "seq": 4
         },
         "CROPPING": {
           "todate": 0.0,
-          "buffer": 0.0,
+          "buffer": 800.0,
           "bal": 3011.0,
           "seq": 5
         },
@@ -11732,37 +11738,37 @@
         "TOUCHING": {
           "todate": 10436.0,
           "buffer": 580.0,
-          "bal": 551.0,
+          "bal": 574.0,
           "seq": 11
         },
         "SHADING": {
           "todate": 10328.0,
           "buffer": 108.0,
-          "bal": 659.0,
+          "bal": 682.0,
           "seq": 12
         },
         "ADDRESS LABEL": {
           "todate": 9000.0,
           "buffer": 1328.0,
-          "bal": 1987.0,
+          "bal": 2010.0,
           "seq": 13
         },
         "SIZE FOR PACK": {
           "todate": 0.0,
           "buffer": 9000.0,
-          "bal": 10987.0,
+          "bal": 11010.0,
           "seq": 14
         },
         "PACKING A": {
           "todate": 0.0,
           "buffer": 0.0,
-          "bal": 10987.0,
+          "bal": 11010.0,
           "seq": 15
         },
         "WAREHOUSE": {
           "todate": 0.0,
           "buffer": 0.0,
-          "bal": 10987.0,
+          "bal": 11010.0,
           "seq": 16
         }
       }
@@ -11803,14 +11809,14 @@
           "seq": 3
         },
         "LABEL (2ND FLOOR)": {
-          "todate": 1079.0,
-          "buffer": 145.0,
-          "bal": 145.0,
+          "todate": 1224.0,
+          "buffer": 0.0,
+          "bal": 0.0,
           "seq": 4
         },
         "CROPPING": {
           "todate": 1060.0,
-          "buffer": 19.0,
+          "buffer": 164.0,
           "bal": 164.0,
           "seq": 5
         },
@@ -11827,26 +11833,26 @@
           "seq": 7
         },
         "PRESS_BULK": {
-          "todate": 570.0,
-          "buffer": 475.0,
-          "bal": 654.0,
+          "todate": 970.0,
+          "buffer": 75.0,
+          "bal": 254.0,
           "seq": 8
         },
         "TOPER": {
-          "todate": 0.0,
-          "buffer": 570.0,
-          "bal": 1224.0,
+          "todate": 475.0,
+          "buffer": 495.0,
+          "bal": 749.0,
           "seq": 9
         },
         "CHECKING": {
-          "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 1224.0,
+          "todate": 430.0,
+          "buffer": 45.0,
+          "bal": 794.0,
           "seq": 10
         },
         "MEASUREMENT @ PRESS": {
           "todate": 0.0,
-          "buffer": 0.0,
+          "buffer": 430.0,
           "bal": 1224.0,
           "seq": 11
         },
@@ -11900,26 +11906,26 @@
           "seq": 0
         },
         "SHADING WASHING": {
-          "todate": 3020.0,
-          "buffer": 108.0,
-          "bal": 108.0,
+          "todate": 3230.0,
+          "buffer": -102.0,
+          "bal": -102.0,
           "seq": 1
         },
         "LEATHER PATCH": {
           "todate": 3020.0,
-          "buffer": 0.0,
+          "buffer": 210.0,
           "bal": 108.0,
           "seq": 2
         },
         "LABEL (2ND FLOOR)": {
-          "todate": 0.0,
-          "buffer": 3020.0,
-          "bal": 3128.0,
+          "todate": 2100.0,
+          "buffer": 920.0,
+          "bal": 1028.0,
           "seq": 3
         },
         "CROPPING": {
           "todate": 0.0,
-          "buffer": 0.0,
+          "buffer": 2100.0,
           "bal": 3128.0,
           "seq": 4
         },
@@ -12003,14 +12009,14 @@
           "seq": 0
         },
         "SHADING WASHING": {
-          "todate": 3227.0,
-          "buffer": 198.0,
-          "bal": 1039.0,
+          "todate": 3392.0,
+          "buffer": 33.0,
+          "bal": 874.0,
           "seq": 1
         },
         "HEM CUT": {
           "todate": 2400.0,
-          "buffer": 827.0,
+          "buffer": 992.0,
           "bal": 1866.0,
           "seq": 2
         },
@@ -12142,32 +12148,32 @@
           "seq": 0
         },
         "SHADING WASHING": {
-          "todate": 1824.0,
-          "buffer": 264.0,
-          "bal": 331.26,
+          "todate": 1939.0,
+          "buffer": 149.0,
+          "bal": 216.26,
           "seq": 1
         },
         "LEATHER PATCH": {
           "todate": 1820.0,
-          "buffer": 4.0,
+          "buffer": 119.0,
           "bal": 335.26,
           "seq": 2
         },
         "LABEL (BASEMENT)": {
-          "todate": 0.0,
-          "buffer": 1820.0,
-          "bal": 2155.26,
+          "todate": 1455.0,
+          "buffer": 365.0,
+          "bal": 700.26,
           "seq": 3
         },
         "CROPPING": {
-          "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 2155.26,
+          "todate": 940.0,
+          "buffer": 515.0,
+          "bal": 1215.26,
           "seq": 4
         },
         "RIVET": {
           "todate": 0.0,
-          "buffer": 0.0,
+          "buffer": 940.0,
           "bal": 2155.26,
           "seq": 5
         },
@@ -12245,50 +12251,50 @@
           "seq": 0
         },
         "SHADING WASHING": {
-          "todate": 9592.0,
-          "buffer": 262.0,
-          "bal": 1145.0,
+          "todate": 10540.0,
+          "buffer": -686.0,
+          "bal": 197.0,
           "seq": 1
         },
         "LEATHER PATCH": {
-          "todate": 9591.0,
-          "buffer": 1.0,
-          "bal": 1146.0,
+          "todate": 10441.0,
+          "buffer": 99.0,
+          "bal": 296.0,
           "seq": 2
         },
         "LABEL (2ND FLOOR)": {
-          "todate": 7400.0,
-          "buffer": 2191.0,
-          "bal": 3337.0,
+          "todate": 9399.0,
+          "buffer": 1042.0,
+          "bal": 1338.0,
           "seq": 3
         },
         "CROPPING": {
-          "todate": 2400.0,
-          "buffer": 5000.0,
-          "bal": 8337.0,
+          "todate": 7740.0,
+          "buffer": 1659.0,
+          "bal": 2997.0,
           "seq": 4
         },
         "RIVET": {
-          "todate": 0.0,
-          "buffer": 2400.0,
-          "bal": 10737.0,
+          "todate": 2290.0,
+          "buffer": 5450.0,
+          "bal": 8447.0,
           "seq": 5
         },
         "ZIP BUTTON": {
-          "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 10737.0,
+          "todate": 1163.0,
+          "buffer": 1127.0,
+          "bal": 9574.0,
           "seq": 6
         },
         "PRESS_BULK": {
-          "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 10737.0,
+          "todate": 1850.0,
+          "buffer": -687.0,
+          "bal": 8887.0,
           "seq": 7
         },
         "TOPER": {
           "todate": 0.0,
-          "buffer": 0.0,
+          "buffer": 1850.0,
           "bal": 10737.0,
           "seq": 8
         },
@@ -12518,32 +12524,32 @@
         },
         "TOUCHING": {
           "todate": 1886.0,
-          "buffer": 33.0,
-          "bal": 32.62,
+          "buffer": 19.0,
+          "bal": 18.62,
           "seq": 10
         },
         "SHADING": {
           "todate": 1905.0,
           "buffer": -19.0,
-          "bal": 13.62,
+          "bal": -0.38,
           "seq": 11
         },
         "SIZE FOR PACK": {
           "todate": 1910.0,
           "buffer": -5.0,
-          "bal": 8.62,
+          "bal": -5.38,
           "seq": 12
         },
         "PACKING A": {
           "todate": 1910.0,
           "buffer": 0.0,
-          "bal": 8.62,
+          "bal": -5.38,
           "seq": 13
         },
         "WAREHOUSE": {
           "todate": 1893.0,
           "buffer": 17.0,
-          "bal": 25.62,
+          "bal": 11.62,
           "seq": 14
         }
       }
@@ -12627,32 +12633,32 @@
         },
         "TOUCHING": {
           "todate": 2783.0,
-          "buffer": 0.0,
-          "bal": 0.0,
+          "buffer": -2.0,
+          "bal": -2.0,
           "seq": 11
         },
         "SHADING": {
           "todate": 2791.0,
           "buffer": -8.0,
-          "bal": -8.0,
+          "bal": -10.0,
           "seq": 12
         },
         "SIZE FOR PACK": {
           "todate": 2700.0,
           "buffer": 91.0,
-          "bal": 83.0,
+          "bal": 81.0,
           "seq": 13
         },
         "PACKING A": {
           "todate": 2694.0,
           "buffer": 6.0,
-          "bal": 89.0,
+          "bal": 87.0,
           "seq": 14
         },
         "WAREHOUSE": {
           "todate": 2673.0,
           "buffer": 21.0,
-          "bal": 110.0,
+          "bal": 108.0,
           "seq": 15
         }
       }
@@ -12675,44 +12681,44 @@
           "seq": 0
         },
         "SHADING WASHING": {
-          "todate": 4640.0,
-          "buffer": 1.0,
-          "bal": 333.0,
+          "todate": 4936.0,
+          "buffer": -295.0,
+          "bal": 37.0,
           "seq": 1
         },
         "LEATHER PATCH": {
-          "todate": 4570.0,
-          "buffer": 70.0,
-          "bal": 403.0,
+          "todate": 4770.0,
+          "buffer": 166.0,
+          "bal": 203.0,
           "seq": 2
         },
         "SIZING (BASEMENT)": {
-          "todate": 3778.0,
-          "buffer": 792.0,
-          "bal": 1195.0,
+          "todate": 4523.0,
+          "buffer": 247.0,
+          "bal": 450.0,
           "seq": 3
         },
         "LABEL (BASEMENT)": {
-          "todate": 1918.0,
-          "buffer": 1860.0,
-          "bal": 3055.0,
+          "todate": 4444.0,
+          "buffer": 79.0,
+          "bal": 529.0,
           "seq": 4
         },
         "CROPPING": {
-          "todate": 0.0,
-          "buffer": 1918.0,
-          "bal": 4973.0,
+          "todate": 2020.0,
+          "buffer": 2424.0,
+          "bal": 2953.0,
           "seq": 5
         },
         "RIVET": {
-          "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 4973.0,
+          "todate": 1360.0,
+          "buffer": 660.0,
+          "bal": 3613.0,
           "seq": 6
         },
         "ZIP BUTTON": {
           "todate": 0.0,
-          "buffer": 0.0,
+          "buffer": 1360.0,
           "bal": 4973.0,
           "seq": 7
         },
@@ -12857,32 +12863,32 @@
         },
         "TOUCHING": {
           "todate": 9758.0,
-          "buffer": 0.0,
-          "bal": 0.0,
+          "buffer": -83.0,
+          "bal": -83.0,
           "seq": 13
         },
         "SHADING": {
           "todate": 9753.0,
           "buffer": 5.0,
-          "bal": 5.0,
+          "bal": -78.0,
           "seq": 14
         },
         "SIZE FOR PACK": {
           "todate": 9759.0,
           "buffer": -6.0,
-          "bal": -1.0,
+          "bal": -84.0,
           "seq": 15
         },
         "PACKING A": {
           "todate": 9759.0,
           "buffer": 0.0,
-          "bal": -1.0,
+          "bal": -84.0,
           "seq": 16
         },
         "WAREHOUSE": {
           "todate": 9776.0,
           "buffer": -17.0,
-          "bal": -18.0,
+          "bal": -101.0,
           "seq": 17
         }
       }
@@ -12947,45 +12953,45 @@
           "seq": 7
         },
         "MEASUREMENT @ PRESS": {
-          "todate": 1496.0,
-          "buffer": 152.0,
-          "bal": 152.32,
+          "todate": 1596.0,
+          "buffer": 52.0,
+          "bal": 52.32,
           "seq": 8
         },
         "CHECKING": {
-          "todate": 1428.0,
-          "buffer": 68.0,
-          "bal": 220.32,
+          "todate": 1567.0,
+          "buffer": 29.0,
+          "bal": 81.32,
           "seq": 9
         },
         "TOUCHING": {
-          "todate": 1094.0,
-          "buffer": 334.0,
-          "bal": 554.32,
+          "todate": 1468.0,
+          "buffer": 43.0,
+          "bal": 124.32,
           "seq": 10
         },
         "SNAP": {
           "todate": 0.0,
-          "buffer": 1094.0,
-          "bal": 1648.32,
+          "buffer": 1468.0,
+          "bal": 1592.32,
           "seq": 11
         },
         "SIZE FOR PACK": {
           "todate": 0.0,
           "buffer": 0.0,
-          "bal": 1648.32,
+          "bal": 1592.32,
           "seq": 12
         },
         "PACKING A": {
           "todate": 0.0,
           "buffer": 0.0,
-          "bal": 1648.32,
+          "bal": 1592.32,
           "seq": 13
         },
         "WAREHOUSE": {
           "todate": 0.0,
           "buffer": 0.0,
-          "bal": 1648.32,
+          "bal": 1592.32,
           "seq": 14
         }
       }
@@ -13008,14 +13014,14 @@
           "seq": 0
         },
         "LEATHER PATCH": {
-          "todate": 298.0,
-          "buffer": 0.0,
-          "bal": 3514.0,
+          "todate": 2448.0,
+          "buffer": -2150.0,
+          "bal": 1364.0,
           "seq": 1
         },
         "LABEL (2ND FLOOR)": {
           "todate": 298.0,
-          "buffer": 0.0,
+          "buffer": 2150.0,
           "bal": 3514.0,
           "seq": 2
         },
@@ -13299,32 +13305,32 @@
         },
         "TOUCHING": {
           "todate": 13757.0,
-          "buffer": -39.0,
-          "bal": 0.0,
+          "buffer": -76.0,
+          "bal": -76.0,
           "seq": 14
         },
         "SHADING": {
           "todate": 13757.0,
           "buffer": 0.0,
-          "bal": 0.0,
+          "bal": -76.0,
           "seq": 15
         },
         "SIZE FOR PACK": {
           "todate": 13757.0,
           "buffer": 0.0,
-          "bal": 0.0,
+          "bal": -76.0,
           "seq": 16
         },
         "PACKING A": {
           "todate": 13757.0,
           "buffer": 0.0,
-          "bal": 0.0,
+          "bal": -76.0,
           "seq": 17
         },
         "WAREHOUSE": {
           "todate": 13551.0,
           "buffer": 206.0,
-          "bal": 206.0,
+          "bal": 130.0,
           "seq": 18
         }
       }
@@ -13427,31 +13433,31 @@
         "TOUCHING": {
           "todate": 10505.0,
           "buffer": 0.0,
-          "bal": 0.0,
+          "bal": -2.0,
           "seq": 14
         },
         "SHADING": {
           "todate": 10222.0,
           "buffer": 283.0,
-          "bal": 283.0,
+          "bal": 281.0,
           "seq": 15
         },
         "SIZE FOR PACK": {
           "todate": 9900.0,
           "buffer": 322.0,
-          "bal": 605.0,
+          "bal": 603.0,
           "seq": 16
         },
         "PACKING A": {
           "todate": 9900.0,
           "buffer": 0.0,
-          "bal": 605.0,
+          "bal": 603.0,
           "seq": 17
         },
         "WAREHOUSE": {
           "todate": 8288.0,
           "buffer": 1612.0,
-          "bal": 2217.0,
+          "bal": 2215.0,
           "seq": 18
         }
       }
@@ -13474,14 +13480,14 @@
           "seq": 0
         },
         "SHADING WASHING": {
-          "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 4124.0,
+          "todate": 180.0,
+          "buffer": -180.0,
+          "bal": 3944.0,
           "seq": 1
         },
         "4 SIDE LABEL (MUBASHIR)": {
           "todate": 0.0,
-          "buffer": 0.0,
+          "buffer": 180.0,
           "bal": 4124.0,
           "seq": 2
         },
@@ -13813,32 +13819,32 @@
           "seq": 0
         },
         "SHADING WASHING": {
-          "todate": 1165.0,
-          "buffer": 417.0,
-          "bal": 410.9,
+          "todate": 1582.0,
+          "buffer": 0.0,
+          "bal": -6.1,
           "seq": 1
         },
         "LEATHER PATCH": {
           "todate": 1100.0,
-          "buffer": 65.0,
+          "buffer": 482.0,
           "bal": 475.9,
           "seq": 2
         },
         "SIZING (2ND FLOOR)": {
-          "todate": 788.0,
-          "buffer": 312.0,
-          "bal": 787.9,
+          "todate": 1195.0,
+          "buffer": -95.0,
+          "bal": 380.9,
           "seq": 3
         },
         "LABEL (2ND FLOOR)": {
-          "todate": 0.0,
-          "buffer": 788.0,
-          "bal": 1575.9,
+          "todate": 1195.0,
+          "buffer": 0.0,
+          "bal": 380.9,
           "seq": 4
         },
         "BACK PKT LABEL MUBASHIR": {
           "todate": 0.0,
-          "buffer": 0.0,
+          "buffer": 1195.0,
           "bal": 1575.9,
           "seq": 5
         },
@@ -13989,32 +13995,32 @@
         },
         "TOUCHING": {
           "todate": 1438.0,
-          "buffer": 0.0,
-          "bal": 0.0,
+          "buffer": -4.0,
+          "bal": -4.0,
           "seq": 11
         },
         "SHADING": {
           "todate": 1438.0,
           "buffer": 0.0,
-          "bal": 0.0,
+          "bal": -4.0,
           "seq": 12
         },
         "SIZE FOR PACK": {
           "todate": 1430.0,
           "buffer": 8.0,
-          "bal": 8.0,
+          "bal": 4.0,
           "seq": 13
         },
         "PACKING A": {
           "todate": 1430.0,
           "buffer": 0.0,
-          "bal": 8.0,
+          "bal": 4.0,
           "seq": 14
         },
         "WAREHOUSE": {
           "todate": 1410.0,
           "buffer": 20.0,
-          "bal": 28.0,
+          "bal": 24.0,
           "seq": 15
         }
       }
@@ -14200,14 +14206,14 @@
           "seq": 9
         },
         "CHECKING": {
-          "todate": 2501.0,
-          "buffer": 9.0,
-          "bal": 28.0,
+          "todate": 2529.0,
+          "buffer": -19.0,
+          "bal": 0.0,
           "seq": 10
         },
         "TOPER": {
           "todate": 2501.0,
-          "buffer": 0.0,
+          "buffer": 28.0,
           "bal": 28.0,
           "seq": 11
         },
@@ -14219,32 +14225,32 @@
         },
         "TOUCHING": {
           "todate": 2497.0,
-          "buffer": 32.0,
-          "bal": 32.0,
+          "buffer": 30.0,
+          "bal": 30.0,
           "seq": 13
         },
         "SHADING": {
-          "todate": 2497.0,
-          "buffer": 0.0,
-          "bal": 32.0,
+          "todate": 2500.0,
+          "buffer": -3.0,
+          "bal": 27.0,
           "seq": 14
         },
         "SIZE FOR PACK": {
           "todate": 2487.0,
-          "buffer": 10.0,
-          "bal": 42.0,
+          "buffer": 13.0,
+          "bal": 40.0,
           "seq": 15
         },
         "PACKING A": {
           "todate": 2487.0,
           "buffer": 0.0,
-          "bal": 42.0,
+          "bal": 40.0,
           "seq": 16
         },
         "WAREHOUSE": {
           "todate": 2443.0,
           "buffer": 44.0,
-          "bal": 86.0,
+          "bal": 84.0,
           "seq": 17
         }
       }
@@ -14358,7 +14364,7 @@
       "shade": "LIGHT",
       "line_person": "",
       "line": "",
-      "first_exf": "18-Dec-26",
+      "first_exf": "10-Dec-26",
       "max": 15442.0,
       "customer": "LEVIS/SHORT",
       "color": "POOL PARTY",
@@ -14454,39 +14460,39 @@
           "seq": 14
         },
         "CHECKING": {
-          "todate": 15343.0,
-          "buffer": 99.0,
-          "bal": 99.0,
+          "todate": 15418.0,
+          "buffer": 24.0,
+          "bal": 24.0,
           "seq": 15
         },
         "TOUCHING": {
           "todate": 14821.0,
-          "buffer": 522.0,
-          "bal": 621.0,
+          "buffer": 597.0,
+          "bal": 589.0,
           "seq": 16
         },
         "SHADING": {
-          "todate": 11417.0,
-          "buffer": 3404.0,
-          "bal": 4025.0,
+          "todate": 14957.0,
+          "buffer": -136.0,
+          "bal": 453.0,
           "seq": 17
         },
         "SIZE FOR PACK": {
-          "todate": 7600.0,
-          "buffer": 3817.0,
-          "bal": 7842.0,
+          "todate": 8238.0,
+          "buffer": 6719.0,
+          "bal": 7172.0,
           "seq": 18
         },
         "PACKING A": {
-          "todate": 7090.0,
-          "buffer": 510.0,
-          "bal": 8352.0,
+          "todate": 8238.0,
+          "buffer": 0.0,
+          "bal": 7172.0,
           "seq": 19
         },
         "WAREHOUSE": {
           "todate": 6940.0,
-          "buffer": 150.0,
-          "bal": 8502.0,
+          "buffer": 1298.0,
+          "bal": 8470.0,
           "seq": 20
         }
       }
@@ -14527,50 +14533,50 @@
           "seq": 3
         },
         "LEATHER PATCH": {
-          "todate": 2190.0,
-          "buffer": 4.0,
-          "bal": 4.02,
+          "todate": 2194.0,
+          "buffer": 0.0,
+          "bal": 0.02,
           "seq": 4
         },
         "SIZING (2ND FLOOR)": {
           "todate": 2190.0,
-          "buffer": 0.0,
+          "buffer": 4.0,
           "bal": 4.02,
           "seq": 5
         },
         "LABEL (2ND FLOOR)": {
-          "todate": 2116.0,
-          "buffer": 74.0,
-          "bal": 78.02,
+          "todate": 2194.0,
+          "buffer": -4.0,
+          "bal": 0.02,
           "seq": 6
         },
         "CROPPING": {
           "todate": 1550.0,
-          "buffer": 566.0,
+          "buffer": 644.0,
           "bal": 644.02,
           "seq": 7
         },
         "RIVET": {
-          "todate": 0.0,
-          "buffer": 1550.0,
-          "bal": 2194.02,
+          "todate": 1400.0,
+          "buffer": 150.0,
+          "bal": 794.02,
           "seq": 8
         },
         "ZIP BUTTON": {
-          "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 2194.02,
+          "todate": 1556.0,
+          "buffer": -156.0,
+          "bal": 638.02,
           "seq": 9
         },
         "PRESS_BULK": {
-          "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 2194.02,
+          "todate": 1245.0,
+          "buffer": 311.0,
+          "bal": 949.02,
           "seq": 10
         },
         "MEASUREMENT @ PRESS": {
           "todate": 0.0,
-          "buffer": 0.0,
+          "buffer": 1245.0,
           "bal": 2194.02,
           "seq": 11
         },
@@ -14678,20 +14684,20 @@
           "seq": 8
         },
         "MEASUREMENT @ PRESS": {
-          "todate": 1263.0,
-          "buffer": 287.0,
-          "bal": 287.0,
+          "todate": 1550.0,
+          "buffer": 0.0,
+          "bal": 0.0,
           "seq": 9
         },
         "CHECKING": {
-          "todate": 1195.0,
-          "buffer": 68.0,
-          "bal": 355.0,
+          "todate": 1356.0,
+          "buffer": 194.0,
+          "bal": 194.0,
           "seq": 10
         },
         "TOUCHING": {
           "todate": 0.0,
-          "buffer": 1195.0,
+          "buffer": 1356.0,
           "bal": 1550.0,
           "seq": 11
         },
@@ -14769,14 +14775,14 @@
           "seq": 5
         },
         "RIVET": {
-          "todate": 7392.0,
-          "buffer": 54.0,
-          "bal": 54.0,
+          "todate": 7446.0,
+          "buffer": 0.0,
+          "bal": 0.0,
           "seq": 6
         },
         "LEATHER PATCH (MUBASHIR)": {
           "todate": 7446.0,
-          "buffer": -54.0,
+          "buffer": 0.0,
           "bal": 0.0,
           "seq": 7
         },
@@ -14793,51 +14799,51 @@
           "seq": 9
         },
         "MEASUREMENT @ PRESS": {
-          "todate": 6634.0,
-          "buffer": 777.0,
-          "bal": 812.0,
+          "todate": 7182.0,
+          "buffer": 229.0,
+          "bal": 264.0,
           "seq": 10
         },
         "CHECKING": {
-          "todate": 5697.0,
-          "buffer": 937.0,
-          "bal": 1749.0,
+          "todate": 6588.0,
+          "buffer": 594.0,
+          "bal": 858.0,
           "seq": 11
         },
         "TOUCHING": {
-          "todate": 5697.0,
-          "buffer": 0.0,
-          "bal": 1749.0,
+          "todate": 6594.0,
+          "buffer": -6.0,
+          "bal": 835.0,
           "seq": 12
         },
         "SHADING": {
-          "todate": 5362.0,
-          "buffer": 335.0,
-          "bal": 2084.0,
+          "todate": 6042.0,
+          "buffer": 552.0,
+          "bal": 1387.0,
           "seq": 13
         },
         "FLY & BOTTOM CHECK POINT": {
-          "todate": 3310.0,
-          "buffer": 2052.0,
-          "bal": 4136.0,
+          "todate": 5010.0,
+          "buffer": 1032.0,
+          "bal": 2419.0,
           "seq": 14
         },
         "SIZE FOR PACK": {
-          "todate": 3057.0,
-          "buffer": 253.0,
-          "bal": 4389.0,
+          "todate": 4600.0,
+          "buffer": 410.0,
+          "bal": 2829.0,
           "seq": 15
         },
         "PACKING A": {
-          "todate": 2150.0,
-          "buffer": 907.0,
-          "bal": 5296.0,
+          "todate": 4018.0,
+          "buffer": 582.0,
+          "bal": 3411.0,
           "seq": 16
         },
         "WAREHOUSE": {
           "todate": 2184.0,
-          "buffer": -34.0,
-          "bal": 5262.0,
+          "buffer": 1834.0,
+          "bal": 5245.0,
           "seq": 17
         }
       }
@@ -14892,37 +14898,37 @@
         "TOUCHING": {
           "todate": 10994.0,
           "buffer": 0.0,
-          "bal": 0.0,
+          "bal": -1.0,
           "seq": 6
         },
         "PRESS CHECK POINT": {
           "todate": 10990.0,
           "buffer": 4.0,
-          "bal": 4.0,
+          "bal": 3.0,
           "seq": 7
         },
         "TOUCHING 2": {
-          "todate": 10959.0,
-          "buffer": 31.0,
-          "bal": 35.0,
+          "todate": 10989.0,
+          "buffer": 1.0,
+          "bal": 4.0,
           "seq": 8
         },
         "SIZE FOR PACK": {
-          "todate": 8500.0,
-          "buffer": 2459.0,
-          "bal": 2494.0,
+          "todate": 10254.0,
+          "buffer": 735.0,
+          "bal": 739.0,
           "seq": 9
         },
         "PACKING A": {
-          "todate": 6869.0,
-          "buffer": 1631.0,
-          "bal": 4125.0,
+          "todate": 10254.0,
+          "buffer": 0.0,
+          "bal": 739.0,
           "seq": 10
         },
         "WAREHOUSE": {
           "todate": 6566.0,
-          "buffer": 303.0,
-          "bal": 4428.0,
+          "buffer": 3688.0,
+          "bal": 4427.0,
           "seq": 11
         }
       }
@@ -15164,31 +15170,31 @@
         "TOUCHING": {
           "todate": 6368.0,
           "buffer": 78.0,
-          "bal": 0.0,
+          "bal": 55.0,
           "seq": 11
         },
         "SHADING": {
           "todate": 6368.0,
           "buffer": 0.0,
-          "bal": 0.0,
+          "bal": 55.0,
           "seq": 12
         },
         "SIZE FOR PACK": {
           "todate": 6368.0,
           "buffer": 0.0,
-          "bal": 0.0,
+          "bal": 55.0,
           "seq": 13
         },
         "PACKING A": {
           "todate": 6368.0,
           "buffer": 0.0,
-          "bal": 0.0,
+          "bal": 55.0,
           "seq": 14
         },
         "WAREHOUSE": {
           "todate": 5880.0,
           "buffer": 488.0,
-          "bal": 488.0,
+          "bal": 543.0,
           "seq": 15
         }
       }
@@ -15217,50 +15223,50 @@
           "seq": 1
         },
         "LEATHER PATCH": {
-          "todate": 2480.0,
-          "buffer": -36.0,
-          "bal": 276.0,
+          "todate": 2680.0,
+          "buffer": -236.0,
+          "bal": 76.0,
           "seq": 2
         },
         "SIZING (2ND FLOOR)": {
-          "todate": 2472.0,
-          "buffer": 8.0,
-          "bal": 284.0,
+          "todate": 2688.0,
+          "buffer": -8.0,
+          "bal": 68.0,
           "seq": 3
         },
         "LABEL (2ND FLOOR)": {
-          "todate": 2253.0,
-          "buffer": 219.0,
-          "bal": 503.0,
+          "todate": 2515.0,
+          "buffer": 173.0,
+          "bal": 241.0,
           "seq": 4
         },
         "CROPPING": {
-          "todate": 1260.0,
-          "buffer": 993.0,
-          "bal": 1496.0,
+          "todate": 2160.0,
+          "buffer": 355.0,
+          "bal": 596.0,
           "seq": 5
         },
         "RIVET": {
-          "todate": 506.0,
-          "buffer": 754.0,
-          "bal": 2250.0,
+          "todate": 1899.0,
+          "buffer": 261.0,
+          "bal": 857.0,
           "seq": 6
         },
         "ZIP BUTTON": {
-          "todate": 420.0,
-          "buffer": 86.0,
-          "bal": 2336.0,
+          "todate": 1070.0,
+          "buffer": 829.0,
+          "bal": 1686.0,
           "seq": 7
         },
         "PRESS_BULK": {
-          "todate": 0.0,
-          "buffer": 420.0,
-          "bal": 2756.0,
+          "todate": 470.0,
+          "buffer": 600.0,
+          "bal": 2286.0,
           "seq": 8
         },
         "MEASUREMENT @ PRESS": {
           "todate": 0.0,
-          "buffer": 0.0,
+          "buffer": 470.0,
           "bal": 2756.0,
           "seq": 9
         },
@@ -15477,45 +15483,45 @@
           "seq": 8
         },
         "MEASUREMENT @ PRESS": {
-          "todate": 8159.0,
-          "buffer": 30.0,
-          "bal": 42.0,
+          "todate": 8201.0,
+          "buffer": -12.0,
+          "bal": 0.0,
           "seq": 9
         },
         "CHECKING": {
-          "todate": 8001.0,
-          "buffer": 158.0,
-          "bal": 200.0,
+          "todate": 8201.0,
+          "buffer": 0.0,
+          "bal": 0.0,
           "seq": 10
         },
         "TOUCHING": {
-          "todate": 7888.0,
-          "buffer": 113.0,
-          "bal": 313.0,
+          "todate": 8109.0,
+          "buffer": 92.0,
+          "bal": 85.0,
           "seq": 11
         },
         "SHADING": {
-          "todate": 7557.0,
-          "buffer": 331.0,
-          "bal": 644.0,
+          "todate": 7583.0,
+          "buffer": 526.0,
+          "bal": 611.0,
           "seq": 12
         },
         "SIZE FOR PACK": {
-          "todate": 6155.0,
-          "buffer": 1402.0,
-          "bal": 2046.0,
+          "todate": 6955.0,
+          "buffer": 628.0,
+          "bal": 1239.0,
           "seq": 13
         },
         "PACKING A": {
           "todate": 6155.0,
-          "buffer": 0.0,
-          "bal": 2046.0,
+          "buffer": 800.0,
+          "bal": 2039.0,
           "seq": 14
         },
         "WAREHOUSE": {
           "todate": 3927.0,
           "buffer": 2228.0,
-          "bal": 4274.0,
+          "bal": 4267.0,
           "seq": 15
         }
       }
@@ -15599,32 +15605,32 @@
         },
         "TOUCHING": {
           "todate": 1902.0,
-          "buffer": 98.0,
-          "bal": 95.16,
+          "buffer": 85.0,
+          "bal": 82.16,
           "seq": 11
         },
         "SHADING": {
           "todate": 1853.0,
           "buffer": 49.0,
-          "bal": 144.16,
+          "bal": 131.16,
           "seq": 12
         },
         "SIZE FOR PACK": {
           "todate": 1500.0,
           "buffer": 353.0,
-          "bal": 497.16,
+          "bal": 484.16,
           "seq": 13
         },
         "PACKING A": {
           "todate": 1163.0,
           "buffer": 337.0,
-          "bal": 834.16,
+          "bal": 821.16,
           "seq": 14
         },
         "WAREHOUSE": {
           "todate": 954.0,
           "buffer": 209.0,
-          "bal": 1043.16,
+          "bal": 1030.16,
           "seq": 15
         }
       }
@@ -15901,33 +15907,33 @@
           "seq": 7
         },
         "TOUCHING": {
-          "todate": 938.0,
-          "buffer": 593.0,
-          "bal": 593.02,
+          "todate": 1302.0,
+          "buffer": 227.0,
+          "bal": 227.02,
           "seq": 8
         },
         "SHADING": {
-          "todate": 929.0,
-          "buffer": 9.0,
-          "bal": 602.02,
+          "todate": 1275.0,
+          "buffer": 27.0,
+          "bal": 254.02,
           "seq": 9
         },
         "SIZE FOR PACK": {
-          "todate": 0.0,
-          "buffer": 929.0,
-          "bal": 1531.02,
+          "todate": 836.0,
+          "buffer": 439.0,
+          "bal": 693.02,
           "seq": 10
         },
         "PACKING A": {
-          "todate": 0.0,
+          "todate": 836.0,
           "buffer": 0.0,
-          "bal": 1531.02,
+          "bal": 693.02,
           "seq": 11
         },
         "WAREHOUSE": {
           "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 1531.02,
+          "buffer": 836.0,
+          "bal": 1529.02,
           "seq": 12
         }
       }
@@ -15968,14 +15974,14 @@
           "seq": 3
         },
         "LABEL (2ND FLOOR)": {
-          "todate": 872.0,
-          "buffer": 21.0,
-          "bal": 21.0,
+          "todate": 893.0,
+          "buffer": 0.0,
+          "bal": 0.0,
           "seq": 4
         },
         "RELEASE HEM": {
           "todate": 0.0,
-          "buffer": 872.0,
+          "buffer": 893.0,
           "bal": 893.0,
           "seq": 5
         },
@@ -16017,32 +16023,32 @@
         },
         "TOUCHING": {
           "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 893.0,
+          "buffer": -57.0,
+          "bal": 836.0,
           "seq": 12
         },
         "SHADING": {
           "todate": 0.0,
           "buffer": 0.0,
-          "bal": 893.0,
+          "bal": 836.0,
           "seq": 13
         },
         "SIZE FOR PACK": {
           "todate": 0.0,
           "buffer": 0.0,
-          "bal": 893.0,
+          "bal": 836.0,
           "seq": 14
         },
         "PACKING A": {
           "todate": 0.0,
           "buffer": 0.0,
-          "bal": 893.0,
+          "bal": 836.0,
           "seq": 15
         },
         "WAREHOUSE": {
           "todate": 0.0,
           "buffer": 0.0,
-          "bal": 893.0,
+          "bal": 836.0,
           "seq": 16
         }
       }
@@ -16132,32 +16138,32 @@
         },
         "TOUCHING": {
           "todate": 2023.0,
-          "buffer": 0.0,
-          "bal": 0.0,
+          "buffer": -2.0,
+          "bal": -2.0,
           "seq": 12
         },
         "SHADING": {
           "todate": 2025.0,
           "buffer": -2.0,
-          "bal": -2.0,
+          "bal": -4.0,
           "seq": 13
         },
         "SIZE FOR PACK": {
           "todate": 1968.0,
           "buffer": 57.0,
-          "bal": 55.0,
+          "bal": 53.0,
           "seq": 14
         },
         "PACKING A": {
-          "todate": 1678.0,
-          "buffer": 290.0,
-          "bal": 345.0,
+          "todate": 1952.0,
+          "buffer": 16.0,
+          "bal": 69.0,
           "seq": 15
         },
         "WAREHOUSE": {
           "todate": 1680.0,
-          "buffer": -2.0,
-          "bal": 343.0,
+          "buffer": 272.0,
+          "bal": 341.0,
           "seq": 16
         }
       }
@@ -16180,26 +16186,26 @@
           "seq": 0
         },
         "SHADING WASHING": {
-          "todate": 1010.0,
-          "buffer": 240.0,
-          "bal": 1012.66,
+          "todate": 1250.0,
+          "buffer": 0.0,
+          "bal": 772.66,
           "seq": 1
         },
         "LEATHER PATCH": {
-          "todate": 1000.0,
-          "buffer": 10.0,
-          "bal": 1022.66,
+          "todate": 1200.0,
+          "buffer": 50.0,
+          "bal": 822.66,
           "seq": 2
         },
         "LABEL (BASEMENT)": {
-          "todate": 0.0,
-          "buffer": 1000.0,
-          "bal": 2022.66,
+          "todate": 763.0,
+          "buffer": 437.0,
+          "bal": 1259.66,
           "seq": 3
         },
         "CROPPING": {
           "todate": 0.0,
-          "buffer": 0.0,
+          "buffer": 763.0,
           "bal": 2022.66,
           "seq": 4
         },
@@ -16283,20 +16289,20 @@
           "seq": 0
         },
         "SHADING WASHING": {
-          "todate": 0.0,
-          "buffer": 3598.0,
-          "bal": 7534.0,
+          "todate": 2398.0,
+          "buffer": 1200.0,
+          "bal": 5136.0,
           "seq": 1
         },
         "LEATHER PATCH": {
-          "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 7534.0,
+          "todate": 1800.0,
+          "buffer": 598.0,
+          "bal": 5734.0,
           "seq": 2
         },
         "SIZING (BASEMENT)": {
           "todate": 0.0,
-          "buffer": 0.0,
+          "buffer": 1800.0,
           "bal": 7534.0,
           "seq": 3
         },
@@ -16453,26 +16459,26 @@
         },
         "TOUCHING": {
           "todate": 5021.0,
-          "buffer": 13.0,
-          "bal": 13.0,
+          "buffer": -15.0,
+          "bal": -15.0,
           "seq": 10
         },
         "SIZE FOR PACK": {
           "todate": 5034.0,
           "buffer": -13.0,
-          "bal": 0.0,
+          "bal": -28.0,
           "seq": 11
         },
         "PACKING A": {
           "todate": 5034.0,
           "buffer": 0.0,
-          "bal": 0.0,
+          "bal": -28.0,
           "seq": 12
         },
         "WAREHOUSE": {
           "todate": 4913.0,
           "buffer": 121.0,
-          "bal": 121.0,
+          "bal": 93.0,
           "seq": 13
         }
       }
@@ -16495,14 +16501,14 @@
           "seq": 0
         },
         "LEATHER PATCH": {
-          "todate": 6100.0,
-          "buffer": 904.0,
-          "bal": 901.0,
+          "todate": 6980.0,
+          "buffer": 24.0,
+          "bal": 21.0,
           "seq": 1
         },
         "SIZING (2ND FLOOR)": {
           "todate": 5605.0,
-          "buffer": 495.0,
+          "buffer": 1375.0,
           "bal": 1396.0,
           "seq": 2
         },
@@ -16513,32 +16519,32 @@
           "seq": 3
         },
         "CROPPING": {
-          "todate": 9040.0,
-          "buffer": 427.0,
-          "bal": 4962.0,
+          "todate": 10440.0,
+          "buffer": -273.0,
+          "bal": 3562.0,
           "seq": 4
         },
         "RIVET": {
-          "todate": 350.0,
-          "buffer": 4170.0,
-          "bal": 6651.0,
+          "todate": 2430.0,
+          "buffer": 2790.0,
+          "bal": 4571.0,
           "seq": 5
         },
         "ZIP BUTTON": {
-          "todate": 0.0,
-          "buffer": 350.0,
-          "bal": 7001.0,
+          "todate": 1320.0,
+          "buffer": 1110.0,
+          "bal": 5681.0,
           "seq": 6
         },
         "PRESS_BULK": {
-          "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 7001.0,
+          "todate": 1595.0,
+          "buffer": -275.0,
+          "bal": 5406.0,
           "seq": 7
         },
         "CHECKING": {
           "todate": 0.0,
-          "buffer": 0.0,
+          "buffer": 1595.0,
           "bal": 7001.0,
           "seq": 8
         },
@@ -16653,26 +16659,26 @@
         },
         "TOUCHING": {
           "todate": 6726.0,
-          "buffer": 69.0,
-          "bal": 71.0,
+          "buffer": -33.0,
+          "bal": -33.0,
           "seq": 11
         },
         "SIZE FOR PACK": {
-          "todate": 6610.0,
-          "buffer": 116.0,
-          "bal": 187.0,
+          "todate": 6622.0,
+          "buffer": 104.0,
+          "bal": 71.0,
           "seq": 12
         },
         "PACKING A": {
-          "todate": 6610.0,
+          "todate": 6622.0,
           "buffer": 0.0,
-          "bal": 187.0,
+          "bal": 71.0,
           "seq": 13
         },
         "WAREHOUSE": {
           "todate": 6622.0,
-          "buffer": -12.0,
-          "bal": 175.0,
+          "buffer": 0.0,
+          "bal": 71.0,
           "seq": 14
         }
       }
@@ -16751,31 +16757,31 @@
         "CHECKING": {
           "todate": 10109.0,
           "buffer": 1.0,
-          "bal": 0.0,
+          "bal": 1.0,
           "seq": 10
         },
         "TOUCHING": {
           "todate": 10115.0,
           "buffer": -6.0,
-          "bal": -7.0,
+          "bal": -10.0,
           "seq": 11
         },
         "SIZE FOR PACK": {
           "todate": 9950.0,
           "buffer": 165.0,
-          "bal": 158.0,
+          "bal": 155.0,
           "seq": 12
         },
         "PACKING A": {
           "todate": 9908.0,
           "buffer": 42.0,
-          "bal": 200.0,
+          "bal": 197.0,
           "seq": 13
         },
         "WAREHOUSE": {
           "todate": 9667.0,
           "buffer": 241.0,
-          "bal": 441.0,
+          "bal": 438.0,
           "seq": 14
         }
       }
@@ -16951,31 +16957,31 @@
         "CHECKING": {
           "todate": 5459.0,
           "buffer": 3.0,
-          "bal": 0.0,
+          "bal": 3.0,
           "seq": 9
         },
         "TOUCHING": {
           "todate": 5449.0,
-          "buffer": 7.0,
-          "bal": 7.0,
+          "buffer": -8.0,
+          "bal": -5.0,
           "seq": 10
         },
         "SIZE FOR PACK": {
           "todate": 5420.0,
           "buffer": 29.0,
-          "bal": 36.0,
+          "bal": 24.0,
           "seq": 11
         },
         "PACKING A": {
           "todate": 5358.0,
           "buffer": 62.0,
-          "bal": 98.0,
+          "bal": 86.0,
           "seq": 12
         },
         "WAREHOUSE": {
           "todate": 5348.0,
           "buffer": 10.0,
-          "bal": 108.0,
+          "bal": 96.0,
           "seq": 13
         }
       }
@@ -17048,31 +17054,31 @@
         "CHECKING": {
           "todate": 1666.0,
           "buffer": 1.0,
-          "bal": 0.0,
+          "bal": 1.0,
           "seq": 9
         },
         "TOUCHING": {
           "todate": 1665.0,
-          "buffer": 0.0,
-          "bal": 0.0,
+          "buffer": -2.0,
+          "bal": -1.0,
           "seq": 10
         },
         "SIZE FOR PACK": {
           "todate": 1652.0,
           "buffer": 13.0,
-          "bal": 13.0,
+          "bal": 12.0,
           "seq": 11
         },
         "PACKING A": {
           "todate": 1652.0,
           "buffer": 0.0,
-          "bal": 13.0,
+          "bal": 12.0,
           "seq": 12
         },
         "WAREHOUSE": {
           "todate": 1638.0,
           "buffer": 14.0,
-          "bal": 27.0,
+          "bal": 26.0,
           "seq": 13
         }
       }
@@ -17143,38 +17149,38 @@
           "seq": 8
         },
         "TOPER": {
-          "todate": 2673.0,
-          "buffer": 362.0,
-          "bal": 1025.0,
+          "todate": 3035.0,
+          "buffer": 0.0,
+          "bal": 663.0,
           "seq": 9
         },
         "CHECKING": {
-          "todate": 1652.0,
-          "buffer": 1021.0,
-          "bal": 2046.0,
+          "todate": 2255.0,
+          "buffer": 780.0,
+          "bal": 1443.0,
           "seq": 10
         },
         "TOUCHING": {
-          "todate": 1652.0,
-          "buffer": 0.0,
-          "bal": 2046.0,
+          "todate": 1829.0,
+          "buffer": 426.0,
+          "bal": 1869.0,
           "seq": 11
         },
         "SIZE FOR PACK": {
-          "todate": 0.0,
-          "buffer": 1652.0,
-          "bal": 3698.0,
+          "todate": 1527.0,
+          "buffer": 302.0,
+          "bal": 2171.0,
           "seq": 12
         },
         "PACKING A": {
-          "todate": 0.0,
+          "todate": 1527.0,
           "buffer": 0.0,
-          "bal": 3698.0,
+          "bal": 2171.0,
           "seq": 13
         },
         "WAREHOUSE": {
           "todate": 0.0,
-          "buffer": 0.0,
+          "buffer": 1527.0,
           "bal": 3698.0,
           "seq": 14
         }
@@ -17246,33 +17252,33 @@
           "seq": 8
         },
         "CHECKING": {
-          "todate": 5187.0,
-          "buffer": 570.0,
-          "bal": 570.0,
+          "todate": 5757.0,
+          "buffer": 0.0,
+          "bal": 0.0,
           "seq": 9
         },
         "TOUCHING": {
-          "todate": 5024.0,
-          "buffer": 163.0,
-          "bal": 733.0,
+          "todate": 5757.0,
+          "buffer": 0.0,
+          "bal": -111.0,
           "seq": 10
         },
         "SIZE FOR PACK": {
           "todate": 4600.0,
-          "buffer": 424.0,
-          "bal": 1157.0,
+          "buffer": 1157.0,
+          "bal": 1046.0,
           "seq": 11
         },
         "PACKING A": {
           "todate": 4600.0,
           "buffer": 0.0,
-          "bal": 1157.0,
+          "bal": 1046.0,
           "seq": 12
         },
         "WAREHOUSE": {
           "todate": 4546.0,
           "buffer": 54.0,
-          "bal": 1211.0,
+          "bal": 1100.0,
           "seq": 13
         }
       }
@@ -17337,32 +17343,32 @@
           "seq": 7
         },
         "PRESS STREACH": {
-          "todate": 3640.0,
-          "buffer": 1316.0,
-          "bal": 1431.0,
+          "todate": 4940.0,
+          "buffer": 16.0,
+          "bal": 131.0,
           "seq": 8
         },
         "MEASUREMENT @ PRESS": {
-          "todate": 3372.0,
-          "buffer": 268.0,
-          "bal": 1699.0,
+          "todate": 4685.0,
+          "buffer": 255.0,
+          "bal": 386.0,
           "seq": 9
         },
         "CHECKING": {
-          "todate": 0.0,
-          "buffer": 3372.0,
-          "bal": 5071.0,
+          "todate": 4250.0,
+          "buffer": 435.0,
+          "bal": 821.0,
           "seq": 10
         },
         "TOUCHING": {
-          "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 5071.0,
+          "todate": 1518.0,
+          "buffer": 2732.0,
+          "bal": 3553.0,
           "seq": 11
         },
         "SIZE FOR PACK": {
           "todate": 0.0,
-          "buffer": 0.0,
+          "buffer": 1518.0,
           "bal": 5071.0,
           "seq": 12
         },
@@ -17550,26 +17556,26 @@
         },
         "TOUCHING": {
           "todate": 9059.0,
-          "buffer": 0.0,
-          "bal": 0.0,
+          "buffer": -16.0,
+          "bal": -16.0,
           "seq": 10
         },
         "SIZE FOR PACK": {
           "todate": 9059.0,
           "buffer": 0.0,
-          "bal": 0.0,
+          "bal": -16.0,
           "seq": 11
         },
         "PACKING A": {
           "todate": 8938.0,
           "buffer": 121.0,
-          "bal": 121.0,
+          "bal": 105.0,
           "seq": 12
         },
         "WAREHOUSE": {
           "todate": 8874.0,
           "buffer": 64.0,
-          "bal": 185.0,
+          "bal": 169.0,
           "seq": 13
         }
       }
@@ -17647,26 +17653,26 @@
         },
         "TOUCHING": {
           "todate": 3267.0,
-          "buffer": -5.0,
-          "bal": 0.0,
+          "buffer": -89.0,
+          "bal": -89.0,
           "seq": 10
         },
         "SIZE FOR PACK": {
           "todate": 3258.0,
           "buffer": 9.0,
-          "bal": 9.0,
+          "bal": -80.0,
           "seq": 11
         },
         "PACKING A": {
           "todate": 3258.0,
           "buffer": 0.0,
-          "bal": 9.0,
+          "bal": -80.0,
           "seq": 12
         },
         "WAREHOUSE": {
           "todate": 3124.0,
           "buffer": 134.0,
-          "bal": 143.0,
+          "bal": 54.0,
           "seq": 13
         }
       }
@@ -17745,25 +17751,25 @@
         "TOUCHING": {
           "todate": 1532.0,
           "buffer": 345.0,
-          "bal": 345.0,
+          "bal": 342.0,
           "seq": 10
         },
         "SIZE FOR PACK": {
           "todate": 600.0,
           "buffer": 932.0,
-          "bal": 1277.0,
+          "bal": 1274.0,
           "seq": 11
         },
         "PACKING A": {
           "todate": 0.0,
           "buffer": 600.0,
-          "bal": 1877.0,
+          "bal": 1874.0,
           "seq": 12
         },
         "WAREHOUSE": {
           "todate": 0.0,
           "buffer": 0.0,
-          "bal": 1877.0,
+          "bal": 1874.0,
           "seq": 13
         }
       }
@@ -17786,26 +17792,26 @@
           "seq": 0
         },
         "LEATHER PATCH": {
-          "todate": 1700.0,
-          "buffer": 2088.0,
-          "bal": 4340.0,
+          "todate": 7250.0,
+          "buffer": -3462.0,
+          "bal": -1210.0,
           "seq": 1
         },
         "SIZING (BASEMENT)": {
-          "todate": 803.0,
-          "buffer": 897.0,
-          "bal": 5237.0,
+          "todate": 2403.0,
+          "buffer": 4847.0,
+          "bal": 3637.0,
           "seq": 2
         },
         "LABEL (BASEMENT)": {
-          "todate": 642.0,
-          "buffer": 161.0,
-          "bal": 5398.0,
+          "todate": 879.0,
+          "buffer": 1524.0,
+          "bal": 5161.0,
           "seq": 3
         },
         "CROPPING": {
           "todate": 0.0,
-          "buffer": 642.0,
+          "buffer": 879.0,
           "bal": 6040.0,
           "seq": 4
         },
@@ -17944,32 +17950,32 @@
         },
         "TOUCHING": {
           "todate": 3933.0,
-          "buffer": 10.0,
-          "bal": 10.0,
+          "buffer": 4.0,
+          "bal": 4.0,
           "seq": 11
         },
         "SHADING": {
           "todate": 3915.0,
           "buffer": 18.0,
-          "bal": 28.0,
+          "bal": 22.0,
           "seq": 12
         },
         "SIZE FOR PACK": {
           "todate": 3783.0,
           "buffer": 132.0,
-          "bal": 160.0,
+          "bal": 154.0,
           "seq": 13
         },
         "PACKING A": {
-          "todate": 2533.0,
-          "buffer": 1250.0,
-          "bal": 1410.0,
+          "todate": 3639.0,
+          "buffer": 144.0,
+          "bal": 298.0,
           "seq": 14
         },
         "WAREHOUSE": {
           "todate": 2533.0,
-          "buffer": 0.0,
-          "bal": 1410.0,
+          "buffer": 1106.0,
+          "bal": 1404.0,
           "seq": 15
         }
       }
@@ -18018,37 +18024,37 @@
         "TOUCHING": {
           "todate": 52731.0,
           "buffer": 0.0,
-          "bal": 0.0,
+          "bal": -156.0,
           "seq": 5
         },
         "SHADING": {
           "todate": 52694.0,
           "buffer": 37.0,
-          "bal": 0.0,
+          "bal": -119.0,
           "seq": 6
         },
         "SWEEP PRESS": {
           "todate": 52657.0,
           "buffer": 37.0,
-          "bal": 0.0,
+          "bal": -82.0,
           "seq": 7
         },
         "SIZE FOR PACK": {
           "todate": 52694.0,
           "buffer": -37.0,
-          "bal": 0.0,
+          "bal": -119.0,
           "seq": 8
         },
         "PACKING A": {
           "todate": 52694.0,
           "buffer": 0.0,
-          "bal": 0.0,
+          "bal": -119.0,
           "seq": 9
         },
         "WAREHOUSE": {
           "todate": 52267.0,
           "buffer": 427.0,
-          "bal": 427.0,
+          "bal": 308.0,
           "seq": 10
         }
       }
@@ -18125,39 +18131,39 @@
           "seq": 9
         },
         "CHECKING": {
-          "todate": 4408.0,
-          "buffer": 70.0,
-          "bal": 76.0,
+          "todate": 4457.0,
+          "buffer": 21.0,
+          "bal": 27.0,
           "seq": 10
         },
         "TOUCHING": {
-          "todate": 3574.0,
-          "buffer": 834.0,
-          "bal": 910.0,
+          "todate": 4266.0,
+          "buffer": 191.0,
+          "bal": 208.0,
           "seq": 11
         },
         "SHADING": {
-          "todate": 3156.0,
-          "buffer": 418.0,
-          "bal": 1328.0,
+          "todate": 3986.0,
+          "buffer": 280.0,
+          "bal": 488.0,
           "seq": 12
         },
         "SIZE FOR PACK": {
-          "todate": 1800.0,
-          "buffer": 1356.0,
-          "bal": 2684.0,
+          "todate": 3000.0,
+          "buffer": 986.0,
+          "bal": 1474.0,
           "seq": 13
         },
         "PACKING A": {
           "todate": 1800.0,
-          "buffer": 0.0,
-          "bal": 2684.0,
+          "buffer": 1200.0,
+          "bal": 2674.0,
           "seq": 14
         },
         "WAREHOUSE": {
           "todate": 1715.0,
           "buffer": 85.0,
-          "bal": 2769.0,
+          "bal": 2759.0,
           "seq": 15
         }
       }
@@ -18325,45 +18331,45 @@
           "seq": 7
         },
         "MEASUREMENT @ PRESS": {
-          "todate": 1970.0,
-          "buffer": 0.0,
-          "bal": -0.38,
+          "todate": 2010.0,
+          "buffer": -40.0,
+          "bal": -40.38,
           "seq": 8
         },
         "CHECKING": {
-          "todate": 1803.0,
-          "buffer": 167.0,
-          "bal": 166.62,
+          "todate": 1888.0,
+          "buffer": 122.0,
+          "bal": 81.62,
           "seq": 9
         },
         "TOUCHING": {
-          "todate": 1764.0,
-          "buffer": 38.0,
-          "bal": 204.62,
+          "todate": 1856.0,
+          "buffer": 19.0,
+          "bal": 100.62,
           "seq": 10
         },
         "SHADING": {
-          "todate": 1653.0,
-          "buffer": 111.0,
-          "bal": 315.62,
+          "todate": 1759.0,
+          "buffer": 97.0,
+          "bal": 197.62,
           "seq": 11
         },
         "SIZE FOR PACK": {
           "todate": 1200.0,
-          "buffer": 453.0,
-          "bal": 768.62,
+          "buffer": 559.0,
+          "bal": 756.62,
           "seq": 12
         },
         "PACKING A": {
-          "todate": 804.0,
-          "buffer": 396.0,
-          "bal": 1164.62,
+          "todate": 1170.0,
+          "buffer": 30.0,
+          "bal": 786.62,
           "seq": 13
         },
         "WAREHOUSE": {
           "todate": 804.0,
-          "buffer": 0.0,
-          "bal": 1164.62,
+          "buffer": 366.0,
+          "bal": 1152.62,
           "seq": 14
         }
       }
@@ -18428,44 +18434,44 @@
           "seq": 7
         },
         "PRESS_BULK": {
-          "todate": 8355.0,
-          "buffer": 827.0,
-          "bal": 827.0,
+          "todate": 8555.0,
+          "buffer": 627.0,
+          "bal": 627.0,
           "seq": 8
         },
         "TOPER": {
-          "todate": 8034.0,
-          "buffer": 321.0,
-          "bal": 1148.0,
+          "todate": 8805.0,
+          "buffer": -250.0,
+          "bal": 377.0,
           "seq": 9
         },
         "MEASUREMENT @ PRESS": {
-          "todate": 3270.0,
-          "buffer": 4764.0,
-          "bal": 5912.0,
+          "todate": 7825.0,
+          "buffer": 980.0,
+          "bal": 1357.0,
           "seq": 10
         },
         "CHECKING": {
-          "todate": 1137.0,
-          "buffer": 2133.0,
-          "bal": 8045.0,
+          "todate": 5337.0,
+          "buffer": 2488.0,
+          "bal": 3845.0,
           "seq": 11
         },
         "TOUCHING": {
-          "todate": 1022.0,
-          "buffer": 115.0,
-          "bal": 8160.0,
+          "todate": 5790.0,
+          "buffer": -453.0,
+          "bal": 3392.0,
           "seq": 12
         },
         "SHADING": {
-          "todate": 985.0,
-          "buffer": 37.0,
-          "bal": 8197.0,
+          "todate": 5522.0,
+          "buffer": 268.0,
+          "bal": 3660.0,
           "seq": 13
         },
         "SIZE FOR PACK": {
           "todate": 0.0,
-          "buffer": 985.0,
+          "buffer": 5522.0,
           "bal": 9182.0,
           "seq": 14
         },
@@ -18549,20 +18555,20 @@
           "seq": 8
         },
         "PRESS_BULK": {
-          "todate": 0.0,
-          "buffer": 2200.0,
-          "bal": 4662.0,
+          "todate": 2146.0,
+          "buffer": 54.0,
+          "bal": 2516.0,
           "seq": 9
         },
         "HEM CUT": {
-          "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 4662.0,
+          "todate": 300.0,
+          "buffer": 1846.0,
+          "bal": 4362.0,
           "seq": 10
         },
         "CHECKING": {
           "todate": 0.0,
-          "buffer": 0.0,
+          "buffer": 2146.0,
           "bal": 4662.0,
           "seq": 11
         },
@@ -18792,38 +18798,38 @@
         },
         "TOUCHING": {
           "todate": 2084.0,
-          "buffer": 30.0,
-          "bal": 29.76,
+          "buffer": 44.0,
+          "bal": 43.76,
           "seq": 10
         },
         "SHADING": {
           "todate": 2108.0,
           "buffer": -24.0,
-          "bal": 5.76,
+          "bal": 19.76,
           "seq": 11
         },
         "PRESS": {
           "todate": 2080.0,
           "buffer": 28.0,
-          "bal": 49.76,
+          "bal": 47.76,
           "seq": 12
         },
         "SIZE FOR PACK": {
           "todate": 2100.0,
           "buffer": -20.0,
-          "bal": 13.76,
+          "bal": 27.76,
           "seq": 13
         },
         "PACKING A": {
           "todate": 2085.0,
           "buffer": 15.0,
-          "bal": 28.76,
+          "bal": 42.76,
           "seq": 14
         },
         "WAREHOUSE": {
           "todate": 1548.0,
           "buffer": 537.0,
-          "bal": 565.76,
+          "bal": 579.76,
           "seq": 15
         }
       }
@@ -18834,7 +18840,7 @@
       "shade": "DARK",
       "line_person": "IBRAHIM",
       "line": "A",
-      "first_exf": "17-Dec-26",
+      "first_exf": "-",
       "max": 1530.0,
       "customer": "RED",
       "color": "SUNDOWN BLUE",
@@ -18894,45 +18900,45 @@
           "seq": 8
         },
         "MEASUREMENT @ PRESS": {
-          "todate": 1258.0,
-          "buffer": 272.0,
-          "bal": 272.0,
+          "todate": 1385.0,
+          "buffer": 145.0,
+          "bal": 145.0,
           "seq": 9
         },
         "CHECKING": {
-          "todate": 1258.0,
-          "buffer": 0.0,
-          "bal": 272.0,
+          "todate": 1383.0,
+          "buffer": 2.0,
+          "bal": 147.0,
           "seq": 10
         },
         "TOUCHING": {
           "todate": 1258.0,
-          "buffer": 0.0,
-          "bal": 272.0,
+          "buffer": 125.0,
+          "bal": 269.0,
           "seq": 11
         },
         "SHADING": {
-          "todate": 1246.0,
-          "buffer": 12.0,
-          "bal": 284.0,
+          "todate": 1284.0,
+          "buffer": -26.0,
+          "bal": 243.0,
           "seq": 12
         },
         "SIZE FOR PACK": {
           "todate": 700.0,
-          "buffer": 546.0,
-          "bal": 830.0,
+          "buffer": 584.0,
+          "bal": 827.0,
           "seq": 13
         },
         "PACKING A": {
           "todate": 672.0,
           "buffer": 28.0,
-          "bal": 858.0,
+          "bal": 855.0,
           "seq": 14
         },
         "WAREHOUSE": {
           "todate": 672.0,
           "buffer": 0.0,
-          "bal": 858.0,
+          "bal": 855.0,
           "seq": 15
         }
       }
@@ -19015,26 +19021,26 @@
           "seq": 10
         },
         "CHECKING": {
-          "todate": 2550.0,
-          "buffer": 461.0,
-          "bal": 461.0,
+          "todate": 2855.0,
+          "buffer": 156.0,
+          "bal": 156.0,
           "seq": 11
         },
         "TOUCHING": {
-          "todate": 0.0,
-          "buffer": 2550.0,
-          "bal": 3011.0,
+          "todate": 2041.0,
+          "buffer": 814.0,
+          "bal": 970.0,
           "seq": 12
         },
         "SHADING": {
-          "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 3011.0,
+          "todate": 1714.0,
+          "buffer": 327.0,
+          "bal": 1297.0,
           "seq": 13
         },
         "SIZE FOR PACK": {
           "todate": 0.0,
-          "buffer": 0.0,
+          "buffer": 1714.0,
           "bal": 3011.0,
           "seq": 14
         },
@@ -19058,7 +19064,7 @@
       "shade": "DARK",
       "line_person": "ASIF",
       "line": "B",
-      "first_exf": "07-Dec-26",
+      "first_exf": "-",
       "max": 3116.1,
       "customer": "GOLD",
       "color": "SUPERNOVA LSS",
@@ -19126,31 +19132,31 @@
         "TOUCHING": {
           "todate": 3107.0,
           "buffer": 9.0,
-          "bal": 0.1,
+          "bal": -2.9,
           "seq": 10
         },
         "SHADING": {
           "todate": 3107.0,
           "buffer": 0.0,
-          "bal": 0.1,
+          "bal": -2.9,
           "seq": 11
         },
         "SIZE FOR PACK": {
           "todate": 3107.0,
           "buffer": 0.0,
-          "bal": 0.1,
+          "bal": -2.9,
           "seq": 12
         },
         "PACKING A": {
           "todate": 3107.0,
           "buffer": 0.0,
-          "bal": 0.1,
+          "bal": -2.9,
           "seq": 13
         },
         "WAREHOUSE": {
           "todate": 2948.0,
           "buffer": 159.0,
-          "bal": 159.1,
+          "bal": 156.1,
           "seq": 14
         }
       }
@@ -19179,38 +19185,38 @@
           "seq": 1
         },
         "LABEL (MUBASHIR)": {
-          "todate": 3700.0,
-          "buffer": 176.0,
-          "bal": 176.0,
+          "todate": 3870.0,
+          "buffer": 6.0,
+          "bal": 6.0,
           "seq": 2
         },
         "CROPPING": {
           "todate": 3594.0,
-          "buffer": 106.0,
+          "buffer": 276.0,
           "bal": 282.0,
           "seq": 3
         },
         "RIVET": {
-          "todate": 1352.0,
-          "buffer": 2242.0,
-          "bal": 2524.0,
+          "todate": 2058.0,
+          "buffer": 1536.0,
+          "bal": 1818.0,
           "seq": 4
         },
         "ZIP BUTTON": {
-          "todate": 400.0,
-          "buffer": 952.0,
-          "bal": 3476.0,
+          "todate": 1622.0,
+          "buffer": 436.0,
+          "bal": 2254.0,
           "seq": 5
         },
         "PRESS_BULK": {
-          "todate": 0.0,
-          "buffer": 400.0,
-          "bal": 3876.0,
+          "todate": 820.0,
+          "buffer": 802.0,
+          "bal": 3056.0,
           "seq": 6
         },
         "CHECKING": {
           "todate": 0.0,
-          "buffer": 0.0,
+          "buffer": 820.0,
           "bal": 3876.0,
           "seq": 7
         },
@@ -19288,75 +19294,75 @@
           "seq": 3
         },
         "LABEL (2ND FLOOR)": {
-          "todate": 43602.0,
-          "buffer": 0.0,
-          "bal": 0.0,
+          "todate": 44026.0,
+          "buffer": -424.0,
+          "bal": -424.0,
           "seq": 4
         },
         "CROPPING": {
-          "todate": 43602.0,
-          "buffer": 0.0,
-          "bal": 0.0,
+          "todate": 44062.0,
+          "buffer": -36.0,
+          "bal": -460.0,
           "seq": 5
         },
         "RIVET": {
-          "todate": 43370.0,
-          "buffer": 232.0,
-          "bal": 232.0,
+          "todate": 43602.0,
+          "buffer": 460.0,
+          "bal": 0.0,
           "seq": 6
         },
         "ZIP BUTTON": {
-          "todate": 43108.0,
-          "buffer": 262.0,
-          "bal": 494.0,
+          "todate": 43859.0,
+          "buffer": -257.0,
+          "bal": -257.0,
           "seq": 7
         },
         "PRESS_BULK": {
-          "todate": 38228.0,
-          "buffer": 4880.0,
-          "bal": 5374.0,
+          "todate": 42458.0,
+          "buffer": 1401.0,
+          "bal": 1144.0,
           "seq": 8
         },
         "MEASUREMENT @ PRESS": {
-          "todate": 34600.0,
-          "buffer": 3628.0,
-          "bal": 9002.0,
+          "todate": 38906.0,
+          "buffer": 3552.0,
+          "bal": 4696.0,
           "seq": 9
         },
         "CHECKING": {
-          "todate": 29153.0,
-          "buffer": 5447.0,
-          "bal": 14449.0,
+          "todate": 33468.0,
+          "buffer": 5438.0,
+          "bal": 10134.0,
           "seq": 10
         },
         "TOUCHING": {
-          "todate": 26322.0,
-          "buffer": 2831.0,
-          "bal": 17280.0,
+          "todate": 29238.0,
+          "buffer": 4230.0,
+          "bal": 14359.0,
           "seq": 11
         },
         "SHADING": {
-          "todate": 22365.0,
-          "buffer": 3957.0,
-          "bal": 21237.0,
+          "todate": 27142.0,
+          "buffer": 2096.0,
+          "bal": 16455.0,
           "seq": 12
         },
         "SIZE FOR PACK": {
-          "todate": 19500.0,
-          "buffer": 2865.0,
-          "bal": 24102.0,
+          "todate": 25650.0,
+          "buffer": 1492.0,
+          "bal": 17947.0,
           "seq": 13
         },
         "PACKING A": {
-          "todate": 18791.0,
-          "buffer": 709.0,
-          "bal": 24811.0,
+          "todate": 21005.0,
+          "buffer": 4645.0,
+          "bal": 22592.0,
           "seq": 14
         },
         "WAREHOUSE": {
           "todate": 17884.0,
-          "buffer": 907.0,
-          "bal": 25718.0,
+          "buffer": 3121.0,
+          "bal": 25713.0,
           "seq": 15
         }
       }
@@ -19379,44 +19385,44 @@
           "seq": 0
         },
         "SHADING WASHING": {
-          "todate": 652.0,
-          "buffer": 172.0,
-          "bal": 172.0,
+          "todate": 1124.0,
+          "buffer": -300.0,
+          "bal": -300.0,
           "seq": 1
         },
         "LEATHER PATCH": {
-          "todate": 650.0,
-          "buffer": 2.0,
-          "bal": 174.0,
+          "todate": 824.0,
+          "buffer": 300.0,
+          "bal": 0.0,
           "seq": 2
         },
         "SIZING (2ND FLOOR)": {
-          "todate": 549.0,
-          "buffer": 101.0,
-          "bal": 275.0,
+          "todate": 820.0,
+          "buffer": 4.0,
+          "bal": 4.0,
           "seq": 3
         },
         "LABEL (2ND FLOOR)": {
           "todate": 549.0,
-          "buffer": 0.0,
+          "buffer": 271.0,
           "bal": 275.0,
           "seq": 4
         },
         "CROPPING": {
-          "todate": 400.0,
-          "buffer": 149.0,
-          "bal": 424.0,
+          "todate": 740.0,
+          "buffer": -191.0,
+          "bal": 84.0,
           "seq": 5
         },
         "RIVET": {
-          "todate": 324.0,
+          "todate": 664.0,
           "buffer": 76.0,
-          "bal": 500.0,
+          "bal": 160.0,
           "seq": 6
         },
         "ZIP BUTTON": {
           "todate": 320.0,
-          "buffer": 4.0,
+          "buffer": 344.0,
           "bal": 504.0,
           "seq": 7
         },
@@ -19653,31 +19659,31 @@
         "TOUCHING": {
           "todate": 3504.0,
           "buffer": 0.0,
-          "bal": 0.0,
+          "bal": -6.0,
           "seq": 11
         },
         "SHADING": {
           "todate": 3504.0,
           "buffer": 0.0,
-          "bal": 0.0,
+          "bal": -6.0,
           "seq": 12
         },
         "SIZE FOR PACK": {
           "todate": 3504.0,
           "buffer": 0.0,
-          "bal": 0.0,
+          "bal": -6.0,
           "seq": 13
         },
         "PACKING A": {
           "todate": 3504.0,
           "buffer": 0.0,
-          "bal": 0.0,
+          "bal": -6.0,
           "seq": 14
         },
         "WAREHOUSE": {
           "todate": 3075.0,
           "buffer": 429.0,
-          "bal": 429.0,
+          "bal": 423.0,
           "seq": 15
         }
       }
@@ -19700,20 +19706,20 @@
           "seq": 0
         },
         "SHADING WASHING": {
-          "todate": 932.0,
-          "buffer": 719.0,
-          "bal": 1556.8,
+          "todate": 1631.0,
+          "buffer": 20.0,
+          "bal": 857.8,
           "seq": 1
         },
         "LEATHER PATCH": {
-          "todate": 0.0,
-          "buffer": 932.0,
-          "bal": 2488.8,
+          "todate": 1200.0,
+          "buffer": 431.0,
+          "bal": 1288.8,
           "seq": 2
         },
         "LABEL (2ND FLOOR)": {
           "todate": 0.0,
-          "buffer": 0.0,
+          "buffer": 1200.0,
           "bal": 2488.8,
           "seq": 3
         },
@@ -19827,20 +19833,20 @@
           "seq": 4
         },
         "BACK PKT LABEL MUBASHIR": {
-          "todate": 36000.0,
-          "buffer": 14.0,
-          "bal": 14.0,
+          "todate": 36014.0,
+          "buffer": 0.0,
+          "bal": 0.0,
           "seq": 5
         },
         "DOUBLE Cuff U-5": {
-          "todate": 36000.0,
+          "todate": 36014.0,
           "buffer": 0.0,
-          "bal": 14.0,
+          "bal": 0.0,
           "seq": 6
         },
         "CROPPING": {
           "todate": 36014.0,
-          "buffer": -14.0,
+          "buffer": 0.0,
           "bal": 0.0,
           "seq": 7
         },
@@ -19869,45 +19875,45 @@
           "seq": 11
         },
         "CHECKING": {
-          "todate": 33248.0,
-          "buffer": 2366.0,
-          "bal": 2766.0,
+          "todate": 35248.0,
+          "buffer": 366.0,
+          "bal": 766.0,
           "seq": 12
         },
         "TOUCHING": {
-          "todate": 28667.0,
-          "buffer": 4581.0,
-          "bal": 7347.0,
+          "todate": 32239.0,
+          "buffer": 3009.0,
+          "bal": 3774.0,
           "seq": 13
         },
         "SHADING": {
-          "todate": 27219.0,
-          "buffer": 1448.0,
-          "bal": 8795.0,
+          "todate": 30370.0,
+          "buffer": 1869.0,
+          "bal": 5643.0,
           "seq": 14
         },
         "SIDE SEAM PRESS": {
           "todate": 27206.0,
-          "buffer": 13.0,
-          "bal": 8808.0,
+          "buffer": 3164.0,
+          "bal": 8807.0,
           "seq": 15
         },
         "SIZE FOR PACK": {
-          "todate": 26556.0,
-          "buffer": 650.0,
-          "bal": 9458.0,
+          "todate": 30600.0,
+          "buffer": -3394.0,
+          "bal": 5413.0,
           "seq": 16
         },
         "PACKING A": {
-          "todate": 26556.0,
-          "buffer": 0.0,
-          "bal": 9458.0,
+          "todate": 28695.0,
+          "buffer": 1905.0,
+          "bal": 7318.0,
           "seq": 17
         },
         "WAREHOUSE": {
           "todate": 26416.0,
-          "buffer": 140.0,
-          "bal": 9598.0,
+          "buffer": 2279.0,
+          "bal": 9597.0,
           "seq": 18
         }
       }
@@ -19985,32 +19991,32 @@
         },
         "TOUCHING": {
           "todate": 4146.0,
-          "buffer": 58.0,
-          "bal": 58.0,
+          "buffer": 46.0,
+          "bal": 46.0,
           "seq": 10
         },
         "SHADING": {
           "todate": 4152.0,
           "buffer": -6.0,
-          "bal": 52.0,
+          "bal": 40.0,
           "seq": 11
         },
         "SIZE FOR PACK": {
           "todate": 4204.0,
           "buffer": -52.0,
-          "bal": 0.0,
+          "bal": -12.0,
           "seq": 12
         },
         "PACKING A": {
           "todate": 4204.0,
           "buffer": 0.0,
-          "bal": 0.0,
+          "bal": -12.0,
           "seq": 13
         },
         "WAREHOUSE": {
           "todate": 3493.0,
           "buffer": 711.0,
-          "bal": 711.0,
+          "bal": 699.0,
           "seq": 14
         }
       }
@@ -20063,14 +20069,14 @@
           "seq": 5
         },
         "RIVET": {
-          "todate": 11089.0,
-          "buffer": 0.0,
-          "bal": 0.0,
+          "todate": 11919.0,
+          "buffer": -830.0,
+          "bal": -830.0,
           "seq": 6
         },
         "ZIP BUTTON": {
           "todate": 11089.0,
-          "buffer": 0.0,
+          "buffer": 830.0,
           "bal": 0.0,
           "seq": 7
         },
@@ -20088,154 +20094,45 @@
         },
         "TOUCHING": {
           "todate": 11067.0,
-          "buffer": 6.0,
-          "bal": 6.0,
+          "buffer": -27.0,
+          "bal": -27.0,
           "seq": 10
         },
         "SHADING": {
           "todate": 11073.0,
           "buffer": -6.0,
-          "bal": 0.0,
+          "bal": -33.0,
           "seq": 11
         },
         "HALF PANNEL PRESS": {
           "todate": 11073.0,
           "buffer": 0.0,
-          "bal": 0.0,
+          "bal": -33.0,
           "seq": 12
         },
         "SIZE FOR PACK": {
           "todate": 11068.0,
           "buffer": 5.0,
-          "bal": 5.0,
+          "bal": -28.0,
           "seq": 13
         },
         "PACKING A": {
           "todate": 11073.0,
           "buffer": -5.0,
-          "bal": 0.0,
+          "bal": -33.0,
           "seq": 14
         },
         "WAREHOUSE": {
           "todate": 10898.0,
           "buffer": 175.0,
-          "bal": 175.0,
-          "seq": 15
-        }
-      }
-    },
-    "M07922": {
-      "main_job": "M07922",
-      "pc9": "19631-0302",
-      "shade": "LIGHT",
-      "line_person": "",
-      "line": "",
-      "first_exf": "31-Dec-26",
-      "max": 7013.0,
-      "customer": "LEVIS",
-      "color": "UP AND AWAY",
-      "operations": {
-        "WASHING": {
-          "todate": 3091.0,
-          "buffer": 3924.0,
-          "bal": 3922.0,
-          "seq": 0
-        },
-        "SHADING WASHING": {
-          "todate": 279.0,
-          "buffer": 2812.0,
-          "bal": 6734.0,
-          "seq": 1
-        },
-        "LEATHER PATCH": {
-          "todate": 0.0,
-          "buffer": 279.0,
-          "bal": 7013.0,
-          "seq": 2
-        },
-        "SIZING (2ND FLOOR)": {
-          "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 7013.0,
-          "seq": 3
-        },
-        "LABEL (2ND FLOOR)": {
-          "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 7013.0,
-          "seq": 4
-        },
-        "CROPPING": {
-          "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 7013.0,
-          "seq": 5
-        },
-        "RIVET": {
-          "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 7013.0,
-          "seq": 6
-        },
-        "ZIP BUTTON": {
-          "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 7013.0,
-          "seq": 7
-        },
-        "PRESS_BULK": {
-          "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 7013.0,
-          "seq": 8
-        },
-        "CHECKING": {
-          "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 7013.0,
-          "seq": 9
-        },
-        "MEASUREMENT @ PRESS": {
-          "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 7013.0,
-          "seq": 10
-        },
-        "TOUCHING": {
-          "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 7013.0,
-          "seq": 11
-        },
-        "SHADING": {
-          "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 7013.0,
-          "seq": 12
-        },
-        "SIZE FOR PACK": {
-          "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 7013.0,
-          "seq": 13
-        },
-        "PACKING A": {
-          "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 7013.0,
-          "seq": 14
-        },
-        "WAREHOUSE": {
-          "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 7013.0,
+          "bal": 142.0,
           "seq": 15
         }
       }
     },
     "M07912": {
       "main_job": "M07912",
-      "pc9": "00CV9-0010",
+      "pc9": "19626-0557",
       "shade": "LIGHT",
       "line_person": "IBRAHIM",
       "line": "A",
@@ -20257,14 +20154,14 @@
           "seq": 1
         },
         "LEATHER PATCH": {
-          "todate": 1171.0,
-          "buffer": 312.0,
-          "bal": 1275.0,
+          "todate": 2051.0,
+          "buffer": -568.0,
+          "bal": 395.0,
           "seq": 2
         },
         "SIZING (2ND FLOOR)": {
           "todate": 1171.0,
-          "buffer": 0.0,
+          "buffer": 880.0,
           "bal": 1275.0,
           "seq": 3
         },
@@ -20275,14 +20172,14 @@
           "seq": 4
         },
         "CROPPING": {
-          "todate": 0.0,
-          "buffer": 524.0,
-          "bal": 2446.0,
+          "todate": 1060.0,
+          "buffer": -536.0,
+          "bal": 1386.0,
           "seq": 5
         },
         "RIVET": {
           "todate": 0.0,
-          "buffer": 0.0,
+          "buffer": 1060.0,
           "bal": 2446.0,
           "seq": 6
         },
@@ -20312,32 +20209,141 @@
         },
         "TOUCHING": {
           "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 2446.0,
+          "buffer": -4.0,
+          "bal": 2442.0,
           "seq": 11
         },
         "SHADING": {
           "todate": 0.0,
           "buffer": 0.0,
-          "bal": 2446.0,
+          "bal": 2442.0,
           "seq": 12
         },
         "SIZE FOR PACK": {
           "todate": 0.0,
           "buffer": 0.0,
-          "bal": 2446.0,
+          "bal": 2442.0,
           "seq": 13
         },
         "PACKING A": {
           "todate": 0.0,
           "buffer": 0.0,
-          "bal": 2446.0,
+          "bal": 2442.0,
           "seq": 14
         },
         "WAREHOUSE": {
           "todate": 0.0,
           "buffer": 0.0,
-          "bal": 2446.0,
+          "bal": 2442.0,
+          "seq": 15
+        }
+      }
+    },
+    "M07922": {
+      "main_job": "M07922",
+      "pc9": "19631-0302",
+      "shade": "LIGHT",
+      "line_person": "ASIF",
+      "line": "B",
+      "first_exf": "31-Dec-26",
+      "max": 7013.0,
+      "customer": "LEVIS",
+      "color": "UP AND AWAY",
+      "operations": {
+        "WASHING": {
+          "todate": 3091.0,
+          "buffer": 3924.0,
+          "bal": 3922.0,
+          "seq": 0
+        },
+        "SHADING WASHING": {
+          "todate": 3838.0,
+          "buffer": -747.0,
+          "bal": 3175.0,
+          "seq": 1
+        },
+        "LEATHER PATCH": {
+          "todate": 2900.0,
+          "buffer": 938.0,
+          "bal": 4113.0,
+          "seq": 2
+        },
+        "SIZING (2ND FLOOR)": {
+          "todate": 0.0,
+          "buffer": 2900.0,
+          "bal": 7013.0,
+          "seq": 3
+        },
+        "LABEL (2ND FLOOR)": {
+          "todate": 0.0,
+          "buffer": 0.0,
+          "bal": 7013.0,
+          "seq": 4
+        },
+        "CROPPING": {
+          "todate": 0.0,
+          "buffer": 0.0,
+          "bal": 7013.0,
+          "seq": 5
+        },
+        "RIVET": {
+          "todate": 0.0,
+          "buffer": 0.0,
+          "bal": 7013.0,
+          "seq": 6
+        },
+        "ZIP BUTTON": {
+          "todate": 0.0,
+          "buffer": 0.0,
+          "bal": 7013.0,
+          "seq": 7
+        },
+        "PRESS_BULK": {
+          "todate": 0.0,
+          "buffer": 0.0,
+          "bal": 7013.0,
+          "seq": 8
+        },
+        "CHECKING": {
+          "todate": 0.0,
+          "buffer": 0.0,
+          "bal": 7013.0,
+          "seq": 9
+        },
+        "MEASUREMENT @ PRESS": {
+          "todate": 0.0,
+          "buffer": 0.0,
+          "bal": 7013.0,
+          "seq": 10
+        },
+        "TOUCHING": {
+          "todate": 0.0,
+          "buffer": 0.0,
+          "bal": 7013.0,
+          "seq": 11
+        },
+        "SHADING": {
+          "todate": 0.0,
+          "buffer": 0.0,
+          "bal": 7013.0,
+          "seq": 12
+        },
+        "SIZE FOR PACK": {
+          "todate": 0.0,
+          "buffer": 0.0,
+          "bal": 7013.0,
+          "seq": 13
+        },
+        "PACKING A": {
+          "todate": 0.0,
+          "buffer": 0.0,
+          "bal": 7013.0,
+          "seq": 14
+        },
+        "WAREHOUSE": {
+          "todate": 0.0,
+          "buffer": 0.0,
+          "bal": 7013.0,
           "seq": 15
         }
       }
@@ -20422,31 +20428,31 @@
         "TOUCHING": {
           "todate": 3736.0,
           "buffer": 208.0,
-          "bal": 401.0,
+          "bal": 388.0,
           "seq": 11
         },
         "SHADING": {
           "todate": 3363.0,
           "buffer": 373.0,
-          "bal": 774.0,
+          "bal": 761.0,
           "seq": 12
         },
         "SIZE FOR PACK": {
           "todate": 3200.0,
           "buffer": 163.0,
-          "bal": 937.0,
+          "bal": 924.0,
           "seq": 13
         },
         "PACKING A": {
           "todate": 2834.0,
           "buffer": 366.0,
-          "bal": 1303.0,
+          "bal": 1290.0,
           "seq": 14
         },
         "WAREHOUSE": {
           "todate": 2834.0,
           "buffer": 0.0,
-          "bal": 1303.0,
+          "bal": 1290.0,
           "seq": 15
         }
       }
@@ -20627,32 +20633,32 @@
         },
         "TOUCHING": {
           "todate": 204.0,
-          "buffer": 0.0,
-          "bal": 0.0,
+          "buffer": -15.0,
+          "bal": -15.0,
           "seq": 10
         },
         "SHADING": {
           "todate": 204.0,
           "buffer": 0.0,
-          "bal": 0.0,
+          "bal": -15.0,
           "seq": 11
         },
         "SIZE FOR PACK": {
           "todate": 204.0,
           "buffer": 0.0,
-          "bal": 0.0,
+          "bal": -15.0,
           "seq": 12
         },
         "PACKING A": {
           "todate": 198.0,
           "buffer": 6.0,
-          "bal": 6.0,
+          "bal": -9.0,
           "seq": 13
         },
         "WAREHOUSE": {
           "todate": 100.0,
           "buffer": 98.0,
-          "bal": 104.0,
+          "bal": 89.0,
           "seq": 14
         }
       }
@@ -20736,32 +20742,32 @@
         },
         "TOUCHING": {
           "todate": 1422.0,
-          "buffer": 0.0,
-          "bal": 0.0,
+          "buffer": -18.0,
+          "bal": -18.0,
           "seq": 11
         },
         "SHADING": {
-          "todate": 1329.0,
-          "buffer": 93.0,
-          "bal": 93.0,
+          "todate": 1333.0,
+          "buffer": 89.0,
+          "bal": 71.0,
           "seq": 12
         },
         "SIZE FOR PACK": {
-          "todate": 800.0,
-          "buffer": 529.0,
-          "bal": 622.0,
+          "todate": 1300.0,
+          "buffer": 33.0,
+          "bal": 104.0,
           "seq": 13
         },
         "PACKING A": {
-          "todate": 681.0,
-          "buffer": 119.0,
-          "bal": 741.0,
+          "todate": 781.0,
+          "buffer": 519.0,
+          "bal": 623.0,
           "seq": 14
         },
         "WAREHOUSE": {
           "todate": 681.0,
-          "buffer": 0.0,
-          "bal": 741.0,
+          "buffer": 100.0,
+          "bal": 723.0,
           "seq": 15
         }
       }
@@ -20846,31 +20852,31 @@
         "TOUCHING": {
           "todate": 2168.0,
           "buffer": 0.0,
-          "bal": 0.0,
+          "bal": -4.0,
           "seq": 11
         },
         "SHADING": {
           "todate": 1969.0,
           "buffer": 199.0,
-          "bal": 199.0,
+          "bal": 195.0,
           "seq": 12
         },
         "SIZE FOR PACK": {
           "todate": 1508.0,
           "buffer": 461.0,
-          "bal": 660.0,
+          "bal": 656.0,
           "seq": 13
         },
         "PACKING A": {
           "todate": 1508.0,
           "buffer": 0.0,
-          "bal": 660.0,
+          "bal": 656.0,
           "seq": 14
         },
         "WAREHOUSE": {
           "todate": 1302.0,
           "buffer": 206.0,
-          "bal": 866.0,
+          "bal": 862.0,
           "seq": 15
         }
       }
@@ -20893,20 +20899,20 @@
           "seq": 0
         },
         "SHADING WASHING": {
-          "todate": 1392.0,
-          "buffer": 278.0,
-          "bal": 595.0,
+          "todate": 1670.0,
+          "buffer": 0.0,
+          "bal": 317.0,
           "seq": 1
         },
         "LEATHER PATCH": {
-          "todate": 1360.0,
-          "buffer": 32.0,
-          "bal": 627.0,
+          "todate": 1610.0,
+          "buffer": 60.0,
+          "bal": 377.0,
           "seq": 2
         },
         "SIZING (2ND FLOOR)": {
           "todate": 1358.0,
-          "buffer": 2.0,
+          "buffer": 252.0,
           "bal": 629.0,
           "seq": 3
         },
@@ -20917,20 +20923,20 @@
           "seq": 4
         },
         "CROPPING": {
-          "todate": 0.0,
-          "buffer": 459.0,
-          "bal": 1987.0,
+          "todate": 780.0,
+          "buffer": -321.0,
+          "bal": 1207.0,
           "seq": 5
         },
         "RIVET": {
           "todate": 0.0,
-          "buffer": 0.0,
+          "buffer": 780.0,
           "bal": 1987.0,
           "seq": 6
         },
         "ZIP BUTTON": {
           "todate": 0.0,
-          "buffer": 0.0,
+          "buffer": 780.0,
           "bal": 1987.0,
           "seq": 7
         },
@@ -21044,45 +21050,45 @@
           "seq": 7
         },
         "PRESS_BULK": {
-          "todate": 5285.0,
-          "buffer": 347.0,
-          "bal": 347.0,
+          "todate": 5500.0,
+          "buffer": 132.0,
+          "bal": 132.0,
           "seq": 8
         },
         "CHECKING": {
-          "todate": 4029.0,
-          "buffer": 1256.0,
-          "bal": 1603.0,
+          "todate": 4699.0,
+          "buffer": 801.0,
+          "bal": 933.0,
           "seq": 9
         },
         "TOUCHING": {
-          "todate": 3421.0,
-          "buffer": 608.0,
-          "bal": 2211.0,
+          "todate": 4234.0,
+          "buffer": 465.0,
+          "bal": 1390.0,
           "seq": 10
         },
         "SHADING": {
-          "todate": 3419.0,
-          "buffer": 2.0,
-          "bal": 2213.0,
+          "todate": 4069.0,
+          "buffer": 165.0,
+          "bal": 1555.0,
           "seq": 11
         },
         "SIZE FOR PACK": {
-          "todate": 2920.0,
-          "buffer": 499.0,
-          "bal": 2712.0,
+          "todate": 3140.0,
+          "buffer": 929.0,
+          "bal": 2484.0,
           "seq": 12
         },
         "PACKING A": {
-          "todate": 2040.0,
-          "buffer": 880.0,
-          "bal": 3592.0,
+          "todate": 3140.0,
+          "buffer": 0.0,
+          "bal": 2484.0,
           "seq": 13
         },
         "WAREHOUSE": {
           "todate": 2004.0,
-          "buffer": 36.0,
-          "bal": 3628.0,
+          "buffer": 1136.0,
+          "bal": 3620.0,
           "seq": 14
         }
       }
@@ -21135,26 +21141,26 @@
           "seq": 5
         },
         "RIVET": {
-          "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 408.0,
+          "todate": 400.0,
+          "buffer": -400.0,
+          "bal": 8.0,
           "seq": 6
         },
         "ZIP BUTTON": {
-          "todate": 0.0,
-          "buffer": 0.0,
-          "bal": 408.0,
+          "todate": 408.0,
+          "buffer": -8.0,
+          "bal": 0.0,
           "seq": 7
         },
         "PRESS_BULK": {
-          "todate": 0.0,
+          "todate": 408.0,
           "buffer": 0.0,
-          "bal": 408.0,
+          "bal": 0.0,
           "seq": 8
         },
         "CHECKING": {
           "todate": 0.0,
-          "buffer": 0.0,
+          "buffer": 408.0,
           "bal": 408.0,
           "seq": 9
         },
@@ -21286,39 +21292,39 @@
           "seq": 12
         },
         "CHECKING": {
-          "todate": 2406.0,
-          "buffer": 154.0,
-          "bal": 195.0,
+          "todate": 2523.0,
+          "buffer": 37.0,
+          "bal": 78.0,
           "seq": 13
         },
         "TOUCHING": {
-          "todate": 2398.0,
-          "buffer": 8.0,
-          "bal": 203.0,
+          "todate": 2516.0,
+          "buffer": 2.0,
+          "bal": 80.0,
           "seq": 14
         },
         "SHADING": {
           "todate": 1985.0,
-          "buffer": 413.0,
-          "bal": 616.0,
+          "buffer": 531.0,
+          "bal": 611.0,
           "seq": 15
         },
         "SIZE FOR PACK": {
           "todate": 1985.0,
           "buffer": 0.0,
-          "bal": 616.0,
+          "bal": 611.0,
           "seq": 16
         },
         "PACKING A": {
-          "todate": 1348.0,
-          "buffer": 637.0,
-          "bal": 1253.0,
+          "todate": 1768.0,
+          "buffer": 217.0,
+          "bal": 828.0,
           "seq": 17
         },
         "WAREHOUSE": {
           "todate": 1540.0,
-          "buffer": -192.0,
-          "bal": 1061.0,
+          "buffer": 228.0,
+          "bal": 1056.0,
           "seq": 18
         }
       }
