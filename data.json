@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 02:16:23",
+  "updated_at": "2026-12-11 03:16:23",
   "total_jobs": 249,
   "operations_list": [
     "4 HOLE",
@@ -27874,7 +27874,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "DAMCO_ 20ft",
-        "job_status": "READY FOR PICKUP",
+        "job_status": "TRANSMITTED",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "Audit Done"
@@ -29145,9 +29145,9 @@
         "pack": 8257.0,
         "short": 143.0,
         "pl_lock": "DRAFT",
-        "person": "Khalil PL",
+        "person": "OK",
         "mode": "SEA_40HC HEN",
-        "job_status": "AUDIT_CLEAR",
+        "job_status": "FINAL",
         "tr": 27.0,
         "ship_seq": "CR_WEEK",
         "audit": "05-Dec-26"
@@ -29261,7 +29261,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC USA",
-        "job_status": "FINAL",
+        "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "12-Dec-26"
@@ -29641,7 +29641,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "DAMCO_ 20ft",
-        "job_status": "FINAL",
+        "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "Audit Done"
@@ -29755,7 +29755,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "DAMCO_ 20ft",
-        "job_status": "FINAL",
+        "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "Audit Done"
@@ -29769,10 +29769,10 @@
         "plan_ex": "11-Dec-26",
         "country": "UNITED STATES",
         "order_qty": 2448.0,
-        "pack": 2296.0,
-        "short": 152.0,
+        "pack": 1962.0,
+        "short": 486.0,
         "pl_lock": "DRAFT",
-        "person": "Khalil PL",
+        "person": "OK",
         "mode": "SEA_40HC HEN",
         "job_status": "AUDIT_CLEAR",
         "tr": 7.0,
@@ -29902,12 +29902,12 @@
         "plan_ex": "11-Dec-26",
         "country": "UNITED STATES",
         "order_qty": 2419.0,
-        "pack": 2205.0,
-        "short": 214.0,
+        "pack": 2110.0,
+        "short": 309.0,
         "pl_lock": "DRAFT",
-        "person": "Khalil PL",
+        "person": "OK",
         "mode": "SEA_40HC USA",
-        "job_status": "AUDIT_CLEAR",
+        "job_status": "FINAL",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "12-Dec-26"
@@ -30306,7 +30306,7 @@
         "pl_lock": "DRAFT",
         "person": "OK",
         "mode": "SEA_40HC USA",
-        "job_status": "FINAL",
+        "job_status": "READY FOR PICKUP",
         "tr": 9.0,
         "ship_seq": "CR_WEEK",
         "audit": "10-Dec-26"
@@ -30325,7 +30325,7 @@
         "pl_lock": "DRAFT",
         "person": "OK",
         "mode": "SEA_40HC HEN",
-        "job_status": "FINAL",
+        "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "14-Dec-26"
@@ -30724,7 +30724,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "DAMCO_ 20ft",
-        "job_status": "READY FOR PICKUP",
+        "job_status": "TRANSMITTED",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "05-Dec-26"
