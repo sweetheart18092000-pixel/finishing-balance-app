@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 03:46:23",
+  "updated_at": "2026-12-11 04:16:21",
   "total_jobs": 249,
   "operations_list": [
     "4 HOLE",
@@ -27532,7 +27532,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "DAMCO_ 20ft",
-        "job_status": "FINAL",
+        "job_status": "READY FOR PICKUP",
         "tr": 1.0,
         "ship_seq": "CR_WEEK",
         "audit": "Audit Done"
@@ -28653,7 +28653,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC USA",
-        "job_status": "FINAL",
+        "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "11-Dec-26"
@@ -28747,8 +28747,8 @@
         "short": 1.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "SEA_40HC HEN",
-        "job_status": "READY FOR PICKUP",
+        "mode": "MIEU-425382-3",
+        "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "01-Dec-26"
@@ -29127,8 +29127,8 @@
         "short": -70.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "SEA_40HC HEN",
-        "job_status": "READY FOR PICKUP",
+        "mode": "MIEU-425382-3",
+        "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "11-Dec-26"
@@ -29146,8 +29146,8 @@
         "short": 8.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "SEA_40HC HEN",
-        "job_status": "FINAL",
+        "mode": "MIEU-425382-3",
+        "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "05-Dec-26"
@@ -29298,8 +29298,8 @@
         "short": 114.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "SEA_40HC HEN",
-        "job_status": "FINAL",
+        "mode": "MIEU-425382-3",
+        "job_status": "SHIPPED",
         "tr": 7.0,
         "ship_seq": "CR_WEEK",
         "audit": "10-Dec-26"
@@ -29546,7 +29546,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC USA",
-        "job_status": "FINAL",
+        "job_status": "READY FOR PICKUP",
         "tr": 1.0,
         "ship_seq": "CR_WEEK",
         "audit": "07-Dec-26"
@@ -30229,8 +30229,8 @@
         "short": 43.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "SEA_40HC HEN",
-        "job_status": "FINAL",
+        "mode": "MIEU-425382-3",
+        "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "LST_WEEK",
         "audit": "08-Dec-26"
@@ -30324,8 +30324,8 @@
         "short": -94.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "SEA_40HC HEN",
-        "job_status": "READY FOR PICKUP",
+        "mode": "MIEU-425382-3",
+        "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "14-Dec-26"
