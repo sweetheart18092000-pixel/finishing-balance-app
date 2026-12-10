@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 20:46:35",
+  "updated_at": "2026-12-10 21:01:24",
   "total_jobs": 249,
   "operations_list": [
     "4 HOLE",
@@ -29168,7 +29168,7 @@
         "mode": "SEA_20 CAN",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "2",
         "audit": "Audit Done"
       },
       {
@@ -29605,7 +29605,7 @@
         "mode": "SEA_20 CAN",
         "job_status": "AUDIT_CLEAR",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "2",
         "audit": "Audit Done"
       },
       {
@@ -29776,7 +29776,7 @@
         "mode": "SEA_20 CAN",
         "job_status": "AUDIT_CLEAR",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "2",
         "audit": "Audit Done"
       },
       {
@@ -30692,23 +30692,23 @@
         "audit": "05-Dec-26"
       },
       {
-        "job_no": "J65746",
-        "m_job": "M07702",
-        "style": "008SY-0018",
-        "wash": "EVERLASTING INDIGO LIGHT",
-        "orig_ex": "18-Dec-26",
-        "plan_ex": "18-Dec-26",
-        "country": "CANADA",
-        "order_qty": 1201.0,
-        "pack": 1158.0,
-        "short": 43.0,
+        "job_no": "J68625",
+        "m_job": "M07627",
+        "style": "008T4-0001",
+        "wash": "IN YOUR FACE NO DMG",
+        "orig_ex": "11-Dec-26",
+        "plan_ex": "11-Dec-26",
+        "country": "UNITED STATES",
+        "order_qty": 267.0,
+        "pack": 251.0,
+        "short": 16.0,
         "pl_lock": "DRAFT",
         "person": "Khalil PL",
-        "mode": "TOM",
-        "job_status": "RESCREEN",
-        "tr": 52.0,
-        "ship_seq": "RESCREEN",
-        "audit": "07-Dec-26"
+        "mode": "SEA_40HC HEN",
+        "job_status": "IN FINISHING",
+        "tr": 0.0,
+        "ship_seq": "TOM",
+        "audit": "-"
       },
       {
         "job_no": "J65525",
