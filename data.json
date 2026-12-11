@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 12:46:34",
+  "updated_at": "2026-12-11 15:01:26",
   "total_jobs": 249,
   "operations_list": [
     "4 HOLE",
@@ -27492,12 +27492,12 @@
         "plan_ex": "11-Dec-26",
         "country": "UNITED STATES",
         "order_qty": 1931.0,
-        "pack": 1862.0,
-        "short": 69.0,
+        "pack": 1864.0,
+        "short": 67.0,
         "pl_lock": "DRAFT",
-        "person": "Khalil PL",
+        "person": "OK",
         "mode": "SEA_40HC USA",
-        "job_status": "AUDIT_CLEAR",
+        "job_status": "FINAL",
         "tr": 13.0,
         "ship_seq": "TOM",
         "audit": "05-Dec-26"
@@ -27706,7 +27706,7 @@
         "pl_lock": "DRAFT",
         "person": "Waiting For End",
         "mode": "AIR_PORT_17FT",
-        "job_status": "AUDIT_CLEAR",
+        "job_status": "FINAL",
         "tr": 0.0,
         "ship_seq": "TOM",
         "audit": "08-Dec-26"
@@ -27894,9 +27894,9 @@
         "pack": 996.0,
         "short": 43.0,
         "pl_lock": "DRAFT",
-        "person": "Khalil PL",
+        "person": "OK",
         "mode": "AIR_PORT_17FT",
-        "job_status": "AUDIT_CLEAR",
+        "job_status": "FINAL",
         "tr": 20.0,
         "ship_seq": "TOM",
         "audit": "05-Dec-26"
@@ -28027,9 +28027,9 @@
         "pack": 2495.0,
         "short": 61.0,
         "pl_lock": "DRAFT",
-        "person": "Khalil PL",
+        "person": "OK",
         "mode": "SEA_40HC USA",
-        "job_status": "AUDIT_CLEAR",
+        "job_status": "FINAL",
         "tr": 38.0,
         "ship_seq": "TOM",
         "audit": "10-Dec-26"
@@ -28119,12 +28119,12 @@
         "plan_ex": "11-Dec-26",
         "country": "UNITED STATES",
         "order_qty": 2300.0,
-        "pack": 2218.0,
-        "short": 82.0,
+        "pack": 2190.0,
+        "short": 110.0,
         "pl_lock": "DRAFT",
-        "person": "Khalil PL",
+        "person": "OK",
         "mode": "SEA_40HC USA",
-        "job_status": "AUDIT_CLEAR",
+        "job_status": "FINAL",
         "tr": 12.0,
         "ship_seq": "TOM",
         "audit": "12-Dec-26"
@@ -28352,7 +28352,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC USA",
-        "job_status": "FINAL",
+        "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "TOM",
         "audit": "Audit Done"
@@ -29188,7 +29188,7 @@
         "pl_lock": "DRAFT",
         "person": "Khalil PL",
         "mode": "SEA_40HC HEN",
-        "job_status": "IN FINISHING",
+        "job_status": "ON_AUDIT",
         "tr": 0.0,
         "ship_seq": "TOM",
         "audit": "-"
@@ -30822,7 +30822,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "JV-4206",
-        "job_status": "TRANSMITTED",
+        "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "Audit Done"
@@ -30841,7 +30841,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "JV-4206",
-        "job_status": "TRANSMITTED",
+        "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "05-Dec-26"
@@ -30860,7 +30860,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "JV-4206",
-        "job_status": "TRANSMITTED",
+        "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "Audit Done"
@@ -30879,7 +30879,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "JV-4206",
-        "job_status": "TRANSMITTED",
+        "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "Audit Done"
@@ -30898,7 +30898,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "JV-4206",
-        "job_status": "TRANSMITTED",
+        "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "Audit Done"
@@ -30917,7 +30917,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "JV-4206",
-        "job_status": "TRANSMITTED",
+        "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "Audit Done"
@@ -30936,7 +30936,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "JV-4206",
-        "job_status": "TRANSMITTED",
+        "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "Audit Done"
@@ -30955,7 +30955,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "JV-4206",
-        "job_status": "TRANSMITTED",
+        "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "Audit Done"
@@ -30974,7 +30974,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "JV-4206",
-        "job_status": "TRANSMITTED",
+        "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "Audit Done"
@@ -30993,7 +30993,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "JV-4206",
-        "job_status": "TRANSMITTED",
+        "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "Audit Done"
@@ -31012,7 +31012,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "JV-4206",
-        "job_status": "TRANSMITTED",
+        "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "Audit Done"
@@ -31031,7 +31031,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "JV-4206",
-        "job_status": "TRANSMITTED",
+        "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "Audit Done"
@@ -31050,7 +31050,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "JV-4206",
-        "job_status": "TRANSMITTED",
+        "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "Audit Done"
