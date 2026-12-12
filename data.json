@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 14:46:27",
+  "updated_at": "2026-12-12 15:01:25",
   "total_jobs": 249,
   "operations_list": [
     "4 HOLE",
@@ -27357,10 +27357,10 @@
       "M07759",
       "M07893",
       "M07696",
-      "M07627",
+      "M07237",
       "M07513",
       "M07625",
-      "M07237",
+      "M07627",
       "M07693",
       "M07424",
       "M07675",
@@ -28767,7 +28767,7 @@
         "job_status": "IN FINISHING",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
-        "audit": "08-Dec-26"
+        "audit": "15-Dec-26"
       },
       {
         "job_no": "J67473",
@@ -28900,7 +28900,7 @@
         "job_status": "FINAL",
         "tr": 1.0,
         "ship_seq": "CR_WEEK",
-        "audit": "07-Dec-26"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67371",
@@ -29451,7 +29451,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 5.0,
         "ship_seq": "CR_WEEK",
-        "audit": "05-Dec-26"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J65662",
@@ -29508,7 +29508,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 3.0,
         "ship_seq": "CR_WEEK",
-        "audit": "12-Dec-26"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67412",
@@ -29527,7 +29527,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
-        "audit": "12-Dec-26"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67330",
@@ -29812,7 +29812,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 16.0,
         "ship_seq": "CR_WEEK",
-        "audit": "12-Dec-26"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66689",
@@ -30648,7 +30648,7 @@
         "job_status": "IN FINISHING",
         "tr": 0.0,
         "ship_seq": "LATE_CRO",
-        "audit": "12-Dec-26"
+        "audit": "31-Dec-26"
       },
       {
         "job_no": "J66964",
@@ -30724,7 +30724,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 4.0,
         "ship_seq": "LATE_CRO",
-        "audit": "08-Dec-26"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67375",
@@ -30743,7 +30743,7 @@
         "job_status": "NOT WASHED",
         "tr": 0.0,
         "ship_seq": "LATE_CRO",
-        "audit": "00:00:00"
+        "audit": "22-Dec-26"
       },
       {
         "job_no": "J67368",
@@ -31411,23 +31411,23 @@
         "audit": "Audit Done"
       },
       {
-        "job_no": "J67036",
-        "m_job": "M07720",
-        "style": "008SY-0023",
-        "wash": "GROUP THINK",
+        "job_no": "J65741",
+        "m_job": "M07668",
+        "style": "008SY-0022",
+        "wash": "EVERLASTING INDIGO DARK",
         "orig_ex": "11-Dec-26",
         "plan_ex": "11-Dec-26",
-        "country": "UNITED STATES",
-        "order_qty": 7900.0,
-        "pack": 7922.0,
-        "short": -22.0,
+        "country": "CANADA",
+        "order_qty": 1500.0,
+        "pack": 1136.0,
+        "short": 364.0,
         "pl_lock": "DRAFT",
-        "person": "Khalil PL",
-        "mode": "SEA_40HC USA",
-        "job_status": "AUDIT_CLEAR",
-        "tr": 25.0,
+        "person": "Waiting For End",
+        "mode": "SEA_40HC CAN",
+        "job_status": "IN FINISHING",
+        "tr": 0.0,
         "ship_seq": "TOM",
-        "audit": "Audit Done"
+        "audit": "05-Dec-26"
       },
       {
         "job_no": "J67703",
@@ -31446,7 +31446,7 @@
         "job_status": "FINAL",
         "tr": 0.0,
         "ship_seq": "TOM",
-        "audit": "12-Dec-26"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67336",
@@ -31487,63 +31487,6 @@
         "audit": "Audit Done"
       },
       {
-        "job_no": "J66584",
-        "m_job": "M07628",
-        "style": "0081C-0000",
-        "wash": "STATE LINE",
-        "orig_ex": "04-Dec-26",
-        "plan_ex": "11-Dec-26",
-        "country": "UNITED STATES",
-        "order_qty": 704.0,
-        "pack": 704.0,
-        "short": 0.0,
-        "pl_lock": "DRAFT",
-        "person": "Khalil PL",
-        "mode": "SEA_40HC USA",
-        "job_status": "AUDIT_CLEAR",
-        "tr": 27.0,
-        "ship_seq": "TOM",
-        "audit": "Audit Done"
-      },
-      {
-        "job_no": "J68625",
-        "m_job": "M07627",
-        "style": "008T4-0001",
-        "wash": "IN YOUR FACE NO DMG",
-        "orig_ex": "11-Dec-26",
-        "plan_ex": "12-Dec-26",
-        "country": "UNITED STATES",
-        "order_qty": 267.0,
-        "pack": 251.0,
-        "short": 16.0,
-        "pl_lock": "DRAFT",
-        "person": "Khalil PL",
-        "mode": "SEA_40HC USA",
-        "job_status": "AUDIT_CLEAR",
-        "tr": 18.0,
-        "ship_seq": "TOM",
-        "audit": "10-Dec-26"
-      },
-      {
-        "job_no": "J65741",
-        "m_job": "M07668",
-        "style": "008SY-0022",
-        "wash": "EVERLASTING INDIGO DARK",
-        "orig_ex": "11-Dec-26",
-        "plan_ex": "11-Dec-26",
-        "country": "CANADA",
-        "order_qty": 1500.0,
-        "pack": 1136.0,
-        "short": 364.0,
-        "pl_lock": "DRAFT",
-        "person": "Waiting For End",
-        "mode": "SEA_40HC CAN",
-        "job_status": "IN FINISHING",
-        "tr": 0.0,
-        "ship_seq": "TOM",
-        "audit": "05-Dec-26"
-      },
-      {
         "job_no": "J65764",
         "m_job": "M07718",
         "style": "005I3-0013",
@@ -31563,6 +31506,63 @@
         "audit": "11-Dec-26"
       },
       {
+        "job_no": "J67036",
+        "m_job": "M07720",
+        "style": "008SY-0023",
+        "wash": "GROUP THINK",
+        "orig_ex": "11-Dec-26",
+        "plan_ex": "11-Dec-26",
+        "country": "UNITED STATES",
+        "order_qty": 7900.0,
+        "pack": 7922.0,
+        "short": -22.0,
+        "pl_lock": "DRAFT",
+        "person": "Khalil PL",
+        "mode": "SEA_40HC USA",
+        "job_status": "AUDIT_CLEAR",
+        "tr": 25.0,
+        "ship_seq": "TOM",
+        "audit": "Audit Done"
+      },
+      {
+        "job_no": "J65544",
+        "m_job": "M07720",
+        "style": "008SY-0023",
+        "wash": "GROUP THINK",
+        "orig_ex": "10-Dec-26",
+        "plan_ex": "17-Dec-26",
+        "country": "UNITED KINGDOM",
+        "order_qty": 272.0,
+        "pack": 270.0,
+        "short": 2.0,
+        "pl_lock": "DRAFT",
+        "person": "Khalil PL",
+        "mode": "DAMCO_ 20ft",
+        "job_status": "RESCREEN",
+        "tr": 23.0,
+        "ship_seq": "TOM",
+        "audit": "07-Dec-26"
+      },
+      {
+        "job_no": "J65722",
+        "m_job": "M07237",
+        "style": "A2898-0010",
+        "wash": "HYDRO WASH LSS",
+        "orig_ex": "09-Oct-26",
+        "plan_ex": "11-Dec-26",
+        "country": "UNITED STATES",
+        "order_qty": 800.0,
+        "pack": 695.0,
+        "short": 105.0,
+        "pl_lock": "DRAFT",
+        "person": "Khalil PL",
+        "mode": "AIR_PORT_17FT",
+        "job_status": "IN FINISHING",
+        "tr": 0.0,
+        "ship_seq": "TOM",
+        "audit": "12-Dec-26"
+      },
+      {
         "job_no": "J65814",
         "m_job": "M07290",
         "style": "00ALU-0000",
@@ -31579,7 +31579,7 @@
         "job_status": "FINAL",
         "tr": 0.0,
         "ship_seq": "TOM",
-        "audit": "07-Dec-26"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66608",
@@ -31620,42 +31620,42 @@
         "audit": "Audit Done"
       },
       {
-        "job_no": "J65722",
-        "m_job": "M07237",
-        "style": "A2898-0010",
-        "wash": "HYDRO WASH LSS",
-        "orig_ex": "09-Oct-26",
-        "plan_ex": "11-Dec-26",
+        "job_no": "J68625",
+        "m_job": "M07627",
+        "style": "008T4-0001",
+        "wash": "IN YOUR FACE NO DMG",
+        "orig_ex": "11-Dec-26",
+        "plan_ex": "12-Dec-26",
         "country": "UNITED STATES",
-        "order_qty": 800.0,
-        "pack": 695.0,
-        "short": 105.0,
+        "order_qty": 267.0,
+        "pack": 251.0,
+        "short": 16.0,
         "pl_lock": "DRAFT",
         "person": "Khalil PL",
-        "mode": "AIR_PORT_17FT",
-        "job_status": "IN FINISHING",
-        "tr": 0.0,
+        "mode": "SEA_40HC USA",
+        "job_status": "AUDIT_CLEAR",
+        "tr": 18.0,
         "ship_seq": "TOM",
-        "audit": "12-Dec-26"
+        "audit": "10-Dec-26"
       },
       {
-        "job_no": "J67008",
-        "m_job": "M07693",
-        "style": "003Y9-0026",
-        "wash": "SUNRISE PEAK NEW R",
-        "orig_ex": "11-Dec-26",
+        "job_no": "J66584",
+        "m_job": "M07628",
+        "style": "0081C-0000",
+        "wash": "STATE LINE",
+        "orig_ex": "04-Dec-26",
         "plan_ex": "11-Dec-26",
         "country": "UNITED STATES",
-        "order_qty": 937.0,
-        "pack": 602.0,
-        "short": 335.0,
+        "order_qty": 704.0,
+        "pack": 704.0,
+        "short": 0.0,
         "pl_lock": "DRAFT",
-        "person": "Waiting For End",
+        "person": "Khalil PL",
         "mode": "SEA_40HC USA",
-        "job_status": "IN FINISHING",
-        "tr": 21.0,
+        "job_status": "AUDIT_CLEAR",
+        "tr": 27.0,
         "ship_seq": "TOM",
-        "audit": "12-Dec-26"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67338",
@@ -31693,7 +31693,7 @@
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "TOM",
-        "audit": "07-Dec-26"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66076",
@@ -31959,7 +31959,7 @@
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "TOM",
-        "audit": "08-Dec-26"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67317",
@@ -32589,23 +32589,23 @@
         "audit": "Audit Done"
       },
       {
-        "job_no": "J65544",
-        "m_job": "M07720",
-        "style": "008SY-0023",
-        "wash": "GROUP THINK",
-        "orig_ex": "10-Dec-26",
-        "plan_ex": "17-Dec-26",
-        "country": "UNITED KINGDOM",
-        "order_qty": 272.0,
-        "pack": 270.0,
-        "short": 2.0,
+        "job_no": "J67008",
+        "m_job": "M07693",
+        "style": "003Y9-0026",
+        "wash": "SUNRISE PEAK NEW R",
+        "orig_ex": "11-Dec-26",
+        "plan_ex": "11-Dec-26",
+        "country": "UNITED STATES",
+        "order_qty": 937.0,
+        "pack": 602.0,
+        "short": 335.0,
         "pl_lock": "DRAFT",
-        "person": "Khalil PL",
-        "mode": "DAMCO_ 20ft",
-        "job_status": "RESCREEN",
-        "tr": 23.0,
+        "person": "Waiting For End",
+        "mode": "SEA_40HC USA",
+        "job_status": "IN FINISHING",
+        "tr": 21.0,
         "ship_seq": "TOM",
-        "audit": "07-Dec-26"
+        "audit": "12-Dec-26"
       }
     ]
   }
