@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 15:01:25",
+  "updated_at": "2026-12-12 15:31:22",
   "total_jobs": 249,
   "operations_list": [
     "4 HOLE",
@@ -27529,7 +27529,7 @@
         "pl_lock": "DRAFT",
         "person": "Khalil PL",
         "mode": "SEA_40HC AUS",
-        "job_status": "IN FINISHING",
+        "job_status": "ON_AUDIT",
         "tr": 0.0,
         "ship_seq": "Added",
         "audit": "12-Dec-26"
@@ -27828,10 +27828,10 @@
         "plan_ex": "24-Dec-26",
         "country": "GERMANY",
         "order_qty": 994.0,
-        "pack": 870.0,
-        "short": 124.0,
+        "pack": 981.0,
+        "short": 13.0,
         "pl_lock": "DRAFT",
-        "person": "Waiting For End",
+        "person": "Khalil PL",
         "mode": "SEA_40HC GER",
         "job_status": "IN FINISHING",
         "tr": 0.0,
@@ -27871,7 +27871,7 @@
         "pl_lock": "DRAFT",
         "person": "Khalil PL",
         "mode": "SEA_40HC GER",
-        "job_status": "IN FINISHING",
+        "job_status": "ON_AUDIT",
         "tr": 0.0,
         "ship_seq": "Added",
         "audit": "12-Dec-26"
@@ -27890,7 +27890,7 @@
         "pl_lock": "DRAFT",
         "person": "Khalil PL",
         "mode": "SEA_40HC GER",
-        "job_status": "IN FINISHING",
+        "job_status": "ON_AUDIT",
         "tr": 0.0,
         "ship_seq": "Added",
         "audit": "12-Dec-26"
@@ -27985,7 +27985,7 @@
         "pl_lock": "DRAFT",
         "person": "Khalil PL",
         "mode": "SEA_40HC HEN",
-        "job_status": "IN FINISHING",
+        "job_status": "AUDIT_CLEAR",
         "tr": 9.0,
         "ship_seq": "Added",
         "audit": "05-Dec-26"
@@ -28517,7 +28517,7 @@
         "pl_lock": "DRAFT",
         "person": "Khalil PL",
         "mode": "SEA_40HC USA",
-        "job_status": "IN FINISHING",
+        "job_status": "ON_AUDIT",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "08-Dec-26"
@@ -28557,7 +28557,7 @@
         "mode": "SEA_40HC USA",
         "job_status": "FINAL",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "TOM",
         "audit": "Audit Done"
       },
       {
@@ -28650,7 +28650,7 @@
         "pl_lock": "DRAFT",
         "person": "Khalil PL",
         "mode": "SEA_40HC USA",
-        "job_status": "IN FINISHING",
+        "job_status": "ON_AUDIT",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "07-Dec-26"
@@ -28992,7 +28992,7 @@
         "pl_lock": "DRAFT",
         "person": "Khalil PL",
         "mode": "DAMCO_ 20ft",
-        "job_status": "IN FINISHING",
+        "job_status": "AUDIT_CLEAR",
         "tr": 10.0,
         "ship_seq": "CR_WEEK",
         "audit": "08-Dec-26"
@@ -29082,8 +29082,8 @@
         "plan_ex": "18-Dec-26",
         "country": "CANADA",
         "order_qty": 1201.0,
-        "pack": 1158.0,
-        "short": 43.0,
+        "pack": 1114.0,
+        "short": 87.0,
         "pl_lock": "DRAFT",
         "person": "Khalil PL",
         "mode": "SEA_40HC CAN",
@@ -29241,7 +29241,7 @@
         "mode": "AIR_PORT_17FT",
         "job_status": "IN FINISHING",
         "tr": 8.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "LST_WEEK",
         "audit": "07-Dec-26"
       },
       {
@@ -29543,7 +29543,7 @@
         "pl_lock": "DRAFT",
         "person": "Khalil PL",
         "mode": "SEA_40HC USA",
-        "job_status": "ON_AUDIT",
+        "job_status": "AUDIT_CLEAR",
         "tr": 5.0,
         "ship_seq": "CR_WEEK",
         "audit": "05-Dec-26"
@@ -29638,7 +29638,7 @@
         "pl_lock": "DRAFT",
         "person": "Waiting For End",
         "mode": "SEA_40HC USA",
-        "job_status": "ON_AUDIT",
+        "job_status": "AUDIT_CLEAR",
         "tr": 9.0,
         "ship_seq": "CR_WEEK",
         "audit": "07-Dec-26"
@@ -29847,7 +29847,7 @@
         "pl_lock": "DRAFT",
         "person": "Khalil PL",
         "mode": "SEA_40HC USA",
-        "job_status": "IN FINISHING",
+        "job_status": "ON_AUDIT",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "12-Dec-26"
@@ -29866,7 +29866,7 @@
         "pl_lock": "DRAFT",
         "person": "Khalil PL",
         "mode": "SEA_40HC USA",
-        "job_status": "IN FINISHING",
+        "job_status": "ON_AUDIT",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "12-Dec-26"
@@ -29885,7 +29885,7 @@
         "pl_lock": "DRAFT",
         "person": "Khalil PL",
         "mode": "SEA_40HC USA",
-        "job_status": "IN FINISHING",
+        "job_status": "ON_AUDIT",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "12-Dec-26"
@@ -29944,7 +29944,7 @@
         "mode": "SEA_40HC USA",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "TOM",
         "audit": "Audit Done"
       },
       {
@@ -30113,7 +30113,7 @@
         "pl_lock": "DRAFT",
         "person": "Khalil PL",
         "mode": "DAMCO_ 20ft",
-        "job_status": "IN FINISHING",
+        "job_status": "ON_AUDIT",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "12-Dec-26"
@@ -31499,10 +31499,10 @@
         "short": 71.0,
         "pl_lock": "DRAFT",
         "person": "Khalil PL",
-        "mode": "SEA_40HC USA",
+        "mode": "SEA_40HC HEN",
         "job_status": "IN FINISHING",
         "tr": 11.0,
-        "ship_seq": "TOM",
+        "ship_seq": "LST_WEEK",
         "audit": "11-Dec-26"
       },
       {
@@ -31540,7 +31540,7 @@
         "mode": "DAMCO_ 20ft",
         "job_status": "RESCREEN",
         "tr": 23.0,
-        "ship_seq": "TOM",
+        "ship_seq": "LST_WEEK",
         "audit": "07-Dec-26"
       },
       {
@@ -31559,7 +31559,7 @@
         "mode": "AIR_PORT_17FT",
         "job_status": "IN FINISHING",
         "tr": 0.0,
-        "ship_seq": "TOM",
+        "ship_seq": "LST_WEEK",
         "audit": "12-Dec-26"
       },
       {
@@ -31670,8 +31670,8 @@
         "short": -39.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "DAMCO_ 20ft",
-        "job_status": "READY FOR PICKUP",
+        "mode": "JV-4206",
+        "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "TOM",
         "audit": "Audit Done"
@@ -31860,8 +31860,8 @@
         "short": -3.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "DAMCO_ 20ft",
-        "job_status": "READY FOR PICKUP",
+        "mode": "JV-4206",
+        "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "TOM",
         "audit": "Audit Done"
@@ -31879,8 +31879,8 @@
         "short": -7.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "DAMCO_ 20ft",
-        "job_status": "READY FOR PICKUP",
+        "mode": "JV-4206",
+        "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "TOM",
         "audit": "Audit Done"
@@ -31917,8 +31917,8 @@
         "short": -18.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "DAMCO_ 20ft",
-        "job_status": "READY FOR PICKUP",
+        "mode": "JV-4206",
+        "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "TOM",
         "audit": "Audit Done"
@@ -31936,8 +31936,8 @@
         "short": -23.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "DAMCO_ 20ft",
-        "job_status": "READY FOR PICKUP",
+        "mode": "JV-4206",
+        "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "TOM",
         "audit": "Audit Done"
@@ -31955,8 +31955,8 @@
         "short": -2.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "DAMCO_ 20ft",
-        "job_status": "READY FOR PICKUP",
+        "mode": "JV-4206",
+        "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "TOM",
         "audit": "Audit Done"
@@ -31977,7 +31977,7 @@
         "mode": "AIR_PORT_17FT",
         "job_status": "RESCREEN",
         "tr": 43.0,
-        "ship_seq": "RESCREEN",
+        "ship_seq": "LST_WEEK",
         "audit": "07-Dec-26"
       },
       {
@@ -31996,7 +31996,7 @@
         "mode": "AIR_PORT_17FT",
         "job_status": "RESCREEN",
         "tr": 0.0,
-        "ship_seq": "RESCREEN",
+        "ship_seq": "LST_WEEK",
         "audit": "12-Dec-26"
       },
       {
@@ -32015,7 +32015,7 @@
         "mode": "AIR_PORT_17FT",
         "job_status": "RESCREEN",
         "tr": 60.0,
-        "ship_seq": "RESCREEN",
+        "ship_seq": "LST_WEEK",
         "audit": "07-Dec-26"
       },
       {
@@ -32034,7 +32034,7 @@
         "mode": "AIR_PORT_17FT",
         "job_status": "RESCREEN",
         "tr": 0.0,
-        "ship_seq": "RESCREEN",
+        "ship_seq": "LST_WEEK",
         "audit": "07-Dec-26"
       },
       {
@@ -32053,7 +32053,7 @@
         "mode": "AIR_PORT_17FT",
         "job_status": "RESCREEN",
         "tr": 15.0,
-        "ship_seq": "RESCREEN",
+        "ship_seq": "LST_WEEK",
         "audit": "07-Dec-26"
       },
       {
@@ -32297,8 +32297,8 @@
         "short": -10.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "DAMCO_ 20ft",
-        "job_status": "READY FOR PICKUP",
+        "mode": "JV-4206",
+        "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "TOM",
         "audit": "Audit Done"
@@ -32316,8 +32316,8 @@
         "short": -21.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "DAMCO_ 20ft",
-        "job_status": "READY FOR PICKUP",
+        "mode": "JV-4206",
+        "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "TOM",
         "audit": "Audit Done"
@@ -32335,8 +32335,8 @@
         "short": -10.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "DAMCO_ 20ft",
-        "job_status": "READY FOR PICKUP",
+        "mode": "JV-4206",
+        "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "TOM",
         "audit": "Audit Done"
@@ -32487,8 +32487,8 @@
         "short": -7.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "DAMCO_ 20ft",
-        "job_status": "READY FOR PICKUP",
+        "mode": "JV-4206",
+        "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "TOM",
         "audit": "Audit Done"
@@ -32506,8 +32506,8 @@
         "short": -8.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "DAMCO_ 20ft",
-        "job_status": "READY FOR PICKUP",
+        "mode": "JV-4206",
+        "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "TOM",
         "audit": "Audit Done"
