@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 12:46:21",
+  "updated_at": "2026-12-14 14:31:21",
   "total_jobs": 249,
   "operations_list": [
     "4 HOLE",
@@ -27437,7 +27437,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 0.0,
         "ship_seq": "Added",
-        "audit": "07-Dec-26"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66769",
@@ -27456,7 +27456,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
-        "audit": "08-Dec-26"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67647",
@@ -27492,9 +27492,9 @@
         "person": "Khalil PL",
         "mode": "SEA_40HC USA",
         "job_status": "AUDIT_CLEAR",
-        "tr": 5.0,
+        "tr": 3.0,
         "ship_seq": "CR_WEEK",
-        "audit": "08-Dec-26"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67452",
@@ -27513,7 +27513,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
-        "audit": "05-Dec-26"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J65829",
@@ -27532,7 +27532,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 4.0,
         "ship_seq": "CR_WEEK",
-        "audit": "07-Dec-26"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67365",
@@ -27646,7 +27646,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
-        "audit": "08-Dec-26"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66419",
@@ -27657,13 +27657,13 @@
         "plan_ex": "24-Dec-26",
         "country": "CZECHIA",
         "order_qty": 1079.0,
-        "pack": 1080.0,
-        "short": -1.0,
-        "pl_lock": "DRAFT",
-        "person": "Khalil PL",
+        "pack": 842.0,
+        "short": 237.0,
+        "pl_lock": "LOCK",
+        "person": "OK",
         "mode": "SEA_40HC CZ",
         "job_status": "AUDIT_CLEAR",
-        "tr": 20.0,
+        "tr": 2.0,
         "ship_seq": "Added",
         "audit": "Audit Done"
       },
@@ -27834,9 +27834,9 @@
         "person": "Khalil PL",
         "mode": "SEA_40HC CZ",
         "job_status": "AUDIT_CLEAR",
-        "tr": 1.0,
+        "tr": 0.0,
         "ship_seq": "Added",
-        "audit": "12-Dec-26"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J65465",
@@ -27969,7 +27969,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 9.0,
         "ship_seq": "CR_WEEK",
-        "audit": "08-Dec-26"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66743",
@@ -28043,9 +28043,9 @@
         "person": "OK",
         "mode": "SEA_40HC USA",
         "job_status": "FINAL",
-        "tr": 2.0,
+        "tr": 1.0,
         "ship_seq": "CR_WEEK",
-        "audit": "05-Dec-26"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66301",
@@ -28197,7 +28197,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 9.0,
         "ship_seq": "Added",
-        "audit": "05-Dec-26"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J65717",
@@ -28216,7 +28216,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
-        "audit": "12-Dec-26"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J65705",
@@ -28235,7 +28235,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 1.0,
         "ship_seq": "CR_WEEK",
-        "audit": "12-Dec-26"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66299",
@@ -28444,7 +28444,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
-        "audit": "10-Dec-26"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J65816",
@@ -28594,9 +28594,9 @@
         "person": "Khalil PL",
         "mode": "SEA_40HC USA",
         "job_status": "AUDIT_CLEAR",
-        "tr": 2.0,
+        "tr": 5.0,
         "ship_seq": "CR_WEEK",
-        "audit": "05-Dec-26"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66773",
@@ -28710,7 +28710,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 10.0,
         "ship_seq": "CR_WEEK",
-        "audit": "07-Dec-26"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66470",
@@ -28822,9 +28822,9 @@
         "person": "Khalil PL",
         "mode": "SEA_40HC AUS",
         "job_status": "AUDIT_CLEAR",
-        "tr": 17.0,
+        "tr": 15.0,
         "ship_seq": "Added",
-        "audit": "12-Dec-26"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66329",
@@ -28843,7 +28843,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 19.0,
         "ship_seq": "Added",
-        "audit": "12-Dec-26"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67407",
@@ -28860,9 +28860,9 @@
         "person": "Khalil PL",
         "mode": "SEA_40HC GER",
         "job_status": "AUDIT_CLEAR",
-        "tr": 3.0,
+        "tr": 0.0,
         "ship_seq": "Added",
-        "audit": "12-Dec-26"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66689",
@@ -28881,7 +28881,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 1.0,
         "ship_seq": "CR_WEEK",
-        "audit": "12-Dec-26"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67337",
@@ -28919,7 +28919,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 2.0,
         "ship_seq": "CR_WEEK",
-        "audit": "12-Dec-26"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66939",
@@ -29033,7 +29033,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 3.0,
         "ship_seq": "CR_WEEK",
-        "audit": "12-Dec-26"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67706",
@@ -29050,9 +29050,9 @@
         "person": "Khalil PL",
         "mode": "SEA_40HC USA",
         "job_status": "AUDIT_CLEAR",
-        "tr": 2.0,
+        "tr": 0.0,
         "ship_seq": "CR_WEEK",
-        "audit": "12-Dec-26"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67372",
@@ -29071,7 +29071,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 10.0,
         "ship_seq": "CR_WEEK",
-        "audit": "12-Dec-26"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66514",
@@ -29090,7 +29090,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
-        "audit": "12-Dec-26"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66763",
@@ -29109,7 +29109,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 8.0,
         "ship_seq": "CR_WEEK",
-        "audit": "12-Dec-26"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66936",
@@ -29147,7 +29147,7 @@
         "job_status": "FINAL",
         "tr": 11.0,
         "ship_seq": "LST_WEEK",
-        "audit": "12-Dec-26"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67560",
@@ -29164,9 +29164,9 @@
         "person": "Khalil PL",
         "mode": "SEA_40HC GER",
         "job_status": "AUDIT_CLEAR",
-        "tr": 2.0,
+        "tr": 0.0,
         "ship_seq": "Added",
-        "audit": "12-Dec-26"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66078",
@@ -29215,8 +29215,8 @@
         "plan_ex": "25-Dec-26",
         "country": "UNITED STATES",
         "order_qty": 6587.0,
-        "pack": 4978.0,
-        "short": 1609.0,
+        "pack": 5074.0,
+        "short": 1513.0,
         "pl_lock": "DRAFT",
         "person": "Waiting For End",
         "mode": "SEA_40HC USA",
@@ -29242,7 +29242,7 @@
         "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "",
-        "audit": "Audit Done"
+        "audit": "-"
       },
       {
         "job_no": "J67737",
@@ -29253,8 +29253,8 @@
         "plan_ex": "25-Dec-26",
         "country": "UNITED STATES",
         "order_qty": 6597.0,
-        "pack": 780.0,
-        "short": 5817.0,
+        "pack": 1012.0,
+        "short": 5585.0,
         "pl_lock": "DRAFT",
         "person": "Waiting For End",
         "mode": "SEA_40HC USA",
@@ -29614,8 +29614,8 @@
         "plan_ex": "25-Dec-26",
         "country": "UNITED STATES",
         "order_qty": 2457.0,
-        "pack": 2175.0,
-        "short": 282.0,
+        "pack": 2253.0,
+        "short": 204.0,
         "pl_lock": "DRAFT",
         "person": "Waiting For End",
         "mode": "SEA_40HC HEN",
@@ -29633,8 +29633,8 @@
         "plan_ex": "01-Jan-27",
         "country": "UNITED STATES",
         "order_qty": 3226.0,
-        "pack": 2738.0,
-        "short": 488.0,
+        "pack": 2992.0,
+        "short": 234.0,
         "pl_lock": "DRAFT",
         "person": "Waiting For End",
         "mode": "SEA_40HC USA",
@@ -29945,7 +29945,7 @@
         "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "",
-        "audit": "Audit Done"
+        "audit": "-"
       },
       {
         "job_no": "J67611",
@@ -30190,7 +30190,7 @@
         "person": "Khalil PL",
         "mode": "SEA_40HC HEN",
         "job_status": "IN WASHING",
-        "tr": 0.0,
+        "tr": 16.0,
         "ship_seq": "CR_WEEK",
         "audit": "12-Dec-26"
       },
@@ -30564,8 +30564,8 @@
         "plan_ex": "18-Dec-26",
         "country": "UNITED STATES",
         "order_qty": 954.0,
-        "pack": 349.0,
-        "short": 605.0,
+        "pack": 647.0,
+        "short": 307.0,
         "pl_lock": "DRAFT",
         "person": "Waiting For End",
         "mode": "SEA_40HC HEN",
@@ -30646,7 +30646,7 @@
         "person": "Khalil PL",
         "mode": "SEA_40HC PAN",
         "job_status": "ON_AUDIT",
-        "tr": 0.0,
+        "tr": 7.0,
         "ship_seq": "Added",
         "audit": "08-Dec-26"
       },
@@ -30665,7 +30665,7 @@
         "person": "Khalil PL",
         "mode": "SEA_40HC HEN",
         "job_status": "ON_AUDIT",
-        "tr": 0.0,
+        "tr": 6.0,
         "ship_seq": "CR_WEEK",
         "audit": "08-Dec-26"
       },
@@ -30703,7 +30703,7 @@
         "person": "OK",
         "mode": "SEA_40HC HEN",
         "job_status": "ON_AUDIT",
-        "tr": 0.0,
+        "tr": 11.0,
         "ship_seq": "LST_WEEK",
         "audit": "11-Dec-26"
       },
@@ -30741,7 +30741,7 @@
         "person": "Khalil PL",
         "mode": "SEA_40HC CZ",
         "job_status": "ON_AUDIT",
-        "tr": 0.0,
+        "tr": 15.0,
         "ship_seq": "LATE_CRO",
         "audit": "07-Dec-26"
       },
@@ -30779,7 +30779,7 @@
         "person": "Khalil PL",
         "mode": "SEA_40HC USA",
         "job_status": "ON_AUDIT",
-        "tr": 0.0,
+        "tr": 14.0,
         "ship_seq": "CR_WEEK",
         "audit": "12-Dec-26"
       },
@@ -31427,7 +31427,7 @@
         "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "",
-        "audit": "10-Dec-26"
+        "audit": "-"
       },
       {
         "job_no": "J67703",
@@ -31484,7 +31484,7 @@
         "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "",
-        "audit": "Audit Done"
+        "audit": "-"
       },
       {
         "job_no": "J66584",
@@ -31560,7 +31560,7 @@
         "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "",
-        "audit": "12-Dec-26"
+        "audit": "-"
       },
       {
         "job_no": "J65814",
@@ -31595,7 +31595,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "AIR_PORT_17FT",
-        "job_status": "FINAL",
+        "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "TOM",
         "audit": "Audit Done"
@@ -31634,7 +31634,7 @@
         "person": "Khalil PL",
         "mode": "SEA_40HC GER",
         "job_status": "ON_AUDIT",
-        "tr": 0.0,
+        "tr": 19.0,
         "ship_seq": "Added",
         "audit": "12-Dec-26"
       },
@@ -31693,7 +31693,7 @@
         "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "",
-        "audit": "Audit Done"
+        "audit": "-"
       },
       {
         "job_no": "J66076",
@@ -31709,7 +31709,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "AIR_PORT_17FT",
-        "job_status": "FINAL",
+        "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "TOM",
         "audit": "Audit Done"
@@ -31750,7 +31750,7 @@
         "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "",
-        "audit": "Audit Done"
+        "audit": "-"
       },
       {
         "job_no": "J67037",
@@ -31769,7 +31769,7 @@
         "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "",
-        "audit": "Audit Done"
+        "audit": "-"
       },
       {
         "job_no": "J68543",
@@ -31807,7 +31807,7 @@
         "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "",
-        "audit": "Audit Done"
+        "audit": "-"
       },
       {
         "job_no": "J66775",
@@ -32073,7 +32073,7 @@
         "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "",
-        "audit": "Audit Done"
+        "audit": "-"
       },
       {
         "job_no": "J66586",
@@ -32122,13 +32122,13 @@
         "plan_ex": "01-Jan-27",
         "country": "UNITED STATES",
         "order_qty": 500.0,
-        "pack": 499.0,
-        "short": 1.0,
-        "pl_lock": "LOCK",
+        "pack": 246.0,
+        "short": 254.0,
+        "pl_lock": "DRAFT",
         "person": "OK",
         "mode": "SEA_40HC USA",
         "job_status": "READY FOR PICKUP",
-        "tr": 18.0,
+        "tr": 1.0,
         "ship_seq": "Added",
         "audit": "Audit Done"
       },
@@ -32147,7 +32147,7 @@
         "person": "Khalil PL",
         "mode": "DAMCO_ 20ft",
         "job_status": "RESCREEN",
-        "tr": 23.0,
+        "tr": 9.0,
         "ship_seq": "LST_WEEK",
         "audit": "07-Dec-26"
       },
@@ -32263,7 +32263,7 @@
         "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "",
-        "audit": "Audit Done"
+        "audit": "-"
       },
       {
         "job_no": "J67335",
@@ -32339,7 +32339,7 @@
         "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "",
-        "audit": "Audit Done"
+        "audit": "-"
       },
       {
         "job_no": "J65310",
@@ -32369,13 +32369,13 @@
         "plan_ex": "11-Dec-26",
         "country": "UNITED STATES",
         "order_qty": 275.0,
-        "pack": 278.0,
-        "short": -3.0,
-        "pl_lock": "LOCK",
+        "pack": 231.0,
+        "short": 44.0,
+        "pl_lock": "DRAFT",
         "person": "OK",
         "mode": "AIR_PORT_17FT",
         "job_status": "READY FOR PICKUP",
-        "tr": 3.0,
+        "tr": 0.0,
         "ship_seq": "TOM",
         "audit": "Audit Done"
       },
