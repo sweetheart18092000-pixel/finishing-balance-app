@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 09:16:24",
+  "updated_at": "2026-12-14 09:31:21",
   "total_jobs": 249,
   "operations_list": [
     "4 HOLE",
@@ -27396,7 +27396,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC AUS",
-        "job_status": "AUDIT_CLEAR",
+        "job_status": "FINAL",
         "tr": 1.0,
         "ship_seq": "Added",
         "audit": "Audit Done"
@@ -27472,7 +27472,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC AUS",
-        "job_status": "AUDIT_CLEAR",
+        "job_status": "FINAL",
         "tr": 0.0,
         "ship_seq": "Added",
         "audit": "Audit Done"
@@ -27567,7 +27567,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC CZ",
-        "job_status": "AUDIT_CLEAR",
+        "job_status": "FINAL",
         "tr": 0.0,
         "ship_seq": "Added",
         "audit": "Audit Done"
@@ -27605,7 +27605,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC CZ",
-        "job_status": "AUDIT_CLEAR",
+        "job_status": "FINAL",
         "tr": 0.0,
         "ship_seq": "Added",
         "audit": "Audit Done"
@@ -27681,7 +27681,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC GER",
-        "job_status": "AUDIT_CLEAR",
+        "job_status": "FINAL",
         "tr": 0.0,
         "ship_seq": "Added",
         "audit": "Audit Done"
@@ -27795,7 +27795,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC PAN",
-        "job_status": "AUDIT_CLEAR",
+        "job_status": "FINAL",
         "tr": 0.0,
         "ship_seq": "Added",
         "audit": "Audit Done"
@@ -27814,7 +27814,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC PAN",
-        "job_status": "AUDIT_CLEAR",
+        "job_status": "FINAL",
         "tr": 0.0,
         "ship_seq": "Added",
         "audit": "Audit Done"
@@ -27871,7 +27871,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC USA",
-        "job_status": "AUDIT_CLEAR",
+        "job_status": "FINAL",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "Audit Done"
@@ -27985,7 +27985,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC USA",
-        "job_status": "AUDIT_CLEAR",
+        "job_status": "FINAL",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "Audit Done"
@@ -28042,7 +28042,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC USA",
-        "job_status": "AUDIT_CLEAR",
+        "job_status": "FINAL",
         "tr": 10.0,
         "ship_seq": "CR_WEEK",
         "audit": "05-Dec-26"
@@ -28289,7 +28289,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "DAMCO_ 20ft",
-        "job_status": "AUDIT_CLEAR",
+        "job_status": "FINAL",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "Audit Done"
@@ -28403,7 +28403,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC CZ",
-        "job_status": "AUDIT_CLEAR",
+        "job_status": "FINAL",
         "tr": 1.0,
         "ship_seq": "CR_WEEK",
         "audit": "Audit Done"
@@ -28574,7 +28574,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC USA",
-        "job_status": "AUDIT_CLEAR",
+        "job_status": "FINAL",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "Audit Done"
@@ -28650,7 +28650,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "DAMCO_ 20ft",
-        "job_status": "AUDIT_CLEAR",
+        "job_status": "FINAL",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "Audit Done"
@@ -28764,7 +28764,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC USA",
-        "job_status": "AUDIT_CLEAR",
+        "job_status": "FINAL",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "Audit Done"
@@ -28935,7 +28935,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC GER",
-        "job_status": "AUDIT_CLEAR",
+        "job_status": "FINAL",
         "tr": 0.0,
         "ship_seq": "LATE_CRO",
         "audit": "Audit Done"
@@ -28954,7 +28954,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC CZ",
-        "job_status": "AUDIT_CLEAR",
+        "job_status": "FINAL",
         "tr": 0.0,
         "ship_seq": "LATE_CRO",
         "audit": "Audit Done"
@@ -28973,7 +28973,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC CZ",
-        "job_status": "AUDIT_CLEAR",
+        "job_status": "FINAL",
         "tr": 0.0,
         "ship_seq": "LATE_CRO",
         "audit": "Audit Done"
@@ -28992,7 +28992,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC CZ",
-        "job_status": "AUDIT_CLEAR",
+        "job_status": "FINAL",
         "tr": 0.0,
         "ship_seq": "LATE_CRO",
         "audit": "Audit Done"
@@ -29011,7 +29011,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC CZ",
-        "job_status": "AUDIT_CLEAR",
+        "job_status": "FINAL",
         "tr": 0.0,
         "ship_seq": "LATE_CRO",
         "audit": "Audit Done"
@@ -29125,7 +29125,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC GER",
-        "job_status": "AUDIT_CLEAR",
+        "job_status": "FINAL",
         "tr": 0.0,
         "ship_seq": "LATE_CRO",
         "audit": "Audit Done"
@@ -29144,7 +29144,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "AIR_PORT_17FT",
-        "job_status": "AUDIT_CLEAR",
+        "job_status": "FINAL",
         "tr": 11.0,
         "ship_seq": "LST_WEEK",
         "audit": "12-Dec-26"
