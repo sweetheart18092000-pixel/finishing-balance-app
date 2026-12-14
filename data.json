@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 10:31:23",
+  "updated_at": "2026-12-14 10:46:55",
   "total_jobs": 249,
   "operations_list": [
     "4 HOLE",
@@ -30227,7 +30227,7 @@
         "pl_lock": "DRAFT",
         "person": "Waiting For End",
         "mode": "SEA_40HC PAN",
-        "job_status": "IN WASHING",
+        "job_status": "IN FINISHING",
         "tr": 0.0,
         "ship_seq": "Added",
         "audit": "10-Dec-26"
@@ -30265,7 +30265,7 @@
         "pl_lock": "",
         "person": "Waiting For End",
         "mode": "SEA_40HC GER",
-        "job_status": "NOT WASHED",
+        "job_status": "IN FINISHING",
         "tr": 0.0,
         "ship_seq": "LATE_CRO",
         "audit": "22-Dec-26"
