@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 17:01:27",
+  "updated_at": "2026-12-14 17:31:22",
   "total_jobs": 249,
   "operations_list": [
     "4 HOLE",
@@ -31367,7 +31367,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "JZ-1391",
-        "job_status": "READY FOR PICKUP",
+        "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "LST_WEEK",
         "audit": "Audit Done"
@@ -31386,7 +31386,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "AADQ-612",
-        "job_status": "TRANSMITTED",
+        "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "TOM",
         "audit": "Audit Done"
@@ -31443,7 +31443,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "AADQ-612",
-        "job_status": "READY FOR PICKUP",
+        "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "TOM",
         "audit": "Audit Done"
@@ -31595,7 +31595,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "AADQ-612",
-        "job_status": "READY FOR PICKUP",
+        "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "TOM",
         "audit": "Audit Done"
@@ -31614,7 +31614,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "AADQ-612",
-        "job_status": "READY FOR PICKUP",
+        "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "TOM",
         "audit": "Audit Done"
@@ -31709,7 +31709,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "AADQ-612",
-        "job_status": "READY FOR PICKUP",
+        "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "TOM",
         "audit": "Audit Done"
@@ -31728,7 +31728,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "AADQ-612",
-        "job_status": "TRANSMITTED",
+        "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "TOM",
         "audit": "Audit Done"
@@ -32374,7 +32374,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "AADQ-612",
-        "job_status": "READY FOR PICKUP",
+        "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "TOM",
         "audit": "Audit Done"
@@ -32393,7 +32393,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "AADQ-612",
-        "job_status": "READY FOR PICKUP",
+        "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "TOM",
         "audit": "Audit Done"
@@ -32450,7 +32450,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "AADQ-612",
-        "job_status": "READY FOR PICKUP",
+        "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "TOM",
         "audit": "Audit Done"
@@ -32469,7 +32469,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "AADQ-612",
-        "job_status": "READY FOR PICKUP",
+        "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "TOM",
         "audit": "Audit Done"
