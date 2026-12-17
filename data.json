@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 17:46:25",
+  "updated_at": "2026-12-17 18:16:23",
   "total_jobs": 249,
   "operations_list": [
     "4 HOLE",
@@ -27412,7 +27412,7 @@
         "mode": "SEA_40HC GER",
         "job_status": "FINAL",
         "tr": 2.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "SAT",
         "audit": "Audit Done"
       },
       {
@@ -27487,7 +27487,7 @@
         "person": "Khalil PL",
         "mode": "SEA_40HC HEN",
         "job_status": "AUDIT_CLEAR",
-        "tr": 0.0,
+        "tr": 14.0,
         "ship_seq": "CR_WEEK",
         "audit": "12-Dec-26"
       },
@@ -27507,7 +27507,7 @@
         "mode": "SEA_40HC GER",
         "job_status": "AUDIT_CLEAR",
         "tr": 0.0,
-        "ship_seq": "Added-3",
+        "ship_seq": "SAT",
         "audit": "10-Dec-26"
       },
       {
@@ -27519,13 +27519,13 @@
         "plan_ex": "17-Dec-26",
         "country": "CZECHIA",
         "order_qty": 400.0,
-        "pack": 394.0,
-        "short": 6.0,
-        "pl_lock": "DRAFT",
+        "pack": 292.0,
+        "short": 108.0,
+        "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC CZ",
         "job_status": "AUDIT_CLEAR",
-        "tr": 9.0,
+        "tr": 0.0,
         "ship_seq": "Removed",
         "audit": "12-Dec-26"
       },
@@ -27620,8 +27620,8 @@
         "person": "Khalil PL",
         "mode": "SEA_40HC CZ",
         "job_status": "AUDIT_CLEAR",
-        "tr": 33.0,
-        "ship_seq": "LATE_CRO",
+        "tr": 32.0,
+        "ship_seq": "SAT",
         "audit": "Audit Done"
       },
       {
@@ -27638,7 +27638,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC USA",
-        "job_status": "FINAL",
+        "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "15-Dec-26"
@@ -27659,7 +27659,7 @@
         "mode": "DAMCO_ 20ft",
         "job_status": "AUDIT_CLEAR",
         "tr": 0.0,
-        "ship_seq": "LST_WEEK",
+        "ship_seq": "SAT",
         "audit": "07-Dec-26"
       },
       {
@@ -27695,7 +27695,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC CAN",
-        "job_status": "FINAL",
+        "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "Audit Done"
@@ -27709,14 +27709,14 @@
         "plan_ex": "17-Dec-26",
         "country": "GERMANY",
         "order_qty": 1756.0,
-        "pack": 1430.0,
-        "short": 326.0,
+        "pack": 1526.0,
+        "short": 230.0,
         "pl_lock": "DRAFT",
         "person": "Waiting For End",
         "mode": "SEA_40HC GER",
         "job_status": "AUDIT_CLEAR",
-        "tr": 21.0,
-        "ship_seq": "LATE_CRO",
+        "tr": 13.0,
+        "ship_seq": "SAT",
         "audit": "Audit Done"
       },
       {
@@ -27772,8 +27772,8 @@
         "person": "Khalil PL",
         "mode": "SEA_40HC HEN",
         "job_status": "AUDIT_CLEAR",
-        "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "tr": 12.0,
+        "ship_seq": "SAT",
         "audit": "12-Dec-26"
       },
       {
@@ -27787,11 +27787,11 @@
         "order_qty": 5520.0,
         "pack": 5496.0,
         "short": 24.0,
-        "pl_lock": "DRAFT",
+        "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC CAN",
-        "job_status": "AUDIT_CLEAR",
-        "tr": 0.0,
+        "job_status": "FINAL",
+        "tr": 3.0,
         "ship_seq": "CR_WEEK",
         "audit": "Audit Done"
       },
@@ -27806,10 +27806,10 @@
         "order_qty": 1008.0,
         "pack": 1008.0,
         "short": 0.0,
-        "pl_lock": "DRAFT",
+        "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC CAN",
-        "job_status": "AUDIT_CLEAR",
+        "job_status": "FINAL",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "Audit Done"
@@ -27830,7 +27830,7 @@
         "mode": "SEA_40HC GER",
         "job_status": "AUDIT_CLEAR",
         "tr": 0.0,
-        "ship_seq": "Added-3",
+        "ship_seq": "SAT",
         "audit": "12-Dec-26"
       },
       {
@@ -27842,13 +27842,13 @@
         "plan_ex": "17-Dec-26",
         "country": "CZECHIA",
         "order_qty": 767.0,
-        "pack": 776.0,
-        "short": -9.0,
-        "pl_lock": "DRAFT",
+        "pack": 528.0,
+        "short": 239.0,
+        "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC CZ",
         "job_status": "FINAL",
-        "tr": 19.0,
+        "tr": 0.0,
         "ship_seq": "LATE_CRO",
         "audit": "Audit Done"
       },
@@ -27861,13 +27861,13 @@
         "plan_ex": "20-Dec-26",
         "country": "AUSTRALIA",
         "order_qty": 600.0,
-        "pack": 362.0,
-        "short": 238.0,
+        "pack": 610.0,
+        "short": -10.0,
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC AUS",
         "job_status": "FINAL",
-        "tr": 1.0,
+        "tr": 0.0,
         "ship_seq": "SAT",
         "audit": "07-Dec-26"
       },
@@ -27880,13 +27880,13 @@
         "plan_ex": "20-Dec-26",
         "country": "AUSTRALIA",
         "order_qty": 334.0,
-        "pack": 339.0,
-        "short": -5.0,
-        "pl_lock": "DRAFT",
+        "pack": 276.0,
+        "short": 58.0,
+        "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC AUS",
         "job_status": "AUDIT_CLEAR",
-        "tr": 6.0,
+        "tr": 2.0,
         "ship_seq": "SAT",
         "audit": "Audit Done"
       },
@@ -27904,7 +27904,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC CAN",
-        "job_status": "FINAL",
+        "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "Audit Done"
@@ -28019,7 +28019,7 @@
         "person": "OK",
         "mode": "AIR_PORT_17FT",
         "job_status": "FINAL",
-        "tr": 2.0,
+        "tr": 6.0,
         "ship_seq": "LST_WEEK",
         "audit": "07-Dec-26"
       },
@@ -28032,8 +28032,8 @@
         "plan_ex": "18-Dec-26",
         "country": "CANADA",
         "order_qty": 260.0,
-        "pack": 0.0,
-        "short": 260.0,
+        "pack": 260.0,
+        "short": 0.0,
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC CAN",
@@ -28172,7 +28172,7 @@
         "mode": "SEA_40HC GER",
         "job_status": "FINAL",
         "tr": 0.0,
-        "ship_seq": "Added-3",
+        "ship_seq": "SAT",
         "audit": "Audit Done"
       },
       {
@@ -28209,7 +28209,7 @@
         "person": "OK",
         "mode": "SEA_40HC HEN",
         "job_status": "FINAL",
-        "tr": 15.0,
+        "tr": 6.0,
         "ship_seq": "Added",
         "audit": "Audit Done"
       },
@@ -28265,8 +28265,8 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC HEN",
-        "job_status": "FINAL",
-        "tr": 5.0,
+        "job_status": "READY FOR PICKUP",
+        "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "Audit Done"
       },
@@ -28322,7 +28322,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC CZ",
-        "job_status": "FINAL",
+        "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "LATE_CRO",
         "audit": "Audit Done"
@@ -28381,7 +28381,7 @@
         "mode": "SEA_40HC GER",
         "job_status": "FINAL",
         "tr": 18.0,
-        "ship_seq": "LATE_CRO",
+        "ship_seq": "SAT",
         "audit": "Audit Done"
       },
       {
@@ -28400,7 +28400,7 @@
         "mode": "SEA_40HC GER",
         "job_status": "FINAL",
         "tr": 0.0,
-        "ship_seq": "LATE_CRO",
+        "ship_seq": "SAT",
         "audit": "Audit Done"
       },
       {
@@ -28438,7 +28438,7 @@
         "mode": "SEA_40HC GER",
         "job_status": "AUDIT_CLEAR",
         "tr": 11.0,
-        "ship_seq": "Added-3",
+        "ship_seq": "SAT",
         "audit": "05-Dec-26"
       },
       {
@@ -28457,7 +28457,7 @@
         "mode": "SEA_40HC GER",
         "job_status": "AUDIT_CLEAR",
         "tr": 13.0,
-        "ship_seq": "Added-3",
+        "ship_seq": "SAT",
         "audit": "Audit Done"
       },
       {
@@ -28495,7 +28495,7 @@
         "mode": "SEA_40HC USA",
         "job_status": "IN FINISHING",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "SAT",
         "audit": "12-Dec-26"
       },
       {
@@ -28514,7 +28514,7 @@
         "mode": "SEA_40HC USA",
         "job_status": "IN FINISHING",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "SAT",
         "audit": "07-Dec-26"
       },
       {
@@ -28533,7 +28533,7 @@
         "mode": "SEA_40HC GER",
         "job_status": "IN FINISHING",
         "tr": 0.0,
-        "ship_seq": "LATE_CRO",
+        "ship_seq": "SAT",
         "audit": "05-Dec-26"
       },
       {
@@ -28552,7 +28552,7 @@
         "mode": "SEA_40HC HEN",
         "job_status": "IN FINISHING",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "SAT",
         "audit": "10-Dec-26"
       },
       {
@@ -28571,7 +28571,7 @@
         "mode": "SEA_40HC USA",
         "job_status": "IN FINISHING",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "SAT",
         "audit": "10-Dec-26"
       },
       {
@@ -28590,7 +28590,7 @@
         "mode": "AIR_PORT_17FT",
         "job_status": "IN FINISHING",
         "tr": 0.0,
-        "ship_seq": "LST_WEEK",
+        "ship_seq": "SAT",
         "audit": "12-Dec-26"
       },
       {
@@ -28659,8 +28659,8 @@
         "plan_ex": "09-Jan-27",
         "country": "PANAMA",
         "order_qty": 354.0,
-        "pack": 0.0,
-        "short": 354.0,
+        "pack": 78.0,
+        "short": 276.0,
         "pl_lock": "DRAFT",
         "person": "Waiting For End",
         "mode": "SEA_40HC PAN",
@@ -28735,8 +28735,8 @@
         "plan_ex": "25-Dec-26",
         "country": "UNITED STATES",
         "order_qty": 1200.0,
-        "pack": 110.0,
-        "short": 1090.0,
+        "pack": 634.0,
+        "short": 566.0,
         "pl_lock": "DRAFT",
         "person": "Waiting For End",
         "mode": "SEA_40HC USA",
@@ -28761,7 +28761,7 @@
         "mode": "SEA_40HC GER",
         "job_status": "IN FINISHING",
         "tr": 0.0,
-        "ship_seq": "Added-3",
+        "ship_seq": "SAT",
         "audit": "12-Dec-26"
       },
       {
@@ -28780,7 +28780,7 @@
         "mode": "SEA_40HC GER",
         "job_status": "ON_AUDIT",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "SAT",
         "audit": "07-Dec-26"
       },
       {
@@ -28837,7 +28837,7 @@
         "mode": "DAMCO_ 20ft",
         "job_status": "ON_AUDIT",
         "tr": 20.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "SAT",
         "audit": "05-Dec-26"
       },
       {
@@ -28856,7 +28856,7 @@
         "mode": "SEA_40HC GER",
         "job_status": "ON_AUDIT",
         "tr": 38.0,
-        "ship_seq": "Added-3",
+        "ship_seq": "SAT",
         "audit": "07-Dec-26"
       },
       {
@@ -28967,7 +28967,7 @@
         "short": -6.0,
         "pl_lock": "DRAFT",
         "person": "Khalil PL",
-        "mode": "SEA_40HC CZ",
+        "mode": "DAMCO_ 20ft",
         "job_status": "ON_AUDIT",
         "tr": 6.0,
         "ship_seq": "CR_WEEK",
@@ -28986,7 +28986,7 @@
         "short": 0.0,
         "pl_lock": "DRAFT",
         "person": "Khalil PL",
-        "mode": "SEA_40HC CZ",
+        "mode": "DAMCO_ 20ft",
         "job_status": "ON_AUDIT",
         "tr": 1.0,
         "ship_seq": "LATE_CRO",
@@ -29046,7 +29046,7 @@
         "mode": "AIR_PORT_17FT",
         "job_status": "ON_AUDIT",
         "tr": 1.0,
-        "ship_seq": "LST_WEEK",
+        "ship_seq": "SAT",
         "audit": "07-Dec-26"
       },
       {
@@ -29065,7 +29065,7 @@
         "mode": "AIR_PORT_17FT",
         "job_status": "ON_AUDIT",
         "tr": 7.0,
-        "ship_seq": "LST_WEEK",
+        "ship_seq": "SAT",
         "audit": "07-Dec-26"
       },
       {
@@ -29081,9 +29081,9 @@
         "short": -1.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "SEA_40HC CZ",
+        "mode": "DAMCO_ 20ft",
         "job_status": "ON_AUDIT",
-        "tr": 0.0,
+        "tr": 6.0,
         "ship_seq": "LATE_CRO",
         "audit": "31-Dec-26"
       },
@@ -29331,7 +29331,7 @@
         "mode": "SEA_40HC GER",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
-        "ship_seq": "Added-3",
+        "ship_seq": "SAT",
         "audit": "Audit Done"
       },
       {
@@ -29350,7 +29350,7 @@
         "mode": "SEA_40HC GER",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
-        "ship_seq": "Added-3",
+        "ship_seq": "SAT",
         "audit": "Audit Done"
       },
       {
@@ -29577,7 +29577,7 @@
         "person": "OK",
         "mode": "SEA_40HC PAN",
         "job_status": "READY FOR PICKUP",
-        "tr": 10.0,
+        "tr": 9.0,
         "ship_seq": "SAT",
         "audit": "Audit Done"
       },
@@ -29825,7 +29825,7 @@
         "mode": "SEA_40HC GER",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
-        "ship_seq": "Added-3",
+        "ship_seq": "SAT",
         "audit": "Audit Done"
       },
       {
@@ -29863,7 +29863,7 @@
         "mode": "SEA_40HC GER",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
-        "ship_seq": "LATE_CRO",
+        "ship_seq": "SAT",
         "audit": "Audit Done"
       },
       {
@@ -30014,7 +30014,7 @@
         "person": "OK",
         "mode": "SEA_40HC HEN",
         "job_status": "READY FOR PICKUP",
-        "tr": 12.0,
+        "tr": 0.0,
         "ship_seq": "LST_WEEK",
         "audit": "Audit Done"
       },
@@ -30319,7 +30319,7 @@
         "mode": "SEA_40HC GER",
         "job_status": "READY FOR PICKUP",
         "tr": 1.0,
-        "ship_seq": "LATE_CRO",
+        "ship_seq": "SAT",
         "audit": "Audit Done"
       },
       {
@@ -30338,7 +30338,7 @@
         "mode": "SEA_40HC GER",
         "job_status": "READY FOR PICKUP",
         "tr": 1.0,
-        "ship_seq": "LATE_CRO",
+        "ship_seq": "SAT",
         "audit": "Audit Done"
       },
       {
@@ -30426,13 +30426,13 @@
         "plan_ex": "17-Dec-26",
         "country": "CZECHIA",
         "order_qty": 2695.0,
-        "pack": 2722.0,
-        "short": -27.0,
-        "pl_lock": "DRAFT",
+        "pack": 2748.0,
+        "short": -53.0,
+        "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC CZ",
         "job_status": "READY FOR PICKUP",
-        "tr": 23.0,
+        "tr": 0.0,
         "ship_seq": "LATE_CRO",
         "audit": "Audit Done"
       },
@@ -30547,7 +30547,7 @@
         "mode": "SEA_40HC GER",
         "job_status": "READY FOR PICKUP",
         "tr": 9.0,
-        "ship_seq": "LATE_CRO",
+        "ship_seq": "SAT",
         "audit": "Audit Done"
       },
       {
@@ -30585,7 +30585,7 @@
         "mode": "SEA_40HC GER",
         "job_status": "READY FOR PICKUP",
         "tr": 15.0,
-        "ship_seq": "LATE_CRO",
+        "ship_seq": "SAT",
         "audit": "Audit Done"
       },
       {
@@ -31021,7 +31021,7 @@
         "person": "Khalil PL",
         "mode": "SEA_40HC HEN",
         "job_status": "ON_AUDIT",
-        "tr": 0.0,
+        "tr": 7.0,
         "ship_seq": "CR_WEEK",
         "audit": "12-Dec-26"
       },
@@ -31079,7 +31079,7 @@
         "mode": "AIR_PORT_17FT",
         "job_status": "RESCREEN",
         "tr": 25.0,
-        "ship_seq": "LST_WEEK",
+        "ship_seq": "SAT",
         "audit": "07-Dec-26"
       },
       {
@@ -31095,7 +31095,7 @@
         "short": 54.0,
         "pl_lock": "DRAFT",
         "person": "Khalil PL",
-        "mode": "SEA_40HC CZ",
+        "mode": "DAMCO_ 20ft",
         "job_status": "RESCREEN",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
@@ -31116,7 +31116,7 @@
         "person": "Khalil PL",
         "mode": "SEA_40HC USA",
         "job_status": "RESCREEN",
-        "tr": 4.0,
+        "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "07-Dec-26"
       },
@@ -31136,7 +31136,7 @@
         "mode": "SEA_40HC HEN",
         "job_status": "RESCREEN",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "SAT",
         "audit": "07-Dec-26"
       },
       {
@@ -31155,7 +31155,7 @@
         "mode": "SEA_40HC CZ",
         "job_status": "RESCREEN",
         "tr": 1.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "SAT",
         "audit": "07-Dec-26"
       },
       {
@@ -31174,7 +31174,7 @@
         "mode": "SEA_40HC USA",
         "job_status": "RESCREEN",
         "tr": 63.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "SAT",
         "audit": "12-Dec-26"
       },
       {
@@ -31193,7 +31193,7 @@
         "mode": "SEA_40HC USA",
         "job_status": "RESCREEN",
         "tr": 66.0,
-        "ship_seq": "Added",
+        "ship_seq": "SAT",
         "audit": "05-Dec-26"
       },
       {
