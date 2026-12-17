@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 14:16:24",
+  "updated_at": "2026-12-17 14:31:29",
   "total_jobs": 249,
   "operations_list": [
     "4 HOLE",
@@ -27467,7 +27467,7 @@
         "pl_lock": "DRAFT",
         "person": "Khalil PL",
         "mode": "SEA_40HC GER",
-        "job_status": "IN FINISHING",
+        "job_status": "ON_AUDIT",
         "tr": 13.0,
         "ship_seq": "Added-3",
         "audit": "07-Dec-26"
@@ -27581,7 +27581,7 @@
         "pl_lock": "DRAFT",
         "person": "Khalil PL",
         "mode": "SEA_40HC CAN",
-        "job_status": "IN FINISHING",
+        "job_status": "ON_AUDIT",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "07-Dec-26"
@@ -28493,7 +28493,7 @@
         "pl_lock": "DRAFT",
         "person": "Khalil PL",
         "mode": "AIR_PORT_17FT",
-        "job_status": "IN FINISHING",
+        "job_status": "ON_AUDIT",
         "tr": 1.0,
         "ship_seq": "LST_WEEK",
         "audit": "07-Dec-26"
@@ -28531,7 +28531,7 @@
         "pl_lock": "DRAFT",
         "person": "Khalil PL",
         "mode": "AIR_PORT_17FT",
-        "job_status": "RESCREEN",
+        "job_status": "ON_AUDIT",
         "tr": 7.0,
         "ship_seq": "LST_WEEK",
         "audit": "07-Dec-26"
