@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 01:16:26",
+  "updated_at": "2026-12-18 01:31:36",
   "total_jobs": 249,
   "operations_list": [
     "4 HOLE",
@@ -27944,7 +27944,7 @@
         "mode": "DAMCO_ 20ft",
         "job_status": "AUDIT_CLEAR",
         "tr": 22.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "FRID",
         "audit": "05-Dec-26"
       },
       {
@@ -28476,7 +28476,7 @@
         "mode": "DAMCO_ 20ft",
         "job_status": "AUDIT_CLEAR",
         "tr": 3.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "FRID",
         "audit": "07-Dec-26"
       },
       {
@@ -28704,7 +28704,7 @@
         "mode": "DAMCO_ 20ft",
         "job_status": "AUDIT_CLEAR",
         "tr": 25.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "FRID",
         "audit": "Audit Done"
       },
       {
@@ -28742,7 +28742,7 @@
         "mode": "DAMCO_ 20ft",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "FRID",
         "audit": "31-Dec-26"
       },
       {
@@ -28797,7 +28797,7 @@
         "pl_lock": "DRAFT",
         "person": "OK",
         "mode": "SEA_40HC HEN",
-        "job_status": "AUDIT_CLEAR",
+        "job_status": "FINAL",
         "tr": 12.0,
         "ship_seq": "CR_WEEK",
         "audit": "12-Dec-26"
@@ -28875,7 +28875,7 @@
         "mode": "DAMCO_ 20ft",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "FRID",
         "audit": "12-Dec-26"
       },
       {
@@ -28892,7 +28892,7 @@
         "pl_lock": "DRAFT",
         "person": "OK",
         "mode": "SEA_40HC USA",
-        "job_status": "AUDIT_CLEAR",
+        "job_status": "FINAL",
         "tr": 18.0,
         "ship_seq": "CR_WEEK",
         "audit": "12-Dec-26"
