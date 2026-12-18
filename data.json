@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 10:16:24",
+  "updated_at": "2026-12-18 10:31:24",
   "total_jobs": 249,
   "operations_list": [
     "4 HOLE",
@@ -27374,7 +27374,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "Added",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -27431,7 +27431,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "",
         "audit": "07-Dec-26"
       },
       {
@@ -27469,7 +27469,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "",
         "audit": "07-Dec-26"
       },
       {
@@ -27488,7 +27488,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "",
         "audit": "07-Dec-26"
       },
       {
@@ -27564,7 +27564,7 @@
         "mode": "SEA_40HC PAN",
         "job_status": "AUDIT_CLEAR",
         "tr": 9.0,
-        "ship_seq": "SAT",
+        "ship_seq": "Removed",
         "audit": "12-Dec-26"
       },
       {
@@ -27583,7 +27583,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "Added",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -27602,7 +27602,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "Added",
+        "ship_seq": "",
         "audit": "08-Dec-26"
       },
       {
@@ -27640,7 +27640,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "",
         "audit": "15-Dec-26"
       },
       {
@@ -27697,7 +27697,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -27735,7 +27735,7 @@
         "mode": "SEA_40HC PAN",
         "job_status": "FINAL",
         "tr": 1.0,
-        "ship_seq": "SAT",
+        "ship_seq": "Removed",
         "audit": "12-Dec-26"
       },
       {
@@ -27773,7 +27773,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "",
         "audit": "07-Dec-26"
       },
       {
@@ -27792,7 +27792,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -27811,7 +27811,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -27849,7 +27849,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "LATE_CRO",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -27906,7 +27906,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -27925,7 +27925,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "",
         "audit": "12-Dec-26"
       },
       {
@@ -27963,7 +27963,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "",
         "audit": "12-Dec-26"
       },
       {
@@ -28001,7 +28001,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "",
         "audit": "07-Dec-26"
       },
       {
@@ -28039,7 +28039,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -28077,7 +28077,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "",
         "audit": "12-Dec-26"
       },
       {
@@ -28134,7 +28134,7 @@
         "mode": "SEA_40HC PAN",
         "job_status": "FINAL",
         "tr": 2.0,
-        "ship_seq": "SAT",
+        "ship_seq": "Removed",
         "audit": "Audit Done"
       },
       {
@@ -28153,7 +28153,7 @@
         "mode": "SEA_40HC PAN",
         "job_status": "FINAL",
         "tr": 0.0,
-        "ship_seq": "SAT",
+        "ship_seq": "Removed",
         "audit": "Audit Done"
       },
       {
@@ -28191,7 +28191,7 @@
         "mode": "SEA_40HC PAN",
         "job_status": "FINAL",
         "tr": 0.0,
-        "ship_seq": "SAT",
+        "ship_seq": "Removed",
         "audit": "-"
       },
       {
@@ -28210,7 +28210,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "Added",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -28248,7 +28248,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -28267,7 +28267,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -28286,7 +28286,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -28305,7 +28305,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "LATE_CRO",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -28324,7 +28324,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "LATE_CRO",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -28343,7 +28343,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "LATE_CRO",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -28362,7 +28362,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "LATE_CRO",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -28609,7 +28609,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "",
         "audit": "07-Dec-26"
       },
       {
@@ -28761,7 +28761,7 @@
         "mode": "SEA_40HC PAN",
         "job_status": "IN FINISHING",
         "tr": 0.0,
-        "ship_seq": "SAT",
+        "ship_seq": "Removed",
         "audit": "10-Dec-26"
       },
       {
@@ -28780,7 +28780,7 @@
         "mode": "SEA_40HC PAN",
         "job_status": "IN FINISHING",
         "tr": 0.0,
-        "ship_seq": "SAT",
+        "ship_seq": "Removed",
         "audit": "10-Dec-26"
       },
       {
@@ -28799,7 +28799,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "",
         "audit": "12-Dec-26"
       },
       {
@@ -28837,7 +28837,7 @@
         "mode": "SEA_40HC PAN",
         "job_status": "IN FINISHING",
         "tr": 0.0,
-        "ship_seq": "SAT",
+        "ship_seq": "Removed",
         "audit": "17-Dec-26"
       },
       {
@@ -28894,7 +28894,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "",
         "audit": "12-Dec-26"
       },
       {
@@ -28913,7 +28913,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "",
         "audit": "07-Dec-26"
       },
       {
@@ -28970,7 +28970,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "",
         "audit": "05-Dec-26"
       },
       {
@@ -28989,7 +28989,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "",
         "audit": "10-Dec-26"
       },
       {
@@ -29008,7 +29008,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "",
         "audit": "10-Dec-26"
       },
       {
@@ -29027,7 +29027,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "",
         "audit": "12-Dec-26"
       },
       {
@@ -29084,7 +29084,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "",
         "audit": "12-Dec-26"
       },
       {
@@ -29122,7 +29122,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "SAT",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -29141,7 +29141,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -29160,7 +29160,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "LATE_CRO",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -29179,7 +29179,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "LATE_CRO",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -29198,7 +29198,7 @@
         "mode": "SEA_40HC PAN",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
-        "ship_seq": "SAT",
+        "ship_seq": "Removed",
         "audit": "08-Dec-26"
       },
       {
@@ -29369,7 +29369,7 @@
         "mode": "SEA_40HC PAN",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
-        "ship_seq": "SAT",
+        "ship_seq": "Removed",
         "audit": "Audit Done"
       },
       {
@@ -29426,7 +29426,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -29445,7 +29445,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "Added",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -29464,7 +29464,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "Added",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -29483,7 +29483,7 @@
         "mode": "SEA_40HC PAN",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
-        "ship_seq": "SAT",
+        "ship_seq": "Removed",
         "audit": "-"
       },
       {
@@ -29502,7 +29502,7 @@
         "mode": "SEA_40HC PAN",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
-        "ship_seq": "SAT",
+        "ship_seq": "Removed",
         "audit": "Audit Done"
       },
       {
@@ -29521,7 +29521,7 @@
         "mode": "SEA_40HC PAN",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
-        "ship_seq": "SAT",
+        "ship_seq": "Removed",
         "audit": "Audit Done"
       },
       {
@@ -29540,7 +29540,7 @@
         "mode": "SEA_40HC PAN",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
-        "ship_seq": "SAT",
+        "ship_seq": "Removed",
         "audit": "Audit Done"
       },
       {
@@ -29559,7 +29559,7 @@
         "mode": "SEA_40HC PAN",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
-        "ship_seq": "SAT",
+        "ship_seq": "Removed",
         "audit": "-"
       },
       {
@@ -29578,7 +29578,7 @@
         "mode": "SEA_40HC PAN",
         "job_status": "READY FOR PICKUP",
         "tr": 5.0,
-        "ship_seq": "SAT",
+        "ship_seq": "Removed",
         "audit": "Audit Done"
       },
       {
@@ -29597,7 +29597,7 @@
         "mode": "SEA_40HC PAN",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
-        "ship_seq": "SAT",
+        "ship_seq": "Removed",
         "audit": "-"
       },
       {
@@ -29616,7 +29616,7 @@
         "mode": "SEA_40HC PAN",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
-        "ship_seq": "SAT",
+        "ship_seq": "Removed",
         "audit": "-"
       },
       {
@@ -29635,7 +29635,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -29654,7 +29654,7 @@
         "mode": "SEA_40HC PAN",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
-        "ship_seq": "SAT",
+        "ship_seq": "Removed",
         "audit": "Audit Done"
       },
       {
@@ -29673,7 +29673,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -29692,7 +29692,7 @@
         "mode": "SEA_40HC PAN",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
-        "ship_seq": "SAT",
+        "ship_seq": "Removed",
         "audit": "-"
       },
       {
@@ -29711,7 +29711,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "LATE_CRO",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -29730,7 +29730,7 @@
         "mode": "SEA_40HC PAN",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
-        "ship_seq": "SAT",
+        "ship_seq": "Removed",
         "audit": "-"
       },
       {
@@ -29749,7 +29749,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "LATE_CRO",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -29768,7 +29768,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -29882,7 +29882,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "LATE_CRO",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -29901,7 +29901,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "LATE_CRO",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -29920,7 +29920,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "LATE_CRO",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -29939,7 +29939,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -29958,7 +29958,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "LATE_CRO",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -29996,7 +29996,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "LST_WEEK",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -30015,7 +30015,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "LST_WEEK",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -30034,7 +30034,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "",
         "audit": "08-Dec-26"
       },
       {
@@ -30053,7 +30053,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -30072,7 +30072,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -30091,7 +30091,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -30110,7 +30110,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -30129,7 +30129,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -30148,7 +30148,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -30205,7 +30205,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "LATE_CRO",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -30224,7 +30224,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "LATE_CRO",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -30243,7 +30243,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "LATE_CRO",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -30262,7 +30262,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "LATE_CRO",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -30300,7 +30300,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "LATE_CRO",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -30357,7 +30357,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "LATE_CRO",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -30376,7 +30376,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "LATE_CRO",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -30395,7 +30395,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "LATE_CRO",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -30414,7 +30414,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "LATE_CRO",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -30433,7 +30433,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "LATE_CRO",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -30452,7 +30452,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "LATE_CRO",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -30471,7 +30471,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "LATE_CRO",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -30490,7 +30490,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "LATE_CRO",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -30509,7 +30509,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "LATE_CRO",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -30566,7 +30566,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "LATE_CRO",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -30604,7 +30604,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "LATE_CRO",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -30623,7 +30623,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "LATE_CRO",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -30642,7 +30642,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "LATE_CRO",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -30718,7 +30718,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "LATE_CRO",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -30737,7 +30737,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "LATE_CRO",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -30756,7 +30756,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "LATE_CRO",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -30775,7 +30775,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "LATE_CRO",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -30794,7 +30794,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "LATE_CRO",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -30813,7 +30813,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "LATE_CRO",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -30832,7 +30832,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "LATE_CRO",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -30851,7 +30851,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "LATE_CRO",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -30870,7 +30870,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "LATE_CRO",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -30889,7 +30889,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "Added",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -30927,7 +30927,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "Added",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -30946,7 +30946,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "Added",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -30965,7 +30965,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "Added",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -30984,7 +30984,7 @@
         "mode": "",
         "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "Added",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
