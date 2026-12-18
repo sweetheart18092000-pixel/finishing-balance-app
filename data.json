@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 16:31:23",
+  "updated_at": "2026-12-18 17:16:24",
   "total_jobs": 249,
   "operations_list": [
     "4 HOLE",
@@ -27365,7 +27365,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "DAMCO_ 20ft",
-        "job_status": "FINAL",
+        "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "FRID",
         "audit": "Audit Done"
@@ -27422,7 +27422,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "DAMCO_ 20ft",
-        "job_status": "FINAL",
+        "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "FRID",
         "audit": "Audit Done"
@@ -27474,10 +27474,10 @@
         "plan_ex": "24-Dec-26",
         "country": "GERMANY",
         "order_qty": 791.0,
-        "pack": 791.0,
-        "short": 0.0,
+        "pack": 602.0,
+        "short": 189.0,
         "pl_lock": "LOCK",
-        "person": "Khalil PL",
+        "person": "OK",
         "mode": "SEA_40HC GER",
         "job_status": "FINAL",
         "tr": 1.0,
@@ -27498,7 +27498,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC GER",
-        "job_status": "FINAL",
+        "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "FRID",
         "audit": "Audit Done"
@@ -27517,7 +27517,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC GER",
-        "job_status": "FINAL",
+        "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "FRID",
         "audit": "Audit Done"
@@ -27612,7 +27612,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC GER",
-        "job_status": "FINAL",
+        "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "FRID",
         "audit": "Audit Done"
@@ -27631,7 +27631,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC GER",
-        "job_status": "FINAL",
+        "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "FRID",
         "audit": "Audit Done"
@@ -27688,7 +27688,7 @@
         "pl_lock": "DRAFT",
         "person": "Khalil PL",
         "mode": "SEA_40HC GER",
-        "job_status": "AUDIT_CLEAR",
+        "job_status": "FINAL",
         "tr": 2.0,
         "ship_seq": "FRID",
         "audit": "Audit Done"
@@ -28353,7 +28353,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC GER",
-        "job_status": "FINAL",
+        "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "FRID",
         "audit": "Audit Done"
@@ -28747,10 +28747,10 @@
         "plan_ex": "30-Dec-26",
         "country": "PANAMA",
         "order_qty": 825.0,
-        "pack": 836.0,
-        "short": -11.0,
+        "pack": 700.0,
+        "short": 125.0,
         "pl_lock": "LOCK",
-        "person": "Khalil PL",
+        "person": "OK",
         "mode": "SEA_40HC PAN",
         "job_status": "AUDIT_CLEAR",
         "tr": 0.0,
