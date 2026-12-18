@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 10:01:37",
+  "updated_at": "2026-12-18 10:16:24",
   "total_jobs": 249,
   "operations_list": [
     "4 HOLE",
@@ -28020,7 +28020,7 @@
         "mode": "AIR_PORT_17FT",
         "job_status": "FINAL",
         "tr": 0.0,
-        "ship_seq": "LST_WEEK",
+        "ship_seq": "FRID",
         "audit": "07-Dec-26"
       },
       {
@@ -28419,7 +28419,7 @@
         "mode": "AIR_PORT_17FT",
         "job_status": "FINAL",
         "tr": 1.0,
-        "ship_seq": "TOM",
+        "ship_seq": "FRID",
         "audit": "Audit Done"
       },
       {
@@ -29977,7 +29977,7 @@
         "mode": "AIR_PORT_17FT",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
-        "ship_seq": "LST_WEEK",
+        "ship_seq": "FRID",
         "audit": "Audit Done"
       },
       {
@@ -30908,7 +30908,7 @@
         "mode": "AIR_PORT_17FT",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
-        "ship_seq": "TOM",
+        "ship_seq": "FRID",
         "audit": "Audit Done"
       },
       {
@@ -31152,7 +31152,7 @@
         "short": 16.0,
         "pl_lock": "DRAFT",
         "person": "Khalil PL",
-        "mode": "SEA_40HC CZ",
+        "mode": "DAMCO_ 20ft",
         "job_status": "ON_AUDIT",
         "tr": 1.0,
         "ship_seq": "SAT",
