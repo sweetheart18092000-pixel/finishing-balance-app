@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 17:16:24",
+  "updated_at": "2026-12-19 11:01:24",
   "total_jobs": 249,
   "operations_list": [
     "4 HOLE",
@@ -27329,7 +27329,7 @@
         "mode": "AIR_PORT_17FT",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
-        "ship_seq": "FRID",
+        "ship_seq": "SAT",
         "audit": "Audit Done"
       },
       {
@@ -27348,7 +27348,7 @@
         "mode": "AIR_PORT_17FT",
         "job_status": "FINAL",
         "tr": 1.0,
-        "ship_seq": "FRID",
+        "ship_seq": "SAT",
         "audit": "Audit Done"
       },
       {
@@ -27365,9 +27365,9 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "DAMCO_ 20ft",
-        "job_status": "READY FOR PICKUP",
+        "job_status": "TRANSMITTED",
         "tr": 0.0,
-        "ship_seq": "FRID",
+        "ship_seq": "SAT",
         "audit": "Audit Done"
       },
       {
@@ -27403,9 +27403,9 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "DAMCO_ 20ft",
-        "job_status": "READY FOR PICKUP",
+        "job_status": "TRANSMITTED",
         "tr": 0.0,
-        "ship_seq": "FRID",
+        "ship_seq": "SAT",
         "audit": "Audit Done"
       },
       {
@@ -27422,9 +27422,9 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "DAMCO_ 20ft",
-        "job_status": "READY FOR PICKUP",
+        "job_status": "TRANSMITTED",
         "tr": 0.0,
-        "ship_seq": "FRID",
+        "ship_seq": "SAT",
         "audit": "Audit Done"
       },
       {
@@ -27443,7 +27443,7 @@
         "mode": "AIR_PORT_17FT",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
-        "ship_seq": "FRID",
+        "ship_seq": "SAT",
         "audit": "Audit Done"
       },
       {
@@ -27462,7 +27462,7 @@
         "mode": "AIR_PORT_17FT",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
-        "ship_seq": "FRID",
+        "ship_seq": "SAT",
         "audit": "Audit Done"
       },
       {
@@ -27474,14 +27474,14 @@
         "plan_ex": "24-Dec-26",
         "country": "GERMANY",
         "order_qty": 791.0,
-        "pack": 602.0,
-        "short": 189.0,
+        "pack": 791.0,
+        "short": 0.0,
         "pl_lock": "LOCK",
-        "person": "OK",
-        "mode": "SEA_40HC GER",
-        "job_status": "FINAL",
+        "person": "Khalil PL",
+        "mode": "",
+        "job_status": "SHIPPED",
         "tr": 1.0,
-        "ship_seq": "FRID",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -27496,11 +27496,11 @@
         "pack": 1658.0,
         "short": 98.0,
         "pl_lock": "LOCK",
-        "person": "OK",
-        "mode": "SEA_40HC GER",
-        "job_status": "READY FOR PICKUP",
+        "person": "Waiting For End",
+        "mode": "",
+        "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "FRID",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -27515,11 +27515,11 @@
         "pack": 347.0,
         "short": 12.0,
         "pl_lock": "LOCK",
-        "person": "OK",
-        "mode": "SEA_40HC GER",
-        "job_status": "READY FOR PICKUP",
+        "person": "Waiting For End",
+        "mode": "",
+        "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "FRID",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -27607,14 +27607,14 @@
         "plan_ex": "24-Dec-26",
         "country": "GERMANY",
         "order_qty": 994.0,
-        "pack": 1020.0,
-        "short": -26.0,
+        "pack": 981.0,
+        "short": 13.0,
         "pl_lock": "LOCK",
-        "person": "OK",
-        "mode": "SEA_40HC GER",
-        "job_status": "READY FOR PICKUP",
+        "person": "Khalil PL",
+        "mode": "",
+        "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "FRID",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -27629,11 +27629,11 @@
         "pack": 920.0,
         "short": 12.0,
         "pl_lock": "LOCK",
-        "person": "OK",
-        "mode": "SEA_40HC GER",
-        "job_status": "READY FOR PICKUP",
+        "person": "Waiting For End",
+        "mode": "",
+        "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "FRID",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -27652,7 +27652,7 @@
         "mode": "DAMCO_ 20ft",
         "job_status": "TRANSMITTED",
         "tr": 0.0,
-        "ship_seq": "FRID",
+        "ship_seq": "SAT",
         "audit": "Audit Done"
       },
       {
@@ -27671,7 +27671,7 @@
         "mode": "DAMCO_ 20ft",
         "job_status": "TRANSMITTED",
         "tr": 0.0,
-        "ship_seq": "FRID",
+        "ship_seq": "SAT",
         "audit": "Audit Done"
       },
       {
@@ -27687,10 +27687,10 @@
         "short": 2.0,
         "pl_lock": "DRAFT",
         "person": "Khalil PL",
-        "mode": "SEA_40HC GER",
-        "job_status": "FINAL",
+        "mode": "",
+        "job_status": "SHIPPED",
         "tr": 2.0,
-        "ship_seq": "FRID",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -27710,7 +27710,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 5.0,
         "ship_seq": "SAT",
-        "audit": "12-Dec-26"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J65707",
@@ -27729,7 +27729,7 @@
         "job_status": "IN FINISHING",
         "tr": 0.0,
         "ship_seq": "SAT",
-        "audit": "12-Dec-26"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J67655",
@@ -27745,10 +27745,10 @@
         "pl_lock": "DRAFT",
         "person": "Khalil PL",
         "mode": "SAT_PICK",
-        "job_status": "IN FINISHING",
+        "job_status": "AUDIT_CLEAR",
         "tr": 3.0,
         "ship_seq": "SAT",
-        "audit": "14-Dec-26"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J67707",
@@ -27786,7 +27786,7 @@
         "job_status": "IN FINISHING",
         "tr": 0.0,
         "ship_seq": "SAT",
-        "audit": "11-Dec-26"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J66353",
@@ -27801,11 +27801,11 @@
         "short": 22.0,
         "pl_lock": "DRAFT",
         "person": "Khalil PL",
-        "mode": "SEA_40HC GER",
+        "mode": "",
         "job_status": "IN FINISHING",
         "tr": 0.0,
-        "ship_seq": "FRID",
-        "audit": "12-Dec-26"
+        "ship_seq": "",
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J66692",
@@ -27824,7 +27824,7 @@
         "job_status": "IN FINISHING",
         "tr": 0.0,
         "ship_seq": "SAT",
-        "audit": "10-Dec-26"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J66965",
@@ -28162,10 +28162,10 @@
         "short": 212.0,
         "pl_lock": "DRAFT",
         "person": "Khalil PL",
-        "mode": "SEA_40HC CZ",
+        "mode": "",
         "job_status": "AUDIT_CLEAR",
         "tr": 0.0,
-        "ship_seq": "Removed",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -28181,10 +28181,10 @@
         "short": -3.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "SEA_40HC CZ",
+        "mode": "",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
-        "ship_seq": "Removed",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -28219,10 +28219,10 @@
         "short": -12.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "SEA_40HC GER",
+        "mode": "",
         "job_status": "AUDIT_CLEAR",
         "tr": 0.0,
-        "ship_seq": "Removed",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -28242,7 +28242,7 @@
         "job_status": "IN FINISHING",
         "tr": 0.0,
         "ship_seq": "SAT",
-        "audit": "07-Dec-26"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J65688",
@@ -28261,7 +28261,7 @@
         "job_status": "ON_AUDIT",
         "tr": 1.0,
         "ship_seq": "SAT",
-        "audit": "07-Dec-26"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J68579",
@@ -28280,7 +28280,7 @@
         "job_status": "ON_AUDIT",
         "tr": 7.0,
         "ship_seq": "SAT",
-        "audit": "07-Dec-26"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J67423",
@@ -28299,7 +28299,7 @@
         "job_status": "ON_AUDIT",
         "tr": 10.0,
         "ship_seq": "SAT",
-        "audit": "05-Dec-26"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J65498",
@@ -28318,7 +28318,7 @@
         "job_status": "ON_AUDIT",
         "tr": 17.0,
         "ship_seq": "SAT",
-        "audit": "07-Dec-26"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J65465",
@@ -28332,11 +28332,11 @@
         "pack": 356.0,
         "short": 0.0,
         "pl_lock": "LOCK",
-        "person": "OK",
-        "mode": "SEA_40HC GER",
-        "job_status": "READY FOR PICKUP",
+        "person": "Waiting For End",
+        "mode": "",
+        "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "FRID",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -28351,11 +28351,11 @@
         "pack": 2038.0,
         "short": -38.0,
         "pl_lock": "LOCK",
-        "person": "OK",
-        "mode": "SEA_40HC GER",
-        "job_status": "READY FOR PICKUP",
+        "person": "Waiting For End",
+        "mode": "",
+        "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "FRID",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -28370,11 +28370,11 @@
         "pack": 757.0,
         "short": -14.0,
         "pl_lock": "LOCK",
-        "person": "OK",
-        "mode": "SEA_40HC GER",
-        "job_status": "READY FOR PICKUP",
+        "person": "Waiting For End",
+        "mode": "",
+        "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "FRID",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -28389,11 +28389,11 @@
         "pack": 195.0,
         "short": 5.0,
         "pl_lock": "LOCK",
-        "person": "OK",
-        "mode": "SEA_40HC GER",
-        "job_status": "READY FOR PICKUP",
+        "person": "Waiting For End",
+        "mode": "",
+        "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "FRID",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -28409,10 +28409,10 @@
         "short": 295.0,
         "pl_lock": "DRAFT",
         "person": "Waiting For End",
-        "mode": "SEA_40HC GER",
+        "mode": "",
         "job_status": "IN FINISHING",
         "tr": 1.0,
-        "ship_seq": "Removed",
+        "ship_seq": "",
         "audit": "12-Dec-26"
       },
       {
@@ -28429,10 +28429,10 @@
         "pl_lock": "DRAFT",
         "person": "Khalil PL",
         "mode": "SAT_PICK",
-        "job_status": "ON_AUDIT",
+        "job_status": "AUDIT_CLEAR",
         "tr": 3.0,
         "ship_seq": "SAT",
-        "audit": "14-Dec-26"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J67365",
@@ -28446,11 +28446,11 @@
         "pack": 206.0,
         "short": -6.0,
         "pl_lock": "LOCK",
-        "person": "OK",
-        "mode": "SEA_40HC GER",
-        "job_status": "READY FOR PICKUP",
+        "person": "Waiting For End",
+        "mode": "",
+        "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "FRID",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -28465,11 +28465,11 @@
         "pack": 853.0,
         "short": -22.0,
         "pl_lock": "LOCK",
-        "person": "OK",
-        "mode": "SEA_40HC GER",
-        "job_status": "READY FOR PICKUP",
+        "person": "Waiting For End",
+        "mode": "",
+        "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "FRID",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -28484,11 +28484,11 @@
         "pack": 1694.0,
         "short": -32.0,
         "pl_lock": "LOCK",
-        "person": "OK",
-        "mode": "SEA_40HC GER",
-        "job_status": "READY FOR PICKUP",
+        "person": "Waiting For End",
+        "mode": "",
+        "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "FRID",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -28503,11 +28503,11 @@
         "pack": 725.0,
         "short": -22.0,
         "pl_lock": "LOCK",
-        "person": "OK",
-        "mode": "SEA_40HC GER",
-        "job_status": "READY FOR PICKUP",
+        "person": "Waiting For End",
+        "mode": "",
+        "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "FRID",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -28522,11 +28522,11 @@
         "pack": 1120.0,
         "short": 11.0,
         "pl_lock": "LOCK",
-        "person": "OK",
-        "mode": "SEA_40HC GER",
-        "job_status": "READY FOR PICKUP",
+        "person": "Waiting For End",
+        "mode": "",
+        "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "FRID",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -28541,11 +28541,11 @@
         "pack": 856.0,
         "short": -20.0,
         "pl_lock": "LOCK",
-        "person": "OK",
-        "mode": "SEA_40HC GER",
-        "job_status": "READY FOR PICKUP",
+        "person": "Waiting For End",
+        "mode": "",
+        "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "FRID",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -28560,11 +28560,11 @@
         "pack": 526.0,
         "short": -6.0,
         "pl_lock": "LOCK",
-        "person": "OK",
-        "mode": "SEA_40HC GER",
-        "job_status": "READY FOR PICKUP",
+        "person": "Waiting For End",
+        "mode": "",
+        "job_status": "SHIPPED",
         "tr": 1.0,
-        "ship_seq": "FRID",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -28580,10 +28580,10 @@
         "short": 74.0,
         "pl_lock": "DRAFT",
         "person": "OK",
-        "mode": "SEA_40HC GER",
+        "mode": "DAMCO_ 20ft",
         "job_status": "READY FOR PICKUP",
         "tr": 8.0,
-        "ship_seq": "FRID",
+        "ship_seq": "SAT",
         "audit": "Audit Done"
       },
       {
@@ -28598,11 +28598,11 @@
         "pack": 1209.0,
         "short": -9.0,
         "pl_lock": "LOCK",
-        "person": "OK",
-        "mode": "SEA_40HC GER",
-        "job_status": "READY FOR PICKUP",
+        "person": "Waiting For End",
+        "mode": "",
+        "job_status": "SHIPPED",
         "tr": 0.0,
-        "ship_seq": "FRID",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -28621,8 +28621,8 @@
         "mode": "AIR_PORT_17FT",
         "job_status": "ON_AUDIT",
         "tr": 21.0,
-        "ship_seq": "FRID",
-        "audit": "07-Dec-26"
+        "ship_seq": "SAT",
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J66604",
@@ -28695,10 +28695,10 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "DAMCO_ 20ft",
-        "job_status": "ON_AUDIT",
+        "job_status": "FINAL",
         "tr": 13.0,
-        "ship_seq": "FRID",
-        "audit": "12-Dec-26"
+        "ship_seq": "SAT",
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J65801",
@@ -28713,11 +28713,11 @@
         "short": 72.0,
         "pl_lock": "DRAFT",
         "person": "Waiting For End",
-        "mode": "SEA_40HC HEN",
+        "mode": "",
         "job_status": "IN FINISHING",
         "tr": 0.0,
-        "ship_seq": "Removed",
-        "audit": "05-Dec-26"
+        "ship_seq": "",
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J66698",
@@ -28751,7 +28751,7 @@
         "short": 125.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "SEA_40HC PAN",
+        "mode": "",
         "job_status": "AUDIT_CLEAR",
         "tr": 0.0,
         "ship_seq": "Removed",
@@ -28770,7 +28770,7 @@
         "short": 27.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "SEA_40HC PAN",
+        "mode": "",
         "job_status": "FINAL",
         "tr": 1.0,
         "ship_seq": "Removed",
@@ -28789,7 +28789,7 @@
         "short": -15.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "SEA_40HC PAN",
+        "mode": "",
         "job_status": "FINAL",
         "tr": 2.0,
         "ship_seq": "Removed",
@@ -28808,7 +28808,7 @@
         "short": 32.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "SEA_40HC PAN",
+        "mode": "",
         "job_status": "FINAL",
         "tr": 0.0,
         "ship_seq": "Removed",
@@ -28827,7 +28827,7 @@
         "short": -48.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "SEA_40HC PAN",
+        "mode": "",
         "job_status": "FINAL",
         "tr": 0.0,
         "ship_seq": "Removed",
@@ -28846,11 +28846,11 @@
         "short": 348.0,
         "pl_lock": "DRAFT",
         "person": "Waiting For End",
-        "mode": "SEA_40HC PAN",
+        "mode": "",
         "job_status": "IN FINISHING",
         "tr": 0.0,
         "ship_seq": "Removed",
-        "audit": "10-Dec-26"
+        "audit": "28-Dec-26"
       },
       {
         "job_no": "J66166",
@@ -28865,11 +28865,11 @@
         "short": 691.0,
         "pl_lock": "DRAFT",
         "person": "Waiting For End",
-        "mode": "SEA_40HC PAN",
+        "mode": "",
         "job_status": "IN FINISHING",
         "tr": 0.0,
         "ship_seq": "Removed",
-        "audit": "10-Dec-26"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J66155",
@@ -28884,11 +28884,11 @@
         "short": 0.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "SEA_40HC PAN",
+        "mode": "",
         "job_status": "IN FINISHING",
         "tr": 0.0,
         "ship_seq": "Removed",
-        "audit": "17-Dec-26"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J66159",
@@ -28903,7 +28903,7 @@
         "short": -28.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "SEA_40HC PAN",
+        "mode": "",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "Removed",
@@ -28922,7 +28922,7 @@
         "short": -22.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "SEA_40HC PAN",
+        "mode": "",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "Removed",
@@ -28941,7 +28941,7 @@
         "short": -22.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "SEA_40HC PAN",
+        "mode": "",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "Removed",
@@ -28960,7 +28960,7 @@
         "short": 0.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "SEA_40HC PAN",
+        "mode": "",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "Removed",
@@ -28979,7 +28979,7 @@
         "short": -13.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "SEA_40HC PAN",
+        "mode": "",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "Removed",
@@ -28998,7 +28998,7 @@
         "short": -5.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "SEA_40HC PAN",
+        "mode": "",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "Removed",
@@ -29017,7 +29017,7 @@
         "short": -5.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "SEA_40HC PAN",
+        "mode": "",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "Removed",
@@ -29036,7 +29036,7 @@
         "short": -97.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "SEA_40HC PAN",
+        "mode": "",
         "job_status": "READY FOR PICKUP",
         "tr": 2.0,
         "ship_seq": "Removed",
@@ -29055,7 +29055,7 @@
         "short": -56.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "SEA_40HC PAN",
+        "mode": "",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "Removed",
@@ -29074,7 +29074,7 @@
         "short": 11.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "SEA_40HC PAN",
+        "mode": "",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "Removed",
@@ -29093,7 +29093,7 @@
         "short": -2.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "SEA_40HC PAN",
+        "mode": "",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "Removed",
@@ -29112,7 +29112,7 @@
         "short": 4.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "SEA_40HC PAN",
+        "mode": "",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "Removed",
@@ -29131,7 +29131,7 @@
         "short": -14.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "SEA_40HC PAN",
+        "mode": "",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "Removed",
@@ -29153,8 +29153,8 @@
         "mode": "DAMCO_ 20ft",
         "job_status": "ON_AUDIT",
         "tr": 0.0,
-        "ship_seq": "FRID",
-        "audit": "12-Dec-26"
+        "ship_seq": "SAT",
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J66581",
@@ -29170,10 +29170,10 @@
         "pl_lock": "DRAFT",
         "person": "Khalil PL",
         "mode": "SEA_40HC USA",
-        "job_status": "ON_AUDIT",
+        "job_status": "AUDIT_CLEAR",
         "tr": 0.0,
         "ship_seq": "SAT",
-        "audit": "10-Dec-26"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J67658",
@@ -29192,7 +29192,7 @@
         "job_status": "ON_AUDIT",
         "tr": 0.0,
         "ship_seq": "SAT",
-        "audit": "07-Dec-26"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J67317",
@@ -29211,7 +29211,7 @@
         "job_status": "ON_AUDIT",
         "tr": 3.0,
         "ship_seq": "SAT",
-        "audit": "07-Dec-26"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J67404",
@@ -29226,11 +29226,11 @@
         "short": 38.0,
         "pl_lock": "DRAFT",
         "person": "Khalil PL",
-        "mode": "SEA_40HC GER",
+        "mode": "",
         "job_status": "RESCREEN",
         "tr": 38.0,
-        "ship_seq": "FRID",
-        "audit": "07-Dec-26"
+        "ship_seq": "",
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J66769",
@@ -29245,10 +29245,10 @@
         "short": -127.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "SEA_40HC USA",
+        "mode": "",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
-        "ship_seq": "Removed",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
@@ -29264,10 +29264,10 @@
         "short": -7.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "SEA_40HC USA",
+        "mode": "",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
-        "ship_seq": "Removed",
+        "ship_seq": "",
         "audit": "Audit Done"
       },
       {
