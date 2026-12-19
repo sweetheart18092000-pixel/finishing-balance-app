@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 12:31:42",
+  "updated_at": "2026-12-19 12:46:25",
   "total_jobs": 249,
   "operations_list": [
     "4 HOLE",
@@ -27947,7 +27947,7 @@
         "pl_lock": "DRAFT",
         "person": "Khalil PL",
         "mode": "TBD",
-        "job_status": "IN FINISHING",
+        "job_status": "ON_AUDIT",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "21-Dec-26"
@@ -27966,7 +27966,7 @@
         "pl_lock": "DRAFT",
         "person": "Khalil PL",
         "mode": "TBD",
-        "job_status": "IN FINISHING",
+        "job_status": "ON_AUDIT",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "21-Dec-26"
@@ -30227,7 +30227,7 @@
         "pl_lock": "DRAFT",
         "person": "OK",
         "mode": "DAMCO_ 20ft",
-        "job_status": "READY FOR PICKUP",
+        "job_status": "AUDIT_CLEAR",
         "tr": 8.0,
         "ship_seq": "SAT",
         "audit": "Audit Done"
