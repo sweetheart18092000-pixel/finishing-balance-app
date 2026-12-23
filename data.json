@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 21:16:25",
+  "updated_at": "2026-12-23 22:16:24",
   "total_jobs": 249,
   "operations_list": [
     "4 HOLE",
@@ -27685,9 +27685,9 @@
         "pack": 1433.0,
         "short": 18.0,
         "pl_lock": "DRAFT",
-        "person": "Khalil PL",
+        "person": "OK",
         "mode": "SEA_40HC USA",
-        "job_status": "AUDIT_CLEAR",
+        "job_status": "FINAL",
         "tr": 6.0,
         "ship_seq": "TODAY",
         "audit": "-"
@@ -28200,7 +28200,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC USA",
-        "job_status": "FINAL",
+        "job_status": "READY FOR PICKUP",
         "tr": 11.0,
         "ship_seq": "TODAY",
         "audit": "-"
@@ -28409,7 +28409,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC CZ",
-        "job_status": "FINAL",
+        "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "TODAY",
         "audit": "-"
