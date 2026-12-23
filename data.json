@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 21:01:24",
+  "updated_at": "2026-12-23 21:16:25",
   "total_jobs": 249,
   "operations_list": [
     "4 HOLE",
@@ -27799,7 +27799,7 @@
         "pack": 1249.0,
         "short": 23.0,
         "pl_lock": "DRAFT",
-        "person": "Khalil PL",
+        "person": "OK",
         "mode": "",
         "job_status": "AUDIT_CLEAR",
         "tr": 18.0,
@@ -27990,10 +27990,10 @@
         "short": 0.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "SEA_40HC PAN",
+        "mode": "",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "Removed",
         "audit": "-"
       },
       {
@@ -28047,10 +28047,10 @@
         "short": -48.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "SEA_40HC PAN",
+        "mode": "",
         "job_status": "FINAL",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "Removed",
         "audit": "-"
       },
       {
@@ -28066,10 +28066,10 @@
         "short": 26.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "SEA_40HC PAN",
+        "mode": "",
         "job_status": "FINAL",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "Removed",
         "audit": "-"
       },
       {
@@ -28085,10 +28085,10 @@
         "short": -15.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "SEA_40HC PAN",
+        "mode": "",
         "job_status": "FINAL",
         "tr": 2.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "Removed",
         "audit": "-"
       },
       {
@@ -28104,10 +28104,10 @@
         "short": 27.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "SEA_40HC PAN",
+        "mode": "",
         "job_status": "FINAL",
         "tr": 1.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "Removed",
         "audit": "-"
       },
       {
@@ -29016,10 +29016,10 @@
         "short": 348.0,
         "pl_lock": "DRAFT",
         "person": "Waiting For End",
-        "mode": "SEA_40HC PAN",
+        "mode": "",
         "job_status": "IN FINISHING",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "Removed",
         "audit": "-"
       },
       {
@@ -29757,10 +29757,10 @@
         "short": 102.0,
         "pl_lock": "DRAFT",
         "person": "Khalil PL",
-        "mode": "SEA_40HC PAN",
+        "mode": "",
         "job_status": "QMP REQ",
         "tr": 9.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "Removed",
         "audit": "-"
       },
       {
@@ -30365,10 +30365,10 @@
         "short": -19.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "SEA_40HC PAN",
+        "mode": "",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "Removed",
         "audit": "-"
       },
       {
@@ -30384,10 +30384,10 @@
         "short": -28.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "SEA_40HC PAN",
+        "mode": "",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "Removed",
         "audit": "-"
       },
       {
@@ -30403,10 +30403,10 @@
         "short": -22.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "SEA_40HC PAN",
+        "mode": "",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "Removed",
         "audit": "-"
       },
       {
@@ -30422,10 +30422,10 @@
         "short": -5.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "SEA_40HC PAN",
+        "mode": "",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "Removed",
         "audit": "-"
       },
       {
@@ -30441,10 +30441,10 @@
         "short": -22.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "SEA_40HC PAN",
+        "mode": "",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "Removed",
         "audit": "-"
       },
       {
@@ -30460,10 +30460,10 @@
         "short": -14.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "SEA_40HC PAN",
+        "mode": "",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "Removed",
         "audit": "-"
       },
       {
@@ -30479,10 +30479,10 @@
         "short": 4.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "SEA_40HC PAN",
+        "mode": "",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "Removed",
         "audit": "-"
       },
       {
@@ -30498,10 +30498,10 @@
         "short": -5.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "SEA_40HC PAN",
+        "mode": "",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "Removed",
         "audit": "-"
       },
       {
@@ -30517,10 +30517,10 @@
         "short": -2.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "SEA_40HC PAN",
+        "mode": "",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "Removed",
         "audit": "-"
       },
       {
@@ -30536,10 +30536,10 @@
         "short": 0.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "SEA_40HC PAN",
+        "mode": "",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "Removed",
         "audit": "-"
       },
       {
@@ -30555,10 +30555,10 @@
         "short": -13.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "SEA_40HC PAN",
+        "mode": "",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "Removed",
         "audit": "-"
       },
       {
@@ -30574,10 +30574,10 @@
         "short": -56.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "SEA_40HC PAN",
+        "mode": "",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "Removed",
         "audit": "-"
       },
       {
@@ -30593,10 +30593,10 @@
         "short": -48.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "SEA_40HC PAN",
+        "mode": "",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "Removed",
         "audit": "-"
       },
       {
@@ -30612,10 +30612,10 @@
         "short": 11.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "SEA_40HC PAN",
+        "mode": "",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "Removed",
         "audit": "-"
       },
       {
