@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 18:01:24",
+  "updated_at": "2026-12-23 18:16:23",
   "total_jobs": 249,
   "operations_list": [
     "4 HOLE",
@@ -27763,7 +27763,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC USA",
-        "job_status": "FINAL",
+        "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "TODAY",
         "audit": "Audit Done"
@@ -28123,7 +28123,7 @@
         "short": -7.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "AIR_PORT_17FT",
+        "mode": "KN-8614",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "SAT",
@@ -30631,7 +30631,7 @@
         "short": -10.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "AIR_PORT_17FT",
+        "mode": "KN-8614",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "SAT",
@@ -30650,7 +30650,7 @@
         "short": -26.0,
         "pl_lock": "LOCK",
         "person": "OK",
-        "mode": "AIR_PORT_17FT",
+        "mode": "KN-8614",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "SAT",
