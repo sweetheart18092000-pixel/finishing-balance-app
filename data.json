@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 18:46:25",
+  "updated_at": "2026-12-23 19:05:13",
   "total_jobs": 249,
   "operations_list": [
     "4 HOLE",
@@ -28200,7 +28200,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC USA",
-        "job_status": "AUDIT_CLEAR",
+        "job_status": "FINAL",
         "tr": 11.0,
         "ship_seq": "TODAY",
         "audit": "-"
@@ -28409,7 +28409,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC CZ",
-        "job_status": "AUDIT_CLEAR",
+        "job_status": "FINAL",
         "tr": 0.0,
         "ship_seq": "TODAY",
         "audit": "-"
@@ -28677,7 +28677,7 @@
         "mode": "DAMCO_ 20ft",
         "job_status": "ON_AUDIT",
         "tr": 17.0,
-        "ship_seq": "Today",
+        "ship_seq": "CR_WEEK",
         "audit": "-"
       },
       {
@@ -30691,7 +30691,7 @@
         "mode": "SEA_40HC USA",
         "job_status": "ON_AUDIT",
         "tr": 20.0,
-        "ship_seq": "TODAY",
+        "ship_seq": "CR_WEEK",
         "audit": "-"
       },
       {
