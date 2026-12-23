@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 22:16:24",
+  "updated_at": "2026-12-23 23:01:24",
   "total_jobs": 249,
   "operations_list": [
     "4 HOLE",
@@ -27386,7 +27386,7 @@
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "TODAY",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67709",
@@ -27405,7 +27405,7 @@
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "TODAY",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67645",
@@ -27424,7 +27424,7 @@
         "job_status": "FINAL",
         "tr": 0.0,
         "ship_seq": "Today",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67404",
@@ -27443,7 +27443,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 14.0,
         "ship_seq": "Removed",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67570",
@@ -27462,7 +27462,7 @@
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "Removed",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67628",
@@ -27481,7 +27481,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 19.0,
         "ship_seq": "Removed",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67687",
@@ -27500,7 +27500,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 10.0,
         "ship_seq": "Today",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67565",
@@ -27517,9 +27517,9 @@
         "person": "Khalil PL",
         "mode": "",
         "job_status": "AUDIT_CLEAR",
-        "tr": 3.0,
+        "tr": 2.0,
         "ship_seq": "Removed",
-        "audit": "-"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J67636",
@@ -27538,7 +27538,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 17.0,
         "ship_seq": "Removed",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67600",
@@ -27557,7 +27557,7 @@
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "Today",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67461",
@@ -27576,7 +27576,7 @@
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "TODAY",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67624",
@@ -27595,7 +27595,7 @@
         "job_status": "FINAL",
         "tr": 0.0,
         "ship_seq": "Removed",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67586",
@@ -27614,7 +27614,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 1.0,
         "ship_seq": "Removed",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66019",
@@ -27633,7 +27633,7 @@
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "SAT",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67947",
@@ -27650,9 +27650,9 @@
         "person": "Khalil PL",
         "mode": "SEA_40HC USA",
         "job_status": "AUDIT_CLEAR",
-        "tr": 17.0,
+        "tr": 16.0,
         "ship_seq": "TODAY",
-        "audit": "-"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J67599",
@@ -27671,7 +27671,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 10.0,
         "ship_seq": "Removed",
-        "audit": "-"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J67710",
@@ -27682,15 +27682,15 @@
         "plan_ex": "01-Jan-27",
         "country": "UNITED STATES",
         "order_qty": 1451.0,
-        "pack": 1433.0,
-        "short": 18.0,
-        "pl_lock": "DRAFT",
+        "pack": 1312.0,
+        "short": 139.0,
+        "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC USA",
         "job_status": "FINAL",
-        "tr": 6.0,
+        "tr": 0.0,
         "ship_seq": "TODAY",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67562",
@@ -27709,7 +27709,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 0.0,
         "ship_seq": "Removed",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67719",
@@ -27728,7 +27728,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67584",
@@ -27747,7 +27747,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 0.0,
         "ship_seq": "Removed",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67662",
@@ -27766,7 +27766,7 @@
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "TODAY",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J65801",
@@ -27785,7 +27785,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 18.0,
         "ship_seq": "Removed",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66346",
@@ -27796,15 +27796,15 @@
         "plan_ex": "24-Dec-26",
         "country": "GERMANY",
         "order_qty": 1272.0,
-        "pack": 1249.0,
-        "short": 23.0,
-        "pl_lock": "DRAFT",
+        "pack": 1016.0,
+        "short": 256.0,
+        "pl_lock": "LOCK",
         "person": "OK",
         "mode": "",
         "job_status": "AUDIT_CLEAR",
-        "tr": 18.0,
+        "tr": 1.0,
         "ship_seq": "Removed",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67660",
@@ -27823,7 +27823,7 @@
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "TODAY",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66692",
@@ -27834,15 +27834,15 @@
         "plan_ex": "25-Dec-26",
         "country": "UNITED STATES",
         "order_qty": 3358.0,
-        "pack": 3016.0,
-        "short": 342.0,
+        "pack": 3438.0,
+        "short": -80.0,
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC HEN",
         "job_status": "AUDIT_CLEAR",
-        "tr": 1.0,
+        "tr": 0.0,
         "ship_seq": "CR_WEEK",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J65780",
@@ -27861,7 +27861,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67403",
@@ -27880,7 +27880,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 10.0,
         "ship_seq": "Removed",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67561",
@@ -27918,7 +27918,7 @@
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67714",
@@ -27937,7 +27937,7 @@
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "TODAY",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67380",
@@ -27956,7 +27956,7 @@
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "Removed",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67559",
@@ -27975,7 +27975,7 @@
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "Removed",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66155",
@@ -27994,7 +27994,7 @@
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "Removed",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67468",
@@ -28013,7 +28013,7 @@
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66420",
@@ -28032,7 +28032,7 @@
         "job_status": "",
         "tr": 0.0,
         "ship_seq": "",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66302",
@@ -28070,7 +28070,7 @@
         "job_status": "FINAL",
         "tr": 0.0,
         "ship_seq": "Removed",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66297",
@@ -28089,7 +28089,7 @@
         "job_status": "FINAL",
         "tr": 2.0,
         "ship_seq": "Removed",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66158",
@@ -28108,7 +28108,7 @@
         "job_status": "FINAL",
         "tr": 1.0,
         "ship_seq": "Removed",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J65359",
@@ -28127,7 +28127,7 @@
         "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "SAT",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J65498",
@@ -28146,7 +28146,7 @@
         "job_status": "FINAL",
         "tr": 0.0,
         "ship_seq": "TODAY",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66139",
@@ -28165,7 +28165,7 @@
         "job_status": "READY FOR PICKUP",
         "tr": 12.0,
         "ship_seq": "TODAY",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67317",
@@ -28184,7 +28184,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 24.0,
         "ship_seq": "SAT",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67661",
@@ -28201,9 +28201,9 @@
         "person": "OK",
         "mode": "SEA_40HC USA",
         "job_status": "READY FOR PICKUP",
-        "tr": 11.0,
+        "tr": 0.0,
         "ship_seq": "TODAY",
-        "audit": "-"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J65946",
@@ -28222,7 +28222,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 5.0,
         "ship_seq": "CR_WEEK",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67515",
@@ -28239,9 +28239,9 @@
         "person": "Khalil PL",
         "mode": "DAMCO_ 20ft",
         "job_status": "AUDIT_CLEAR",
-        "tr": 7.0,
+        "tr": 0.0,
         "ship_seq": "Today",
-        "audit": "-"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J67388",
@@ -28252,15 +28252,15 @@
         "plan_ex": "24-Dec-26",
         "country": "CZECHIA",
         "order_qty": 1065.0,
-        "pack": 1057.0,
-        "short": 8.0,
+        "pack": 880.0,
+        "short": 185.0,
         "pl_lock": "DRAFT",
-        "person": "Khalil PL",
+        "person": "OK",
         "mode": "SEA_40HC CZ",
-        "job_status": "AUDIT_CLEAR",
-        "tr": 26.0,
+        "job_status": "FINAL",
+        "tr": 12.0,
         "ship_seq": "TODAY",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67649",
@@ -28279,7 +28279,7 @@
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "TODAY",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67723",
@@ -28298,7 +28298,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67423",
@@ -28317,7 +28317,7 @@
         "job_status": "",
         "tr": 0.0,
         "ship_seq": "",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67440",
@@ -28336,7 +28336,7 @@
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "TODAY",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67595",
@@ -28355,7 +28355,7 @@
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "TODAY",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67477",
@@ -28366,15 +28366,15 @@
         "plan_ex": "01-Jan-27",
         "country": "UNITED STATES",
         "order_qty": 5266.0,
-        "pack": 5356.0,
-        "short": -90.0,
+        "pack": 5386.0,
+        "short": -120.0,
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC USA",
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "TODAY",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67761",
@@ -28393,7 +28393,7 @@
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "TODAY",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J65545",
@@ -28412,7 +28412,7 @@
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "TODAY",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67459",
@@ -28431,7 +28431,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 21.0,
         "ship_seq": "TODAY",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67569",
@@ -28448,9 +28448,9 @@
         "person": "Khalil PL",
         "mode": "SEA_40HC CZ",
         "job_status": "AUDIT_CLEAR",
-        "tr": 5.0,
+        "tr": 11.0,
         "ship_seq": "TODAY",
-        "audit": "-"
+        "audit": "14-Dec-26"
       },
       {
         "job_no": "J67593",
@@ -28469,7 +28469,7 @@
         "job_status": "FINAL",
         "tr": 0.0,
         "ship_seq": "Removed",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67447",
@@ -28488,7 +28488,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 0.0,
         "ship_seq": "TODAY",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66020",
@@ -28507,7 +28507,7 @@
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "TODAY",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67499",
@@ -28518,15 +28518,15 @@
         "plan_ex": "01-Jan-27",
         "country": "UNITED STATES",
         "order_qty": 1545.0,
-        "pack": 1473.0,
-        "short": 72.0,
-        "pl_lock": "DRAFT",
+        "pack": 1372.0,
+        "short": 173.0,
+        "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC USA",
         "job_status": "FINAL",
-        "tr": 8.0,
+        "tr": 0.0,
         "ship_seq": "TODAY",
-        "audit": "-"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J67386",
@@ -28545,7 +28545,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 0.0,
         "ship_seq": "Removed",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67370",
@@ -28562,9 +28562,9 @@
         "person": "Khalil PL",
         "mode": "SEA_40HC CZ",
         "job_status": "AUDIT_CLEAR",
-        "tr": 6.0,
+        "tr": 0.0,
         "ship_seq": "TODAY",
-        "audit": "-"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J65817",
@@ -28583,7 +28583,7 @@
         "job_status": "FINAL",
         "tr": 1.0,
         "ship_seq": "TODAY",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J65510",
@@ -28602,7 +28602,7 @@
         "job_status": "FINAL",
         "tr": 1.0,
         "ship_seq": "Today",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66928",
@@ -28621,7 +28621,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66000",
@@ -28640,7 +28640,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 7.0,
         "ship_seq": "TODAY",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67760",
@@ -28659,7 +28659,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 17.0,
         "ship_seq": "TODAY",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67373",
@@ -28678,7 +28678,7 @@
         "job_status": "ON_AUDIT",
         "tr": 17.0,
         "ship_seq": "CR_WEEK",
-        "audit": "-"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J67583",
@@ -28697,7 +28697,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 6.0,
         "ship_seq": "CR_WEEK",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67475",
@@ -28716,7 +28716,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 0.0,
         "ship_seq": "Removed",
-        "audit": "-"
+        "audit": "14-Dec-26"
       },
       {
         "job_no": "J67557",
@@ -28735,7 +28735,7 @@
         "job_status": "IN FINISHING",
         "tr": 1.0,
         "ship_seq": "Removed",
-        "audit": "-"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J67721",
@@ -28754,7 +28754,7 @@
         "job_status": "IN FINISHING",
         "tr": 19.0,
         "ship_seq": "CR_WEEK",
-        "audit": "-"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J67659",
@@ -28773,7 +28773,7 @@
         "job_status": "IN FINISHING",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
-        "audit": "-"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J67486",
@@ -28792,7 +28792,7 @@
         "job_status": "IN FINISHING",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
-        "audit": "-"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J68717",
@@ -28811,7 +28811,7 @@
         "job_status": "FINAL",
         "tr": 9.0,
         "ship_seq": "TODAY",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J65922",
@@ -28830,7 +28830,7 @@
         "job_status": "FINAL",
         "tr": 0.0,
         "ship_seq": "TODAY",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67446",
@@ -28849,7 +28849,7 @@
         "job_status": "ON_AUDIT",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
-        "audit": "-"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J67964",
@@ -28868,7 +28868,7 @@
         "job_status": "IN FINISHING",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
-        "audit": "-"
+        "audit": "28-Dec-26"
       },
       {
         "job_no": "J65707",
@@ -28887,7 +28887,7 @@
         "job_status": "IN FINISHING",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
-        "audit": "-"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J67759",
@@ -28906,7 +28906,7 @@
         "job_status": "IN FINISHING",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
-        "audit": "-"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J68651",
@@ -28925,7 +28925,7 @@
         "job_status": "IN FINISHING",
         "tr": 1.0,
         "ship_seq": "CR_WEEK",
-        "audit": "-"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J66117",
@@ -28944,7 +28944,7 @@
         "job_status": "ON_AUDIT",
         "tr": 10.0,
         "ship_seq": "CR_WEEK",
-        "audit": "-"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J67466",
@@ -28963,7 +28963,7 @@
         "job_status": "IN FINISHING",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
-        "audit": "-"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J67453",
@@ -28982,7 +28982,7 @@
         "job_status": "IN FINISHING",
         "tr": 0.0,
         "ship_seq": "Removed",
-        "audit": "-"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J67464",
@@ -29001,7 +29001,7 @@
         "job_status": "IN FINISHING",
         "tr": 0.0,
         "ship_seq": "Removed",
-        "audit": "-"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J66156",
@@ -29020,7 +29020,7 @@
         "job_status": "IN FINISHING",
         "tr": 0.0,
         "ship_seq": "Removed",
-        "audit": "-"
+        "audit": "28-Dec-26"
       },
       {
         "job_no": "J67369",
@@ -29037,9 +29037,9 @@
         "person": "Waiting For End",
         "mode": "DAMCO_ 20ft",
         "job_status": "IN FINISHING",
-        "tr": 34.0,
+        "tr": 2.0,
         "ship_seq": "CR_WEEK",
-        "audit": "-"
+        "audit": "14-Dec-26"
       },
       {
         "job_no": "J67598",
@@ -29058,7 +29058,7 @@
         "job_status": "IN FINISHING",
         "tr": 0.0,
         "ship_seq": "Removed",
-        "audit": "-"
+        "audit": "14-Dec-26"
       },
       {
         "job_no": "J67328",
@@ -29077,7 +29077,7 @@
         "job_status": "IN FINISHING",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
-        "audit": "-"
+        "audit": "14-Dec-26"
       },
       {
         "job_no": "J67630",
@@ -29096,7 +29096,7 @@
         "job_status": "IN FINISHING",
         "tr": 0.0,
         "ship_seq": "Removed",
-        "audit": "-"
+        "audit": "24-Dec-26"
       },
       {
         "job_no": "J67962",
@@ -29115,7 +29115,7 @@
         "job_status": "IN FINISHING",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
-        "audit": "-"
+        "audit": "17-Dec-26"
       },
       {
         "job_no": "J66969",
@@ -29134,7 +29134,7 @@
         "job_status": "ON_AUDIT",
         "tr": 0.0,
         "ship_seq": "Removed",
-        "audit": "-"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J67375",
@@ -29153,7 +29153,7 @@
         "job_status": "IN FINISHING",
         "tr": 0.0,
         "ship_seq": "Removed",
-        "audit": "-"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J67590",
@@ -29172,7 +29172,7 @@
         "job_status": "IN FINISHING",
         "tr": 0.0,
         "ship_seq": "Removed",
-        "audit": "-"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J67567",
@@ -29191,7 +29191,7 @@
         "job_status": "IN FINISHING",
         "tr": 0.0,
         "ship_seq": "Removed",
-        "audit": "-"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J67389",
@@ -29210,7 +29210,7 @@
         "job_status": "IN FINISHING",
         "tr": 0.0,
         "ship_seq": "Removed",
-        "audit": "-"
+        "audit": "24-Dec-26"
       },
       {
         "job_no": "J68580",
@@ -29229,7 +29229,7 @@
         "job_status": "IN FINISHING",
         "tr": 0.0,
         "ship_seq": "Removed",
-        "audit": "-"
+        "audit": "24-Dec-26"
       },
       {
         "job_no": "J68565",
@@ -29248,7 +29248,7 @@
         "job_status": "IN FINISHING",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
-        "audit": "-"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J67700",
@@ -29267,7 +29267,7 @@
         "job_status": "IN FINISHING",
         "tr": 0.0,
         "ship_seq": "Removed",
-        "audit": "-"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J66756",
@@ -29286,7 +29286,7 @@
         "job_status": "IN FINISHING",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
-        "audit": "-"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J66353",
@@ -29305,7 +29305,7 @@
         "job_status": "IN FINISHING",
         "tr": 0.0,
         "ship_seq": "Removed",
-        "audit": "-"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J66578",
@@ -29324,7 +29324,7 @@
         "job_status": "IN FINISHING",
         "tr": 1.0,
         "ship_seq": "CR_WEEK",
-        "audit": "-"
+        "audit": "12-Dec-26"
       },
       {
         "job_no": "J67467",
@@ -29343,7 +29343,7 @@
         "job_status": "IN FINISHING",
         "tr": 5.0,
         "ship_seq": "CR_WEEK",
-        "audit": "-"
+        "audit": "14-Dec-26"
       },
       {
         "job_no": "J67712",
@@ -29362,7 +29362,7 @@
         "job_status": "IN FINISHING",
         "tr": 1.0,
         "ship_seq": "CR_WEEK",
-        "audit": "-"
+        "audit": "10-Dec-26"
       },
       {
         "job_no": "J67405",
@@ -29381,7 +29381,7 @@
         "job_status": "IN FINISHING",
         "tr": 0.0,
         "ship_seq": "Removed",
-        "audit": "-"
+        "audit": "12-Dec-26"
       },
       {
         "job_no": "J65529",
@@ -29400,7 +29400,7 @@
         "job_status": "IN FINISHING",
         "tr": 0.0,
         "ship_seq": "Removed",
-        "audit": "-"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J67528",
@@ -29419,7 +29419,7 @@
         "job_status": "ON_AUDIT",
         "tr": 15.0,
         "ship_seq": "CR_WEEK",
-        "audit": "-"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J67762",
@@ -29438,7 +29438,7 @@
         "job_status": "ON_AUDIT",
         "tr": 17.0,
         "ship_seq": "CR_WEEK",
-        "audit": "-"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J67713",
@@ -29455,9 +29455,9 @@
         "person": "Khalil PL",
         "mode": "SEA_40HC HEN",
         "job_status": "AUDIT_CLEAR",
-        "tr": 4.0,
+        "tr": 3.0,
         "ship_seq": "CR_WEEK",
-        "audit": "-"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J67395",
@@ -29476,7 +29476,7 @@
         "job_status": "ON_AUDIT",
         "tr": 0.0,
         "ship_seq": "Removed",
-        "audit": "-"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J65770",
@@ -29495,7 +29495,7 @@
         "job_status": "ON_AUDIT",
         "tr": 12.0,
         "ship_seq": "CR_WEEK",
-        "audit": "-"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J67963",
@@ -29514,7 +29514,7 @@
         "job_status": "ON_AUDIT",
         "tr": 8.0,
         "ship_seq": "CR_WEEK",
-        "audit": "-"
+        "audit": "18-Dec-26"
       },
       {
         "job_no": "J67519",
@@ -29531,9 +29531,9 @@
         "person": "Khalil PL",
         "mode": "DAMCO_ 20ft",
         "job_status": "AUDIT_CLEAR",
-        "tr": 5.0,
+        "tr": 18.0,
         "ship_seq": "Today",
-        "audit": "-"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J68716",
@@ -29552,7 +29552,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 1.0,
         "ship_seq": "TODAY",
-        "audit": "-"
+        "audit": "01-Jan-27"
       },
       {
         "job_no": "J67707",
@@ -29571,7 +29571,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 31.0,
         "ship_seq": "TODAY",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67376",
@@ -29590,7 +29590,7 @@
         "job_status": "ON_AUDIT",
         "tr": 7.0,
         "ship_seq": "Removed",
-        "audit": "-"
+        "audit": "10-Dec-26"
       },
       {
         "job_no": "J67758",
@@ -29607,9 +29607,9 @@
         "person": "Khalil PL",
         "mode": "AIR_PORT_17FT",
         "job_status": "AUDIT_CLEAR",
-        "tr": 4.0,
+        "tr": 0.0,
         "ship_seq": "CR_WEEK",
-        "audit": "-"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J67392",
@@ -29625,10 +29625,10 @@
         "pl_lock": "DRAFT",
         "person": "Khalil PL",
         "mode": "",
-        "job_status": "QMP REQ",
+        "job_status": "AUDIT_CLEAR",
         "tr": 2.0,
         "ship_seq": "Removed",
-        "audit": "-"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J65768",
@@ -29647,7 +29647,7 @@
         "job_status": "AUDIT_CLEAR",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
-        "audit": "-"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J67715",
@@ -29661,12 +29661,12 @@
         "pack": 4570.0,
         "short": 85.0,
         "pl_lock": "DRAFT",
-        "person": "Khalil PL",
+        "person": "OK",
         "mode": "SEA_40HC USA",
-        "job_status": "AUDIT_CLEAR",
+        "job_status": "FINAL",
         "tr": 16.0,
         "ship_seq": "TODAY",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67438",
@@ -29685,7 +29685,7 @@
         "job_status": "QMP REQ",
         "tr": 16.0,
         "ship_seq": "CR_WEEK",
-        "audit": "-"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J65688",
@@ -29704,7 +29704,7 @@
         "job_status": "ON_AUDIT",
         "tr": 1.0,
         "ship_seq": "Removed",
-        "audit": "-"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J68579",
@@ -29723,7 +29723,7 @@
         "job_status": "ON_AUDIT",
         "tr": 7.0,
         "ship_seq": "Removed",
-        "audit": "-"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J67479",
@@ -29739,10 +29739,10 @@
         "pl_lock": "DRAFT",
         "person": "Khalil PL",
         "mode": "SEA_40HC HEN",
-        "job_status": "QMP REQ",
-        "tr": 9.0,
+        "job_status": "AUDIT_CLEAR",
+        "tr": 0.0,
         "ship_seq": "CR_WEEK",
-        "audit": "-"
+        "audit": "11-Dec-26"
       },
       {
         "job_no": "J66166",
@@ -29758,10 +29758,10 @@
         "pl_lock": "DRAFT",
         "person": "Khalil PL",
         "mode": "",
-        "job_status": "QMP REQ",
+        "job_status": "AUDIT_CLEAR",
         "tr": 9.0,
         "ship_seq": "Removed",
-        "audit": "-"
+        "audit": "21-Dec-26"
       },
       {
         "job_no": "J67387",
@@ -29780,7 +29780,7 @@
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "TODAY",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67566",
@@ -29799,7 +29799,7 @@
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "Removed",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66575",
@@ -29818,7 +29818,7 @@
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "TODAY",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J65512",
@@ -29837,7 +29837,7 @@
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "TODAY",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67579",
@@ -29856,7 +29856,7 @@
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "TODAY",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67585",
@@ -29875,7 +29875,7 @@
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "Removed",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67418",
@@ -29894,7 +29894,7 @@
         "job_status": "READY FOR PICKUP",
         "tr": 14.0,
         "ship_seq": "Removed",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67708",
@@ -29913,7 +29913,7 @@
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67428",
@@ -29932,7 +29932,7 @@
         "job_status": "",
         "tr": 0.0,
         "ship_seq": "",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67602",
@@ -29951,7 +29951,7 @@
         "job_status": "",
         "tr": 0.0,
         "ship_seq": "",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67582",
@@ -29970,7 +29970,7 @@
         "job_status": "",
         "tr": 0.0,
         "ship_seq": "",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67551",
@@ -29989,7 +29989,7 @@
         "job_status": "READY FOR PICKUP",
         "tr": 10.0,
         "ship_seq": "CR_WEEK",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67601",
@@ -30008,7 +30008,7 @@
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "TODAY",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67391",
@@ -30027,7 +30027,7 @@
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "TODAY",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67408",
@@ -30046,7 +30046,7 @@
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "TODAY",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67385",
@@ -30065,7 +30065,7 @@
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "TODAY",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67527",
@@ -30084,7 +30084,7 @@
         "job_status": "",
         "tr": 0.0,
         "ship_seq": "",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66169",
@@ -30122,7 +30122,7 @@
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66661",
@@ -30141,7 +30141,7 @@
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J65466",
@@ -30179,7 +30179,7 @@
         "job_status": "",
         "tr": 0.0,
         "ship_seq": "",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66802",
@@ -30198,7 +30198,7 @@
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66807",
@@ -30217,7 +30217,7 @@
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66800",
@@ -30293,7 +30293,7 @@
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67397",
@@ -30312,7 +30312,7 @@
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "TODAY",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66419",
@@ -30331,7 +30331,7 @@
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "TODAY",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67580",
@@ -30350,7 +30350,7 @@
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "TODAY",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66161",
@@ -30369,7 +30369,7 @@
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "Removed",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66159",
@@ -30388,7 +30388,7 @@
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "Removed",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66160",
@@ -30407,7 +30407,7 @@
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "Removed",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66806",
@@ -30502,7 +30502,7 @@
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "Removed",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66299",
@@ -30521,7 +30521,7 @@
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "Removed",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66301",
@@ -30540,7 +30540,7 @@
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "Removed",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66300",
@@ -30559,7 +30559,7 @@
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "Removed",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66809",
@@ -30597,7 +30597,7 @@
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "Removed",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66803",
@@ -30635,7 +30635,7 @@
         "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "SAT",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J65352",
@@ -30654,7 +30654,7 @@
         "job_status": "SHIPPED",
         "tr": 0.0,
         "ship_seq": "SAT",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J65722",
@@ -30673,7 +30673,7 @@
         "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "SAT",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J65797",
@@ -30692,7 +30692,7 @@
         "job_status": "ON_AUDIT",
         "tr": 20.0,
         "ship_seq": "CR_WEEK",
-        "audit": "-"
+        "audit": "05-Dec-26"
       },
       {
         "job_no": "J65811",
@@ -30711,7 +30711,7 @@
         "job_status": "RESCREEN",
         "tr": 63.0,
         "ship_seq": "CR_WEEK",
-        "audit": "-"
+        "audit": "12-Dec-26"
       },
       {
         "job_no": "J67626",
@@ -30730,7 +30730,7 @@
         "job_status": "",
         "tr": 0.0,
         "ship_seq": "",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66581",
@@ -30749,7 +30749,7 @@
         "job_status": "",
         "tr": 0.0,
         "ship_seq": "",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67655",
@@ -30768,7 +30768,7 @@
         "job_status": "",
         "tr": 0.0,
         "ship_seq": "",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67716",
@@ -30787,7 +30787,7 @@
         "job_status": "",
         "tr": 0.0,
         "ship_seq": "",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67737",
@@ -30806,7 +30806,7 @@
         "job_status": "",
         "tr": 0.0,
         "ship_seq": "",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67658",
@@ -30825,7 +30825,7 @@
         "job_status": "",
         "tr": 0.0,
         "ship_seq": "",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J65544",
@@ -30882,7 +30882,7 @@
         "job_status": "",
         "tr": 0.0,
         "ship_seq": "",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67635",
@@ -30901,7 +30901,7 @@
         "job_status": "",
         "tr": 0.0,
         "ship_seq": "",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67663",
@@ -30920,7 +30920,7 @@
         "job_status": "",
         "tr": 0.0,
         "ship_seq": "",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67647",
@@ -30939,7 +30939,7 @@
         "job_status": "",
         "tr": 0.0,
         "ship_seq": "",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J65528",
@@ -30996,7 +30996,7 @@
         "job_status": "",
         "tr": 0.0,
         "ship_seq": "",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66965",
@@ -31015,7 +31015,7 @@
         "job_status": "",
         "tr": 0.0,
         "ship_seq": "",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66967",
@@ -31034,7 +31034,7 @@
         "job_status": "",
         "tr": 0.0,
         "ship_seq": "",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67621",
@@ -31053,7 +31053,7 @@
         "job_status": "",
         "tr": 0.0,
         "ship_seq": "",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66447",
@@ -31072,7 +31072,7 @@
         "job_status": "",
         "tr": 0.0,
         "ship_seq": "",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66441",
@@ -31091,7 +31091,7 @@
         "job_status": "",
         "tr": 0.0,
         "ship_seq": "",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66698",
@@ -31110,7 +31110,7 @@
         "job_status": "",
         "tr": 0.0,
         "ship_seq": "",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66586",
@@ -31129,7 +31129,7 @@
         "job_status": "",
         "tr": 0.0,
         "ship_seq": "",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67425",
@@ -31148,7 +31148,7 @@
         "job_status": "",
         "tr": 0.0,
         "ship_seq": "",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66963",
@@ -31167,7 +31167,7 @@
         "job_status": "",
         "tr": 0.0,
         "ship_seq": "",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67324",
@@ -31281,7 +31281,7 @@
         "job_status": "",
         "tr": 0.0,
         "ship_seq": "",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66433",
@@ -31300,7 +31300,7 @@
         "job_status": "",
         "tr": 0.0,
         "ship_seq": "",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66604",
@@ -31319,7 +31319,7 @@
         "job_status": "",
         "tr": 0.0,
         "ship_seq": "",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J67536",
@@ -31338,7 +31338,7 @@
         "job_status": "",
         "tr": 0.0,
         "ship_seq": "",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J66359",
@@ -31357,7 +31357,7 @@
         "job_status": "",
         "tr": 0.0,
         "ship_seq": "",
-        "audit": "-"
+        "audit": "Audit Done"
       },
       {
         "job_no": "J65526",
@@ -31433,7 +31433,7 @@
         "job_status": "",
         "tr": 0.0,
         "ship_seq": "",
-        "audit": "-"
+        "audit": "Audit Done"
       }
     ]
   }
