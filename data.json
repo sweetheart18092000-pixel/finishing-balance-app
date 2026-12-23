@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 19:16:26",
+  "updated_at": "2026-12-23 19:31:22",
   "total_jobs": 249,
   "operations_list": [
     "4 HOLE",
@@ -28620,7 +28620,7 @@
         "mode": "DAMCO_ 20ft",
         "job_status": "AUDIT_CLEAR",
         "tr": 0.0,
-        "ship_seq": "Today",
+        "ship_seq": "CR_WEEK",
         "audit": "-"
       },
       {
