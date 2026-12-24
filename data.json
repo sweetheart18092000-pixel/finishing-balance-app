@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 16:01:23",
+  "updated_at": "2026-12-24 16:16:25",
   "total_jobs": 249,
   "operations_list": [
     "4 HOLE",
@@ -27801,7 +27801,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "",
-        "job_status": "FINAL",
+        "job_status": "READY FOR PICKUP",
         "tr": 1.0,
         "ship_seq": "Removed",
         "audit": "Audit Done"
@@ -28181,7 +28181,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "AIR_PORT_17FT",
-        "job_status": "FINAL",
+        "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "Audit Done"
@@ -28770,7 +28770,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "LP_Wait (LACL)",
-        "job_status": "FINAL",
+        "job_status": "READY FOR PICKUP",
         "tr": 0.0,
         "ship_seq": "CR_WEEK",
         "audit": "Audit Done"
