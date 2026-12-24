@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 14:16:24",
+  "updated_at": "2026-12-24 15:16:29",
   "total_jobs": 249,
   "operations_list": [
     "4 HOLE",
@@ -28599,7 +28599,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "DAMCO_ 20ft",
-        "job_status": "FINAL",
+        "job_status": "READY FOR PICKUP",
         "tr": 1.0,
         "ship_seq": "CR_WEEK",
         "audit": "Audit Done"
@@ -28845,10 +28845,10 @@
         "short": 45.0,
         "pl_lock": "DRAFT",
         "person": "OK",
-        "mode": "DAMCO_ 20ft",
+        "mode": "",
         "job_status": "AUDIT_CLEAR",
         "tr": 0.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "Removed",
         "audit": "Audit Done"
       },
       {
@@ -29259,10 +29259,10 @@
         "plan_ex": "25-Dec-26",
         "country": "GERMANY",
         "order_qty": 856.0,
-        "pack": 286.0,
-        "short": 570.0,
+        "pack": 833.0,
+        "short": 23.0,
         "pl_lock": "DRAFT",
-        "person": "Waiting For End",
+        "person": "Khalil PL",
         "mode": "",
         "job_status": "IN FINISHING",
         "tr": 0.0,
@@ -29316,10 +29316,10 @@
         "plan_ex": "01-Jan-27",
         "country": "UNITED STATES",
         "order_qty": 1200.0,
-        "pack": 1051.0,
-        "short": 149.0,
+        "pack": 1184.0,
+        "short": 16.0,
         "pl_lock": "DRAFT",
-        "person": "Waiting For End",
+        "person": "Khalil PL",
         "mode": "SEA_40HC USA",
         "job_status": "IN FINISHING",
         "tr": 0.0,
@@ -29606,7 +29606,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "DAMCO_ 20ft",
-        "job_status": "ON_AUDIT",
+        "job_status": "READY FOR PICKUP",
         "tr": 11.0,
         "ship_seq": "CR_WEEK",
         "audit": "14-Dec-26"
@@ -29681,10 +29681,10 @@
         "short": 1.0,
         "pl_lock": "DRAFT",
         "person": "Khalil PL",
-        "mode": "DAMCO_ 20ft",
+        "mode": "",
         "job_status": "ON_AUDIT",
         "tr": 17.0,
-        "ship_seq": "CR_WEEK",
+        "ship_seq": "Removed",
         "audit": "21-Dec-26"
       },
       {
