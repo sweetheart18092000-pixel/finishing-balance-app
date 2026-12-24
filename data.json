@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 19:16:23",
+  "updated_at": "2026-12-24 19:46:27",
   "total_jobs": 249,
   "operations_list": [
     "4 HOLE",
@@ -28295,7 +28295,7 @@
         "pl_lock": "LOCK",
         "person": "OK",
         "mode": "SEA_40HC HEN",
-        "job_status": "FINAL",
+        "job_status": "READY FOR PICKUP",
         "tr": 4.0,
         "ship_seq": "CR_WEEK",
         "audit": "Audit Done"
@@ -28673,9 +28673,9 @@
         "pack": 3024.0,
         "short": 107.0,
         "pl_lock": "DRAFT",
-        "person": "Khalil PL",
+        "person": "OK",
         "mode": "SEA_40HC HEN",
-        "job_status": "AUDIT_CLEAR",
+        "job_status": "FINAL",
         "tr": 12.0,
         "ship_seq": "CR_WEEK",
         "audit": "Audit Done"
